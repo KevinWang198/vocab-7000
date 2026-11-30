@@ -313,11 +313,12 @@ $("cardView").onclick = (e) => {
 $("prevBtn").onclick = () => showCard(cardIdx - 1);
 $("nextBtn").onclick = () => showCard(cardIdx + 1);
 
-// ---- 小考：英翻中選擇題，干擾項是另外 4 個字的中文意思；題數照設定 ----
+// ---- 小考：克漏字，1-2 句英文挖空格，選項是英文單字，只有一個正確答案 ----
 function startQuiz() {
   quizQuestions = shuffle(WORDS).slice(0, quizCount).map(w => ({
     word: w,
-    options: shuffle(WORDS.map(x => x.meaning))
+    cloze: w.exEn.replace(new RegExp(w.word, "i"), "______"),
+    options: shuffle(WORDS.map(x => x.word))
   }));
   quizIdx = 0;
   quizScore = 0;
@@ -331,14 +332,14 @@ function renderQuiz() {
   const box = $("quizBox");
   box.innerHTML = "";
   const title = document.createElement("p");
-  title.innerHTML = "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：<b>" + q.word.word + "</b> 是什麼意思？";
+  title.innerHTML = "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
   box.appendChild(title);
   const opts = document.createElement("div");
   opts.className = "opts";
   q.options.forEach(opt => {
     const b = document.createElement("button");
     b.textContent = opt;
-    b.onclick = () => answerQuiz(b, opt === q.word.meaning);
+    b.onclick = () => answerQuiz(b, opt === q.word.word);
     opts.appendChild(b);
   });
   box.appendChild(opts);
@@ -350,7 +351,7 @@ async function answerQuiz(btn, correct) {
   const buttons = document.querySelectorAll("#quizBox .opts button");
   buttons.forEach(b => {
     b.disabled = true;
-    if (b.textContent === q.word.meaning) b.classList.add("correct");
+    if (b.textContent === q.word.word) b.classList.add("correct");
   });
   if (!correct) btn.classList.add("wrong");
   if (correct) quizScore++;

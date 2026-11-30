@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英文單字測試版 · 5字</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #f6f7f9; color: #222; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; margin: 8px 0 4px; }
+  .sub { color: #666; font-size: 14px; margin-bottom: 16px; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+  input { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px; }
+  button { padding: 12px 16px; font-size: 16px; border: none; border-radius: 8px; background: #1a73e8; color: #fff; cursor: pointer; width: 100%; }
+  button.secondary { background: #eee; color: #222; }
+  button:disabled { opacity: .5; }
+  .row { display: flex; gap: 8px; }
+  .row button { flex: 1; }
+  .flash { text-align: center; cursor: pointer; min-height: 220px; }
+  .flash .word { font-size: 36px; font-weight: 700; margin: 16px 0 4px; }
+  .flash .pos { color: #666; }
+  .flash .phon { color: #666; margin-bottom: 12px; }
+  .flash .meaning { font-size: 22px; margin: 12px 0; }
+  .flash .ex { color: #444; font-size: 15px; line-height: 1.6; }
+  .hint { color: #888; font-size: 13px; }
+  .opts button { display: block; width: 100%; margin-bottom: 8px; background: #fff; color: #222; border: 1px solid #ccc; text-align: left; }
+  .opts button.correct { background: #d9f2dd; border-color: #34a853; }
+  .opts button.wrong { background: #fbe3e1; border-color: #d93025; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 13px; background: #eee; }
+  .badge.learned { background: #d9f2dd; }
+  .badge.unfamiliar { background: #fbe3e1; }
+  .sync { font-size: 13px; color: #666; text-align: right; }
+  .sync.ok { color: #188038; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  td { padding: 8px 4px; border-bottom: 1px solid #eee; }
+  .err { color: #d93025; font-size: 14px; min-height: 20px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+  .tabs button { flex: 1; }
+  .tabs button.active { background: #174ea6; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>英文單字測試版 · 5字</h1>
+  <p class="sub">這只是 5 個字的測試版，用來測試登入、介面、流程和跨裝置同步，不是正式開始。</p>
+
+  <!-- 登入 -->
+  <div id="loginView" class="card">
+    <h2 style="font-size:18px;margin-top:0">登入</h2>
+    <input id="email" type="email" value="shian@home.local" autocomplete="username" placeholder="帳號">
+    <input id="password" type="password" autocomplete="current-password" placeholder="密碼">
+    <button id="loginBtn">登入</button>
+    <p class="err" id="loginErr"></p>
+    <p class="hint">密碼由家長在 Firebase 身分驗證裡設定，這裡不提供註冊。</p>
+  </div>
+
+  <!-- App -->
+  <div id="appView" class="hidden">
+    <div class="row" style="margin-bottom:12px">
+      <span id="userLabel" style="flex:1;font-size:14px;color:#555"></span>
+      <span id="syncLabel" class="sync">尚未同步</span>
+      <button id="logoutBtn" style="width:auto;padding:6px 12px;font-size:14px" class="secondary">登出</button>
+    </div>
+
+    <div class="tabs">
+      <button id="tabCard" class="active">單字卡</button>
+      <button id="tabQuiz">小考</button>
+      <button id="tabList">單字表</button>
+    </div>
+
+    <div id="cardView" class="card flash">
+      <div class="word" id="fWord"></div>
+      <div class="pos" id="fPos"></div>
+      <div class="phon" id="fPhon"></div>
+      <div id="fAnswer" class="hidden">
+        <div class="meaning" id="fMeaning"></div>
+        <div class="ex" id="fExEn"></div>
+        <div class="ex" id="fExZh"></div>
+      </div>
+      <p class="hint" id="fHint">點一下卡片看中文意思和例句</p>
+      <div class="row" style="margin-top:16px">
+        <button id="prevBtn" class="secondary">上一個</button>
+        <button id="nextBtn" class="secondary">下一個</button>
+      </div>
+      <p class="hint" id="fCount"></p>
+    </div>
+
+    <div id="quizView" class="card hidden">
+      <div id="quizBox"></div>
+      <div id="quizResult" class="hidden">
+        <h3>小考完成</h3>
+        <p id="quizScore"></p>
+        <p class="hint">答對才算已背；答錯的會標成「不熟」，要再複習。</p>
+        <button id="retryBtn" class="secondary">再考一次</button>
+      </div>
+    </div>
+
+    <div id="listView" class="card hidden">
+      <table id="wordTable"></table>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAYuqCZ9zfw9RsfcMYGk6Mjc_odZqe75Ds",
+  authDomain: "project-7000-5ffa5.firebaseapp.com",
+  projectId: "project-7000-5ffa5",
+  storageBucket: "project-7000-5ffa5.firebasestorage.app",
+  messagingSenderId: "622632399999",
+  appId: "1:622632399999:web:82e96814ad4f40e2ea7b4a",
+  measurementId: "G-P6HKLF10DC"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const WORDS = [
+  { word: "abandon", pos: "v.", phon: "/əˈbændən/", meaning: "放棄；拋棄", exEn: "He had to abandon his car in the snow.", exZh: "他不得不把車子棄置在雪地裡。" },
+  { word: "ability", pos: "n.", phon: "/əˈbɪləti/", meaning: "能力；才能", exEn: "She has the ability to learn languages quickly.", exZh: "她有快速學習語言的能力。" },
+  { word: "abroad", pos: "adv.", phon: "/əˈbrɔːd/", meaning: "到國外；在國外", exEn: "She is currently studying abroad in Canada.", exZh: "她目前在加拿大留學。" },
+  { word: "absent", pos: "adj.", phon: "/ˈæbsənt/", meaning: "缺席的；不在的", exEn: "Tom was absent from school yesterday.", exZh: "湯姆昨天沒來上學。" },
+  { word: "absorb", pos: "v.", phon: "/əbˈzɔːrb/", meaning: "吸收；使專心", exEn: "Plants absorb water from the soil.", exZh: "植物從土壤中吸收水分。" }
+];
+
+const STATUS_LABEL = { unlearned: "未背", learned: "已背", unfamiliar: "不熟" };
+let uid = null;
+let progress = {}; // word -> {status, lastQuizCorrect}
+let cardIdx = 0;
+let quizQuestions = [];
+let quizIdx = 0;
+let quizScore = 0;
+let quizAnswered = false;
+
+const $ = (id) => document.getElementById(id);
+const syncLabel = $("syncLabel");
+function setSync(text, ok) {
+  syncLabel.textContent = text;
+  syncLabel.classList.toggle("ok", !!ok);
+}
+function shuffle(a) {
+  const arr = a.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+function statusOf(w) {
+  return (progress[w] && progress[w].status) || "unlearned";
+}
+function cacheLocal() {
+  try { localStorage.setItem("vocab5-progress-" + uid, JSON.stringify(progress)); } catch (e) {}
+}
+function loadLocal() {
+  try {
+    const raw = localStorage.getItem("vocab5-progress-" + uid);
+    if (raw) progress = JSON.parse(raw) || {};
+  } catch (e) {}
+}
+async function loadProgress() {
+  setSync("同步中…", false);
+  // Firestore 是唯一的真相來源；先讀雲端，失敗才用本機備份。
+  try {
+    for (const w of WORDS) {
+      const snap = await getDoc(doc(db, "users", uid, "progress", w.word));
+      if (snap.exists()) progress[w.word] = snap.data();
+    }
+    cacheLocal();
+    setSync("已同步", true);
+  } catch (e) {
+    loadLocal();
+    setSync("同步失敗，用本機備份", false);
+  }
+  renderList();
+}
+async function saveProgress(word, status, correct) {
+  progress[word] = { status, lastQuizCorrect: correct };
+  cacheLocal();
+  setSync("同步中…", false);
+  try {
+    await setDoc(doc(db, "users", uid, "progress", word), progress[word]);
+    setSync("已同步", true);
+  } catch (e) {
+    setSync("同步失敗，已存本機", false);
+  }
+  renderList();
+}
+
+// ---- 登入 ----
+$("loginBtn").onclick = async () => {
+  $("loginErr").textContent = "";
+  $("loginBtn").disabled = true;
+  try {
+    await signInWithEmailAndPassword(auth, $("email").value.trim(), $("password").value);
+  } catch (e) {
+    $("loginErr").textContent = "登入失敗，請檢查帳號密碼。";
+  }
+  $("loginBtn").disabled = false;
+};
+$("logoutBtn").onclick = () => signOut(auth);
+
+onAuthStateChanged(auth, async (user) => {
+  if (user) {
+    uid = user.uid;
+    $("userLabel").textContent = user.email || "";
+    $("loginView").classList.add("hidden");
+    $("appView").classList.remove("hidden");
+    progress = {};
+    await loadProgress();
+    showCard(0);
+    startQuiz();
+  } else {
+    uid = null;
+    $("appView").classList.add("hidden");
+    $("loginView").classList.remove("hidden");
+  }
+});
+
+// ---- 分頁 ----
+function showTab(name) {
+  ["tabCard", "tabQuiz", "tabList"].forEach(id => $(id).classList.remove("active"));
+  $("cardView").classList.add("hidden");
+  $("quizView").classList.add("hidden");
+  $("listView").classList.add("hidden");
+  if (name === "card") { $("tabCard").classList.add("active"); $("cardView").classList.remove("hidden"); }
+  if (name === "quiz") { $("tabQuiz").classList.add("active"); $("quizView").classList.remove("hidden"); }
+  if (name === "list") { $("tabList").classList.add("active"); $("listView").classList.remove("hidden"); renderList(); }
+}
+$("tabCard").onclick = () => showTab("card");
+$("tabQuiz").onclick = () => showTab("quiz");
+$("tabList").onclick = () => showTab("list");
+
+// ---- 單字卡 ----
+function showCard(i) {
+  cardIdx = (i + WORDS.length) % WORDS.length;
+  const w = WORDS[cardIdx];
+  $("fWord").textContent = w.word;
+  $("fPos").textContent = w.pos;
+  $("fPhon").textContent = w.phon;
+  $("fMeaning").textContent = w.meaning;
+  $("fExEn").textContent = w.exEn;
+  $("fExZh").textContent = w.exZh;
+  $("fAnswer").classList.add("hidden");
+  $("fHint").textContent = "點一下卡片看中文意思和例句";
+  $("fCount").textContent = (cardIdx + 1) + " / " + WORDS.length + " · " + STATUS_LABEL[statusOf(w.word)];
+}
+$("cardView").onclick = (e) => {
+  if (e.target.tagName === "BUTTON") return;
+  $("fAnswer").classList.toggle("hidden");
+};
+$("prevBtn").onclick = () => showCard(cardIdx - 1);
+$("nextBtn").onclick = () => showCard(cardIdx + 1);
+
+// ---- 小考：英翻中選擇題，干擾項是另外 4 個字的中文意思 ----
+function startQuiz() {
+  quizQuestions = shuffle(WORDS).map(w => ({
+    word: w,
+    options: shuffle(WORDS.map(x => x.meaning))
+  }));
+  quizIdx = 0;
+  quizScore = 0;
+  $("quizResult").classList.add("hidden");
+  $("quizBox").classList.remove("hidden");
+  renderQuiz();
+}
+function renderQuiz() {
+  quizAnswered = false;
+  const q = quizQuestions[quizIdx];
+  const box = $("quizBox");
+  box.innerHTML = "";
+  const title = document.createElement("p");
+  title.innerHTML = "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：<b>" + q.word.word + "</b> 是什麼意思？";
+  box.appendChild(title);
+  const opts = document.createElement("div");
+  opts.className = "opts";
+  q.options.forEach(opt => {
+    const b = document.createElement("button");
+    b.textContent = opt;
+    b.onclick = () => answerQuiz(b, opt === q.word.meaning);
+    opts.appendChild(b);
+  });
+  box.appendChild(opts);
+}
+async function answerQuiz(btn, correct) {
+  if (quizAnswered) return;
+  quizAnswered = true;
+  const q = quizQuestions[quizIdx];
+  const buttons = document.querySelectorAll("#quizBox .opts button");
+  buttons.forEach(b => {
+    b.disabled = true;
+    if (b.textContent === q.word.meaning) b.classList.add("correct");
+  });
+  if (!correct) btn.classList.add("wrong");
+  if (correct) quizScore++;
+  // 只有答對才算已背；答錯標成不熟。立刻存到 Firestore。
+  await saveProgress(q.word.word, correct ? "learned" : "unfamiliar", correct);
+  const next = document.createElement("button");
+  next.textContent = quizIdx + 1 < quizQuestions.length ? "下一題" : "看結果";
+  next.onclick = () => {
+    quizIdx++;
+    if (quizIdx < quizQuestions.length) renderQuiz();
+    else {
+      $("quizBox").classList.add("hidden");
+      $("quizResult").classList.remove("hidden");
+      $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+    }
+  };
+  $("quizBox").appendChild(next);
+}
+$("retryBtn").onclick = startQuiz;
+
+// ---- 單字表 ----
+function renderList() {
+  const t = $("wordTable");
+  t.innerHTML = "";
+  WORDS.forEach(w => {
+    const tr = document.createElement("tr");
+    const s = statusOf(w.word);
+    const badge = document.createElement("span");
+    badge.className = "badge" + (s === "learned" ? " learned" : s === "unfamiliar" ? " unfamiliar" : "");
+    badge.textContent = STATUS_LABEL[s];
+    const td1 = document.createElement("td");
+    td1.innerHTML = "<b>" + w.word + "</b> <span style='color:#666'>" + w.pos + "</span><br><span style='color:#555'>" + w.meaning + "</span>";
+    const td2 = document.createElement("td");
+    td2.style.textAlign = "right";
+    td2.appendChild(badge);
+    tr.appendChild(td1);
+    tr.appendChild(td2);
+    t.appendChild(tr);
+  });
+}
+</script>
+</body>
+</html>

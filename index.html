@@ -39,6 +39,8 @@
   .tabs button { flex: 1; }
   .tabs button.active { background: #174ea6; }
   .hidden { display: none; }
+  .field { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 15px; }
+  .field select { padding: 8px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; }
 </style>
 </head>
 <body>
@@ -62,6 +64,28 @@
       <span id="userLabel" style="flex:1;font-size:14px;color:#555"></span>
       <span id="syncLabel" class="sync">尚未同步</span>
       <button id="logoutBtn" style="width:auto;padding:6px 12px;font-size:14px" class="secondary">登出</button>
+    </div>
+
+    <div class="card" id="settingsView">
+      <div class="field"><label for="wordsPerSession">每次要背幾個字</label>
+        <select id="wordsPerSession">
+          <option value="1">1 個</option>
+          <option value="2">2 個</option>
+          <option value="3">3 個</option>
+          <option value="4">4 個</option>
+          <option value="5" selected>5 個</option>
+        </select>
+      </div>
+      <div class="field"><label for="quizCount">每次考幾題</label>
+        <select id="quizCount">
+          <option value="1">1 題</option>
+          <option value="2">2 題</option>
+          <option value="3">3 題</option>
+          <option value="4">4 題</option>
+          <option value="5" selected>5 題</option>
+        </select>
+      </div>
+      <p class="hint" style="margin:0">測試版只有 5 個字，所以最多只能選 5。正式版字多了，選擇會跟著變多。</p>
     </div>
 
     <div class="tabs">
@@ -138,6 +162,9 @@ let quizQuestions = [];
 let quizIdx = 0;
 let quizScore = 0;
 let quizAnswered = false;
+let wordsPerSession = 5;
+let quizCount = 5;
+let sessionWords = WORDS.slice();
 
 const $ = (id) => document.getElementById(id);
 const syncLabel = $("syncLabel");
@@ -194,6 +221,32 @@ async function saveProgress(word, status, correct) {
   renderList();
 }
 
+// ---- 自訂設定：每次背幾個字、考幾題，存到 Firestore users/{uid}/settings/main ----
+function applySettings() {
+  wordsPerSession = Math.min(5, Math.max(1, parseInt($("wordsPerSession").value, 10) || 5));
+  quizCount = Math.min(5, Math.max(1, parseInt($("quizCount").value, 10) || 5));
+  sessionWords = shuffle(WORDS).slice(0, wordsPerSession);
+}
+async function loadSettings() {
+  try {
+    const snap = await getDoc(doc(db, "users", uid, "settings", "main"));
+    if (snap.exists()) {
+      const s = snap.data();
+      if (s.wordsPerSession) $("wordsPerSession").value = String(Math.min(5, s.wordsPerSession));
+      if (s.quizCount) $("quizCount").value = String(Math.min(5, s.quizCount));
+    }
+  } catch (e) {}
+  applySettings();
+}
+async function saveSettings() {
+  applySettings();
+  try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount }); } catch (e) {}
+  showCard(0);
+  startQuiz();
+}
+$("wordsPerSession").onchange = saveSettings;
+$("quizCount").onchange = saveSettings;
+
 // ---- 登入 ----
 $("loginBtn").onclick = async () => {
   $("loginErr").textContent = "";
@@ -214,6 +267,7 @@ onAuthStateChanged(auth, async (user) => {
     $("loginView").classList.add("hidden");
     $("appView").classList.remove("hidden");
     progress = {};
+    await loadSettings();
     await loadProgress();
     showCard(0);
     startQuiz();
@@ -238,10 +292,10 @@ $("tabCard").onclick = () => showTab("card");
 $("tabQuiz").onclick = () => showTab("quiz");
 $("tabList").onclick = () => showTab("list");
 
-// ---- 單字卡 ----
+// ---- 單字卡：只翻這次設定要背的幾個字 ----
 function showCard(i) {
-  cardIdx = (i + WORDS.length) % WORDS.length;
-  const w = WORDS[cardIdx];
+  cardIdx = (i + sessionWords.length) % sessionWords.length;
+  const w = sessionWords[cardIdx];
   $("fWord").textContent = w.word;
   $("fPos").textContent = w.pos;
   $("fPhon").textContent = w.phon;
@@ -250,7 +304,7 @@ function showCard(i) {
   $("fExZh").textContent = w.exZh;
   $("fAnswer").classList.add("hidden");
   $("fHint").textContent = "點一下卡片看中文意思和例句";
-  $("fCount").textContent = (cardIdx + 1) + " / " + WORDS.length + " · " + STATUS_LABEL[statusOf(w.word)];
+  $("fCount").textContent = (cardIdx + 1) + " / " + sessionWords.length + " · " + STATUS_LABEL[statusOf(w.word)];
 }
 $("cardView").onclick = (e) => {
   if (e.target.tagName === "BUTTON") return;
@@ -259,9 +313,9 @@ $("cardView").onclick = (e) => {
 $("prevBtn").onclick = () => showCard(cardIdx - 1);
 $("nextBtn").onclick = () => showCard(cardIdx + 1);
 
-// ---- 小考：英翻中選擇題，干擾項是另外 4 個字的中文意思 ----
+// ---- 小考：英翻中選擇題，干擾項是另外 4 個字的中文意思；題數照設定 ----
 function startQuiz() {
-  quizQuestions = shuffle(WORDS).map(w => ({
+  quizQuestions = shuffle(WORDS).slice(0, quizCount).map(w => ({
     word: w,
     options: shuffle(WORDS.map(x => x.meaning))
   }));

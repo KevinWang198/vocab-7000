@@ -318,7 +318,8 @@ function startQuiz() {
   quizQuestions = shuffle(WORDS).slice(0, quizCount).map(w => ({
     word: w,
     cloze: w.exEn.replace(new RegExp(w.word, "i"), "______"),
-    options: shuffle(WORDS.map(x => x.word))
+    // 4 個選項：正確答案加 3 個干擾選項
+    options: shuffle([w.word, ...shuffle(WORDS.filter(x => x.word !== w.word)).slice(0, 3).map(x => x.word)])
   }));
   quizIdx = 0;
   quizScore = 0;

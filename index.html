@@ -66,6 +66,14 @@
      導致加上 hidden 也關不掉（而且一進頁面就是空白彈窗）。此規則權重更高，確保 hidden 一定隱藏。 */
   .modal-overlay.hidden { display: none; }
   .modal-overlay .card { width: 100%; max-width: 600px; margin-bottom: 0; max-height: 90vh; overflow: auto; }
+
+  /* A-Z 快速跳轉條（2026-12-02）：7000單字表右側，點／拖著拉可跳到該字母開頭的字 */
+  .list-body { display: flex; gap: 6px; align-items: stretch; }
+  .list-table-wrap { flex: 1; min-width: 0; }
+  .az-bar { flex: 0 0 28px; position: sticky; top: 12px; height: min(520px, 78vh); display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 6px 0; background: #eef2f7; border-radius: 10px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
+  .az-bar span { display: block; width: 100%; text-align: center; font-size: 12px; line-height: 1.2; font-weight: 600; color: #1a73e8; padding: 1px 0; }
+  .az-bar span.disabled { color: #c0c6cf; font-weight: 400; }
+  .az-bar span.active { background: #1a73e8; color: #fff; border-radius: 6px; }
   .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
   .pager button { width: auto; }
 </style>
@@ -172,8 +180,12 @@
       <input id="searchInput" placeholder="搜尋單字（英文）">
       <div id="statusChips" style="margin-bottom:8px"></div>
       <p class="hint" id="listCount"></p>
-      <p class="hint" style="margin-top:0">點一個字會彈出單字卡，在卡片裡可以加入字庫。</p>
-      <table id="wordTable"></table>
+      <p class="hint" style="margin-top:0">點一個字會彈出單字卡，在卡片裡可以加入字庫。右邊的 A–Z 可以點一下或按住拖著拉，跳到該字母開頭的字（以目前這一級和篩選為準）。</p>
+      <div class="list-body">
+        <div class="list-table-wrap"><table id="wordTable"></table></div>
+        <div id="azBar" class="az-bar" role="navigation" aria-label="按字母快速跳轉"></div>
+      </div>
+      <p class="hint" id="azHint" style="margin:6px 0 0"></p>
       <div class="pager">
         <button id="prevPageBtn" class="small secondary">上一頁</button>
         <span id="pageLabel" style="font-size:14px"></span>
@@ -301,6 +313,8 @@ let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizIt
 let quizKind = "formal"; // "formal" 正式小考（計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
 let selectedGroups = new Set(), selectedTags = new Set(), selectedLevels = new Set(); // 選級別：空 = 全部級別
 let listLevel = 1, listFilter = "all", listSearch = "", listPage = 0;
+let listRows = []; // 目前7000單字表篩選後的字（A-Z 跳轉條用）
+let azActiveLetter = null; // A-Z 跳轉條目前停留的字母
 const PAGE_SIZE = 50;
 const STATUS_LABEL = { unlearned: "未背", learning: "學習中", reviewing: "複習中", learned: "已背" };
 
@@ -837,6 +851,7 @@ function buildQuizSources() {
 
 // ---------- 7000單字表 ----------
 function buildListUI() {
+  buildAzBar(); // 只建一次：拖拉中 renderList 會重跑，不能重建條子（會斷掉按住拖曳）
   const lb = $("levelBtns");
   lb.innerHTML = "";
   for (let lv = 1; lv <= 6; lv++) {
@@ -867,6 +882,7 @@ async function renderList() {
   if (listFilter !== "all") {
     rows = rows.filter(e => listFilter === "difficult" ? isDifficult(e.word) : listFilter === "wrongList" ? isWrongList(e.word) : statusOf(e.word) === listFilter);
   }
+  listRows = rows; // A-Z 跳轉條：記下目前篩選後的全部字
   const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
   listPage = Math.min(listPage, totalPages - 1);
   const page = rows.slice(listPage * PAGE_SIZE, (listPage + 1) * PAGE_SIZE);
@@ -885,6 +901,77 @@ async function renderList() {
   });
   $("listCount").textContent = "Level " + listLevel + "：共 " + words.length + " 字，符合篩選 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）";
   $("pageLabel").textContent = (listPage + 1) + " / " + totalPages;
+  updateAzBar();
+}
+
+// ---------- 7000單字表右側 A-Z 快速跳轉條 ----------
+// 點一下跳到該字母開頭的第一個字；按住沿著條拖，滑到哪個字母就跳到哪個字母。
+// 跳轉以目前這一級＋搜尋＋狀態篩選後的字為準（listRows），跳到該字所在的頁，不用一直按下一頁。
+const AZ_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+let azBarBuilt = false, azDragging = false, azLastLetter = null, azJumpToken = 0;
+function firstLetterOf(w) { const c = (w || "").trim().charAt(0).toUpperCase(); return (c >= "A" && c <= "Z") ? c : null; }
+function buildAzBar() {
+  if (azBarBuilt) return;
+  azBarBuilt = true;
+  const bar = $("azBar");
+  AZ_LETTERS.forEach(l => {
+    const sp = document.createElement("span");
+    sp.textContent = l;
+    sp.dataset.letter = l;
+    bar.appendChild(sp);
+  });
+  const letterFromEvent = (e) => {
+    const r = bar.getBoundingClientRect();
+    if (!r.height) return null;
+    const i = Math.min(25, Math.max(0, Math.floor((e.clientY - r.top) / r.height * 26)));
+    return AZ_LETTERS[i];
+  };
+  bar.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    azDragging = true;
+    try { bar.setPointerCapture(e.pointerId); } catch (_) {}
+    const l = letterFromEvent(e);
+    if (l) { azLastLetter = l; jumpToLetter(l); }
+  });
+  bar.addEventListener("pointermove", (e) => {
+    if (!azDragging) return;
+    const l = letterFromEvent(e);
+    if (l && l !== azLastLetter) { azLastLetter = l; jumpToLetter(l); }
+  });
+  const endDrag = () => { azDragging = false; azLastLetter = null; };
+  bar.addEventListener("pointerup", endDrag);
+  bar.addEventListener("pointercancel", endDrag);
+}
+function updateAzBar() {
+  const bar = $("azBar");
+  if (!bar) return;
+  const present = new Set(listRows.map(e => firstLetterOf(e.word)));
+  bar.querySelectorAll("span").forEach(sp => {
+    const l = sp.dataset.letter;
+    sp.classList.toggle("disabled", !present.has(l));
+    sp.classList.toggle("active", l === azActiveLetter);
+  });
+}
+async function jumpToLetter(letter) {
+  if (!listRows.length) { await renderList(); if (!listRows.length) return; }
+  const idx = listRows.findIndex(e => firstLetterOf(e.word) === letter);
+  const hint = $("azHint");
+  if (idx < 0) {
+    azActiveLetter = null;
+    updateAzBar();
+    if (hint) hint.textContent = "目前這一級／篩選下沒有 " + letter + " 開頭的字（換一級或清掉篩選再試）。";
+    return;
+  }
+  azActiveLetter = letter;
+  const targetPage = Math.floor(idx / PAGE_SIZE);
+  const token = ++azJumpToken;
+  if (hint) hint.textContent = "已跳到 " + letter + " 開頭：第 " + (targetPage + 1) + " 頁「" + listRows[idx].word + "」";
+  if (targetPage !== listPage) { listPage = targetPage; await renderList(); }
+  else updateAzBar();
+  if (token !== azJumpToken) return; // 拖得很快時只處理最後一次跳轉
+  const trs = $("wordTable").querySelectorAll("tr");
+  const tr = trs[idx % PAGE_SIZE];
+  if (tr) { tr.style.background = "#e8f0fe"; tr.scrollIntoView({ block: "center" }); }
 }
 
 // ---------- 字庫 ----------

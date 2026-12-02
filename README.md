@@ -1,1 +1,39 @@
-# vocab-7000
+# 英文單字正式版 · 7000字
+
+正式版網站：https://kevinwang198.github.io/vocab-7000/
+登入：shian@home.local（女兒）／test@home.local（家長測試），密碼由家長在 Firebase 設定。
+
+## 字表來源（Stage 0，2026-12-02 完成）
+
+- 來源：大考中心《高中英文參考詞彙表》（111 學年度起適用，108年版），官方 PDF。
+- 解析：PDF 依字母排序附錄（每字附詞性與級別數字）擷取，共 5,930 字：
+  Level 1：989、Level 2：982、Level 3：991、Level 4：983、Level 5：998、Level 6：987。
+- 注意：108年版共約 6,000 詞條（非 91年版 6,480）；附錄另有數字、月份等約 1,000 項未列入。
+  約 70 字因 PDF 換行切斷（如 agree(ment)、achieve(ment)、acknowledge）未擷取到，待後續補。
+- 級別以 108年版為準：例如 abandon、absorb 是 Level 4（5 字測試版舊稱 Level 3 是 91年版分法，已更正）。
+
+## 已補齊中文意思、音標、3 句例句的字（Stage 0，60 字）
+
+- 5 字測試版原字：abandon、ability、abroad、absent、absorb
+- Level 1（30 字）：able、above、across、act、action、add、afraid、afternoon、age、air、airport、allow、almost、always、angry、animal、another、answer、appear、apple、area、arm、around、arrive、ask、attack、away、baby、back、bad
+- Level 2（10 字）：absence、accept、accident、active、activity、address、admit、adult、advice、advance
+- Level 3（10 字）：aboard、accurate、admire、adventure、advantage、advanced、advise、afford、aim、alarm
+- Level 4（5 字）：absolute、abstract、accent、access、academic
+- 其餘 5,870 字目前只有字＋詞性，總表看得到，小考還不能考；例句與中文意思分批補齊。
+
+## 已完成階段（2026-12-02）
+
+- Stage 0：字表解析 + 60 字精編（中文意思對照劍橋、音標、每字 3 句高中程度例句）。
+- Stage 1：依 Level 載入字表（data/level1–6.json，用到才載）；進度欄位擴充（Firestore users/{uid}/progress/{word}：firstSeen、correctDays、wrong、consec、stability、difficulty、nextReview、lastQuiz、difficult、wrongList、wrongListCorrect）。
+- Stage 2：防短期記憶混合克漏字小考（新字約 3 成、複習約 4 成、已背抽考約 3 成；今天剛學的字今天不考；同一字同一天不重複考；干擾選項優先同詞性；每題隨機抽 3 句例句之一，變化形挖空）。
+- Stage 3：總表（Level 1–6 目錄、搜尋、狀態篩選未背／學習中／複習中／已背／困難字／錯題，每頁 50 字）。
+- Stage 4：自建字庫群組（新增群組、單字卡加入字庫選單、群組內加字有自動完成、群組＋標籤多選小考；進度仍跟 7000 字 base 走，只有一份）。
+- Stage 5：發音（劍橋真人發音連結為主、瀏覽器語音備用）＋小考紀錄（每次小考一筆，含錯字與例句，家長在「紀錄」查看；可重複考，每次都留紀錄；本週摘要）。
+- 分類：只由小考判定，無自按熟悉鈕。學習中＝學過但未在不同天答對；複習中＝不同天答對 1–2 次；已背＝不同天答對 3 次以上或間隔 21 天以上答對；困難字＝複習答錯 3 次以上；錯題＝考錯自動進、考對兩次自動出。
+- 排程：SM-2 簡化版（間隔 1／3／7／14／30 天），已存 stability、difficulty、nextReview、consec、wrong 五欄，FSRS 升級待 Stage 6。
+
+## 待做（下次）
+
+- Stage 6：家長週報頁 ＋ FSRS 升級（複習累積 100 次以上再換）。
+- 補齊字庫：分批補 5,870 字的中文意思與例句（每批約 60–100 字），以及約 70 個 PDF 換行遺漏字。
+- 拼字、聽力題型（研究建議，尚未決定是否做）。

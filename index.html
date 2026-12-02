@@ -46,7 +46,6 @@
   .tabs button { flex: 1; min-width: 60px; padding: 10px 4px; font-size: 15px; }
   .tabs button.active { background: #174ea6; }
   .hidden { display: none; }
-  .hero { width: 100%; border-radius: 12px; display: block; margin: 0 0 12px; object-fit: cover; max-height: 260px; }
   .field { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 15px; }
   .field select { width: auto; padding: 8px; font-size: 16px; margin-bottom: 0; }
   .chip { display: inline-block; padding: 4px 10px; border: 1px solid #ccc; border-radius: 999px; font-size: 14px; margin: 0 4px 6px 0; background: #fff; cursor: pointer; }
@@ -77,13 +76,97 @@
   .az-bar span.active { background: #1a73e8; color: #fff; border-radius: 6px; }
   .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
   .pager button { width: auto; }
+
+  /* 首頁 Landing（2026-12-02）：導覽列＋深綠 Hero＋照片熱點；功能頁本身不變 */
+  .topnav { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid #e5e7eb; }
+  .nav-inner { max-width: 960px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 16px; }
+  .brand { font-size: 18px; font-weight: 800; color: #0d3b2e; white-space: nowrap; }
+  .brand span { font-size: 14px; font-weight: 600; color: #555; margin-left: 6px; }
+  .nav-links { display: flex; gap: 16px; margin-left: auto; flex-wrap: wrap; }
+  .nav-links a { color: #222; text-decoration: none; font-size: 15px; cursor: pointer; white-space: nowrap; }
+  .nav-links a:hover { color: #1a73e8; }
+  .nav-start { width: auto; padding: 8px 16px; font-size: 15px; background: #fff; color: #222; border: 1px solid #ccc; }
+  .hero { background: linear-gradient(180deg, #0d3b2e, #0a2e23); color: #fff; }
+  .hero-inner { max-width: 960px; margin: 0 auto; padding: 48px 16px 56px; }
+  .hero-badge { display: inline-block; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 6px 14px; font-size: 13px; color: #d9e8dd; }
+  .hero h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.25; margin: 20px 0 16px; }
+  .hero h1 .gold { color: #e8c87a; }
+  .hero-sub { font-size: 16px; line-height: 1.8; color: #e6efe9; max-width: 640px; margin: 0 0 24px; }
+  .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-btns button { width: auto; padding: 14px 22px; font-size: 16px; }
+  .btn-orange { background: #c2410c; }
+  .btn-ghost { background: transparent; border: 1px solid rgba(255,255,255,.6); }
+  .landing { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  .landing h2 { font-size: 20px; margin: 8px 0 8px; }
+  .photo-wrap { position: relative; border-radius: 12px; overflow: hidden; }
+  .photo-wrap img { width: 100%; display: block; }
+  .hotspot { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: #c2410c; color: #fff; border: 2px solid #fff; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transform: translate(-50%, -50%); box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .hotspot-words { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .hotspot-words button { width: auto; padding: 8px 12px; font-size: 14px; }
+  .how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .how-grid .card { margin-bottom: 0; }
+  @media (max-width: 640px) { .nav-links { display: none; } .hero-inner { padding: 32px 16px 40px; } }
 </style>
 </head>
 <body>
+<header class="topnav">
+  <div class="nav-inner">
+    <div class="brand">Vocab 7000<span>高中英文單字</span></div>
+    <nav class="nav-links">
+      <a data-nav="today">今日單字</a>
+      <a data-nav="how">學習方式</a>
+      <a data-nav="quiz">填空小考</a>
+      <a data-nav="list">7000單字表</a>
+    </nav>
+    <button id="navStartBtn" class="nav-start">開始學習</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">CEEC 高中英文參考詞彙表 · 學測 / 指考範圍</span>
+    <h1>把 7000 個單字，<br>記進<span class="gold">生活裡</span>。</h1>
+    <p class="hero-sub">每天只要 20 分鐘：先用字卡學新字，隔天再用填空小考驗證。答對不算數，跨日答對、真的記住，才算學會。</p>
+    <div class="hero-btns">
+      <button id="heroStartBtn" class="btn-orange">開始今天的學習</button>
+      <button id="heroTryQuizBtn" class="btn-ghost">先試一題小考</button>
+    </div>
+  </div>
+</section>
+
+<section class="landing" id="photoSection">
+  <h2>從一張照片開始學</h2>
+  <p class="sub">往下看張照片，點上面的 ? 圓點 — 照片裡的景物就是單字：運河、茅草屋、花叢、木橋、小船。</p>
+  <div class="photo-wrap">
+    <img src="hero.jpg" alt="運河小鎮全家福：運河、茅草屋、花叢、木橋、小船">
+    <button class="hotspot" data-word="cottage" data-pos="n." style="left:32%;top:26%" aria-label="茅草屋 cottage">?</button>
+    <button class="hotspot" data-word="flower" data-pos="n./v." style="left:22%;top:52%" aria-label="花叢 flower">?</button>
+    <button class="hotspot" data-word="canal" data-pos="n." style="left:55%;top:62%" aria-label="運河 canal">?</button>
+    <button class="hotspot" data-word="bridge" data-pos="n./v." style="left:80%;top:36%" aria-label="木橋 bridge">?</button>
+    <button class="hotspot" data-word="boat" data-pos="n." style="left:16%;top:76%" aria-label="小船 boat">?</button>
+  </div>
+  <div class="hotspot-words">
+    <button class="secondary" data-word="canal" data-pos="n.">運河 canal</button>
+    <button class="secondary" data-word="cottage" data-pos="n.">茅草屋 cottage</button>
+    <button class="secondary" data-word="flower" data-pos="n./v.">花叢 flower</button>
+    <button class="secondary" data-word="bridge" data-pos="n./v.">木橋 bridge</button>
+    <button class="secondary" data-word="boat" data-pos="n.">小船 boat</button>
+  </div>
+  <p class="hint" id="hotspotHint">點 ? 或下面的字，會彈出該字的單字卡（要先登入）。</p>
+</section>
+
+<section class="landing" id="howSection">
+  <h2>學習方式</h2>
+  <div class="how-grid">
+    <div class="card"><b>1 · 每天 20 分鐘，用字卡學新字</b><p class="hint">點一下卡片看中文意思和例句，第一次看到就記下學習日。</p></div>
+    <div class="card"><b>2 · 隔天再用填空小考驗證</b><p class="hint">今天剛學的字今天不考，隔天才考；同一字同一天不重複考。</p></div>
+    <div class="card"><b>3 · 跨日答對，才算學會</b><p class="hint">不同天答對多次才算真的記住；答錯進錯題，考對兩次才移出。</p></div>
+  </div>
+</section>
+
 <div class="wrap">
   <h1>英文單字正式版 · 7000字</h1>
   <p class="sub">大考中心 7000 字表 · 克漏字小考 · 考出來才算會 · 進度雲端同步</p>
-  <img class="hero" src="hero.jpg" alt="運河小鎮全家福">
 
   <div id="loginView" class="card">
     <h2 style="font-size:18px;margin-top:0">登入</h2>
@@ -314,6 +397,7 @@ let sessionWords = [];
 let cardIdx = 0;
 let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
 let quizKind = "formal"; // "formal" 正式小考（計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
+let quizOneShot = false; // 先試一題小考（Hero 按鈕）：只考 1 題，用過一次就恢復正常題數
 let selectedGroups = new Set(), selectedTags = new Set(), selectedLevels = new Set(); // 選級別：空 = 全部級別
 let listLevel = 1, listFilter = "all", listSearch = "", listPage = 0;
 let listRows = []; // 目前7000單字表篩選後的字（A-Z 跳轉條用）
@@ -733,7 +817,8 @@ function buildQuiz() {
       if (!p.nextReview || p.nextReview <= today) reviews.push(w); else news.push(w);
     } else news.push(w); // 未背但學過（firstSeen 非今天）→ 當新字
   });
-  const n = Math.min(quizCount, pool.length);
+  const n = quizOneShot ? Math.min(1, pool.length) : Math.min(quizCount, pool.length);
+  quizOneShot = false; // 用過一次就恢復正常題數
   const nNew = Math.round(n * 0.3), nSpot = Math.round(n * 0.3), nRev = n - nNew - nSpot;
   let picked = [];
   const take = (arr, k) => { const s = shuffle(arr).slice(0, Math.max(0, k)); picked = picked.concat(s); return s.length; };
@@ -832,6 +917,7 @@ $("retryBtn").onclick = () => { $("quizResult").classList.add("hidden"); $("quiz
 // 中途離開：不算完成一次小考，不寫 quizHistory、不編分數、未答的題不算。
 // 已經答過的題目在答題當下已個別處理（正式小考才呼叫 applyAnswer），維持原樣，不另外補算。
 $("endQuizBtn").onclick = () => {
+  quizOneShot = false;
   quizQuestions = []; quizIdx = 0; quizScore = 0; quizItems = [];
   $("quizBox").classList.add("hidden");
   $("quizResult").classList.add("hidden");
@@ -1119,6 +1205,36 @@ function renderRecords() {
     "<br>不熟字前 10 名：" + (topWrong.length ? topWrong.map(w => w + "（錯 " + progress[w].wrong + " 次）").join("、") : "目前沒有") +
     "<br>照本週速度（每天約 " + Math.round(perDay * 10) / 10 + " 個新字），7000 字預計 " + finishDate + " 前後完成。</div>";
 }
+
+// ---------- 首頁 Landing（2026-12-02）：導覽、Hero、照片熱點 ----------
+// 導覽列的連結要跳到對應的功能區；還沒登入時，先捲到登入區。
+function scrollToApp() { const el = $("appView").classList.contains("hidden") ? $("loginView") : $("appView"); el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+function goToday() { if (!uid) { scrollToApp(); return; } showTab("card"); showCard(cardIdx); scrollToApp(); }
+function goQuiz() { if (!uid) { scrollToApp(); return; } showTab("quiz"); scrollToApp(); }
+function goList() { if (!uid) { scrollToApp(); return; } showTab("list"); scrollToApp(); }
+function goHow() { $("howSection").scrollIntoView({ behavior: "smooth" }); }
+document.querySelectorAll("[data-nav]").forEach(a => {
+  a.onclick = () => { const k = a.dataset.nav; if (k === "today") goToday(); else if (k === "how") goHow(); else if (k === "quiz") goQuiz(); else if (k === "list") goList(); };
+});
+$("navStartBtn").onclick = goToday;
+$("heroStartBtn").onclick = goToday;
+$("heroTryQuizBtn").onclick = () => {
+  if (!uid) { scrollToApp(); $("loginErr").textContent = "請先登入，再試一題小考。"; return; }
+  if (!eligibleWords().length) { showTab("quiz"); scrollToApp(); $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
+  quizOneShot = true; // 只考 1 題，正式小考規則不變（今天學的、今天考過的照樣排除）
+  showTab("quiz");
+  buildQuiz();
+  scrollToApp();
+};
+// 照片熱點：點 ? 或下面的字，彈出該字的單字卡（共用 openWordModal；還沒登入先請登入）
+document.querySelectorAll("[data-word]").forEach(b => {
+  b.onclick = (e) => {
+    e.stopPropagation();
+    const w = b.dataset.word, pos = b.dataset.pos || "";
+    if (!uid) { scrollToApp(); $("loginErr").textContent = "請先登入，再點照片上的 ? 看單字。"; return; }
+    openWordModal(w, pos);
+  };
+});
 </script>
 </body>
 </html>

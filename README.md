@@ -47,3 +47,4 @@
 
 - Stage 0–5：2026-12-02 完成並上線。
 - Stage 6（家長週報＋FSRS 簡化版）：2026-12-02 完成並上線。家長週報在「紀錄」頁：本週小考次數與答對率、本週新學字數、已背／困難字／錯題數、今天到期複習字數、不熟字前 10 名、預計完成日。
+- 單字卡彈窗卡住修復（2026-12-02）：原因是 `.hidden{display:none}` 寫在 `.modal-overlay{display:flex}` 之前，同權重下後者蓋掉前者，關閉加 hidden 也藏不住，登入後還會直接看到空白彈窗。修法：加 `.modal-overlay.hidden{display:none}`（權重更高）＋關閉時另寫 inline `display:none`、開啟時清掉、關閉時 renderList 包 try/catch、沒字不開窗。✕ 關閉、點遮罩、Esc 都可關。

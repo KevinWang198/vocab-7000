@@ -366,7 +366,8 @@ function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 // 不規則變化形（例句裡出現時，挖空也要認得）
 const IRREG = { fight: ["fought"], find: ["found"], eat: ["ate", "eaten"], fall: ["fell", "fallen"], feel: ["felt"], fly: ["flew", "flown"], forget: ["forgot", "forgotten"], give: ["gave", "given"], go: ["went", "gone"], see: ["saw", "seen"], take: ["took", "taken"], speak: ["spoke", "spoken"], write: ["wrote", "written"], break: ["broke", "broken"], choose: ["chose", "chosen"], drive: ["drove", "driven"], drink: ["drank", "drunk"], grow: ["grew", "grown"], know: ["knew", "known"], ride: ["rode", "ridden"], run: ["ran"], sing: ["sang", "sung"], swim: ["swam", "swum"], teach: ["taught"], tell: ["told"], think: ["thought"], win: ["won"], begin: ["began", "begun"], get: ["got", "gotten"], hold: ["held"], heavy: ["heavily"], catch: ["caught"], buy: ["bought"], bring: ["brought"], hear: ["heard"], leave: ["left"], lose: ["lost"], make: ["made"], meet: ["met"], pay: ["paid"], sell: ["sold"], send: ["sent"], sit: ["sat"], sleep: ["slept"], spend: ["spent"], stand: ["stood"], understand: ["understood"] };
 function clozeSentence(en, word) {
-  const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?\\b", "i");
+  // 句尾用 (?![A-Za-z]) 而不用 \b：以標點結尾的字（如 mr.）後面是空白而非字母邊界，\b 會挖不到；對一般字母結尾的字行為與 \b 相同
+  const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?(?![A-Za-z])", "i");
   if (re.test(en)) return en.replace(re, "______");
   for (const form of (IRREG[word] || [])) {
     const reI = new RegExp("\\b" + escapeRe(form) + "\\b", "i");

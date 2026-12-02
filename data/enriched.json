@@ -1198,5 +1198,1245 @@
 ],
 "pos": "adj.",
 "level": 4
+},
+"each": {
+"meaning": "每個；各自的",
+"phon": "/iːtʃ/",
+"ex": [
+{
+"en": "Each student has a new English book.",
+"zh": "每個學生都有一本新的英文書。"
+},
+{
+"en": "Please read each sentence carefully.",
+"zh": "請仔細讀每一個句子。"
+},
+{
+"en": "Each of us should do our homework every day.",
+"zh": "我們每個人每天都應該做功課。"
+}
+],
+"pos": "pron./adj./adv.",
+"level": 1
+},
+"early": {
+"meaning": "早的；提早的",
+"phon": "/ˈɜːrli/",
+"ex": [
+{
+"en": "She gets up early every morning.",
+"zh": "她每天早上都很早起床。"
+},
+{
+"en": "It is better to arrive early than to be late.",
+"zh": "早到總比遲到好。"
+},
+{
+"en": "The early bird catches the worm.",
+"zh": "早起的鳥兒有蟲吃。"
+}
+],
+"pos": "adj./adv.",
+"level": 1
+},
+"earth": {
+"meaning": "地球；土地",
+"phon": "/ɜːrθ/",
+"ex": [
+{
+"en": "The earth moves around the sun.",
+"zh": "地球繞著太陽轉。"
+},
+{
+"en": "We should take care of the earth.",
+"zh": "我們應該愛護地球。"
+},
+{
+"en": "The farmer plants rice in the earth.",
+"zh": "農夫在土地裡種稻。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"east": {
+"meaning": "東方；東邊的",
+"phon": "/iːst/",
+"ex": [
+{
+"en": "The sun rises in the east.",
+"zh": "太陽從東方升起。"
+},
+{
+"en": "Japan is to the east of Taiwan.",
+"zh": "日本在台灣的東邊。"
+},
+{
+"en": "They live in the east part of the city.",
+"zh": "他們住在城市的東部。"
+}
+],
+"pos": "n./adj./adv.",
+"level": 1
+},
+"easy": {
+"meaning": "容易的；簡單的",
+"phon": "/ˈiːzi/",
+"ex": [
+{
+"en": "This question is easy for me.",
+"zh": "這個問題對我來說很容易。"
+},
+{
+"en": "It is not easy to learn a new language.",
+"zh": "學一種新語言並不容易。"
+},
+{
+"en": "Take it easy and try again slowly.",
+"zh": "放輕鬆，慢慢再試一次。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"eat": {
+"meaning": "吃",
+"phon": "/iːt/",
+"ex": [
+{
+"en": "We eat breakfast at seven every day.",
+"zh": "我們每天七點吃早餐。"
+},
+{
+"en": "Do not eat too much candy; it is bad for your teeth.",
+"zh": "不要吃太多糖果，對牙齒不好。"
+},
+{
+"en": "What do you want to eat for lunch?",
+"zh": "午餐你想吃什麼？"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"egg": {
+"meaning": "蛋",
+"phon": "/eɡ/",
+"ex": [
+{
+"en": "I eat an egg for breakfast.",
+"zh": "我早餐吃一顆蛋。"
+},
+{
+"en": "The hen lays an egg every day.",
+"zh": "母雞每天生一顆蛋。"
+},
+{
+"en": "Please put the eggs in the fridge.",
+"zh": "請把雞蛋放進冰箱。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"either": {
+"meaning": "不是……就是……；也",
+"phon": "/ˈiːðər/",
+"ex": [
+{
+"en": "You can take either the bus or the train.",
+"zh": "你可以搭公車或火車，任選一種。"
+},
+{
+"en": "I do not like coffee, and I do not like tea either.",
+"zh": "我不喜歡咖啡，也不喜歡茶。"
+},
+{
+"en": "Either you or I must stay here tonight.",
+"zh": "今晚不是你就是我必須留在這裡。"
+}
+],
+"pos": "adv./pron./adj./conj.",
+"level": 1
+},
+"elephant": {
+"meaning": "大象",
+"phon": "/ˈelɪfənt/",
+"ex": [
+{
+"en": "The elephant is the largest animal on land.",
+"zh": "大象是陸地上最大的動物。"
+},
+{
+"en": "We saw an elephant at the zoo yesterday.",
+"zh": "我們昨天在動物園看到一頭大象。"
+},
+{
+"en": "An elephant has a long nose and big ears.",
+"zh": "大象有長長的鼻子和大大的耳朵。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"else": {
+"meaning": "別的；否則",
+"phon": "/els/",
+"ex": [
+{
+"en": "Who else wants to join the game?",
+"zh": "還有誰想加入這個遊戲？"
+},
+{
+"en": "Hurry up, or else you will be late.",
+"zh": "快一點，否則你會遲到。"
+},
+{
+"en": "What else do you need for school?",
+"zh": "你上學還需要什麼別的東西嗎？"
+}
+],
+"pos": "adv.",
+"level": 1
+},
+"email": {
+"meaning": "電子郵件",
+"phon": "/ˈiːmeɪl/",
+"ex": [
+{
+"en": "Please send me an email after the meeting.",
+"zh": "開會後請寄一封電子郵件給我。"
+},
+{
+"en": "I check my email every morning.",
+"zh": "我每天早上都會查看電子郵件。"
+},
+{
+"en": "Her email address is easy to remember.",
+"zh": "她的電子郵件地址很好記。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"end": {
+"meaning": "結束；盡頭",
+"phon": "/end/",
+"ex": [
+{
+"en": "The movie will end at ten o'clock.",
+"zh": "電影將在十點結束。"
+},
+{
+"en": "At the end of the road, you will see a park.",
+"zh": "在路的盡頭，你會看到一座公園。"
+},
+{
+"en": "Please finish your homework before the end of the day.",
+"zh": "請在今天結束前完成你的功課。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"enough": {
+"meaning": "足夠的",
+"phon": "/ɪˈnʌf/",
+"ex": [
+{
+"en": "Do we have enough time to finish this work?",
+"zh": "我們有足夠的時間完成這份工作嗎？"
+},
+{
+"en": "She is old enough to go to school alone.",
+"zh": "她已經夠大，可以自己去上學了。"
+},
+{
+"en": "I have enough money to buy this book.",
+"zh": "我有足夠的錢買這本書。"
+}
+],
+"pos": "adv./adj./n.",
+"level": 1
+},
+"enter": {
+"meaning": "進入",
+"phon": "/ˈentər/",
+"ex": [
+{
+"en": "Please enter the room quietly.",
+"zh": "請安靜地進入房間。"
+},
+{
+"en": "You need a ticket to enter the museum.",
+"zh": "你需要一張票才能進入博物館。"
+},
+{
+"en": "She entered the classroom with a smile.",
+"zh": "她面帶微笑走進教室。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"evening": {
+"meaning": "晚上；傍晚",
+"phon": "/ˈiːvnɪŋ/",
+"ex": [
+{
+"en": "We have dinner together every evening.",
+"zh": "我們每天晚上一起吃晚餐。"
+},
+{
+"en": "Good evening! How are you today?",
+"zh": "晚上好！你今天好嗎？"
+},
+{
+"en": "She studies English in the evening.",
+"zh": "她晚上讀英文。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"every": {
+"meaning": "每個；每",
+"phon": "/ˈevri/",
+"ex": [
+{
+"en": "Every student in our class likes music.",
+"zh": "我們班每個學生都喜歡音樂。"
+},
+{
+"en": "It rains almost every day in June.",
+"zh": "六月幾乎每天都下雨。"
+},
+{
+"en": "Please wash your hands every time you come home.",
+"zh": "每次回家請洗手。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"everything": {
+"meaning": "一切；所有事物",
+"phon": "/ˈevriθɪŋ/",
+"ex": [
+{
+"en": "Everything in the room is clean and tidy.",
+"zh": "房間裡的一切都乾淨整齊。"
+},
+{
+"en": "She told me everything about her trip.",
+"zh": "她把旅行的所有事情都告訴了我。"
+},
+{
+"en": "Is everything ready for the party?",
+"zh": "派對的一切都準備好了嗎？"
+}
+],
+"pos": "pron.",
+"level": 1
+},
+"example": {
+"meaning": "例子；榜樣",
+"phon": "/ɪɡˈzæmpl/",
+"ex": [
+{
+"en": "Can you give me an example of this word?",
+"zh": "你能給我一個這個字的例子嗎？"
+},
+{
+"en": "For example, dogs are good friends of people.",
+"zh": "例如，狗是人類的好朋友。"
+},
+{
+"en": "She sets a good example for her little brother.",
+"zh": "她給弟弟樹立了好榜樣。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"excellent": {
+"meaning": "優秀的；極好的",
+"phon": "/ˈeksələnt/",
+"ex": [
+{
+"en": "She is an excellent student in our school.",
+"zh": "她是我們學校的優秀學生。"
+},
+{
+"en": "Your English is excellent. Keep it up!",
+"zh": "你的英文非常好，繼續保持！"
+},
+{
+"en": "We had an excellent time at the beach.",
+"zh": "我們在海邊度過了一段非常美好的時光。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"except": {
+"meaning": "除了……之外",
+"phon": "/ɪkˈsept/",
+"ex": [
+{
+"en": "Everyone came to the party except Tom.",
+"zh": "除了湯姆之外，每個人都來參加派對了。"
+},
+{
+"en": "The store is open every day except Sunday.",
+"zh": "這家店除了星期天，每天都開。"
+},
+{
+"en": "I like all fruits except durian.",
+"zh": "除了榴槤，我喜歡所有的水果。"
+}
+],
+"pos": "prep./conj.",
+"level": 1
+},
+"excited": {
+"meaning": "興奮的；激動的",
+"phon": "/ɪkˈsaɪtɪd/",
+"ex": [
+{
+"en": "We are excited about our trip to Japan.",
+"zh": "我們對日本之旅感到很興奮。"
+},
+{
+"en": "The children were excited to see the fireworks.",
+"zh": "孩子們看到煙火時很興奮。"
+},
+{
+"en": "She was so excited that she could not sleep.",
+"zh": "她興奮得睡不著覺。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"excuse": {
+"meaning": "藉口；原諒",
+"phon": "/ɪkˈskjuːs/",
+"ex": [
+{
+"en": "Please excuse me for being late.",
+"zh": "請原諒我遲到了。"
+},
+{
+"en": "Do not make an excuse; just finish your homework.",
+"zh": "不要找藉口，快把功課做完。"
+},
+{
+"en": "Excuse me, where is the nearest bus stop?",
+"zh": "不好意思，請問最近的公車站在哪裡？"
+}
+],
+"pos": "v./n.",
+"level": 2
+},
+"exercise": {
+"meaning": "運動；練習",
+"phon": "/ˈeksərsaɪz/",
+"ex": [
+{
+"en": "We should exercise every day to stay healthy.",
+"zh": "我們應該每天運動，保持健康。"
+},
+{
+"en": "Please finish this exercise before class ends.",
+"zh": "請在下課前完成這個練習。"
+},
+{
+"en": "Running is a good exercise for your heart.",
+"zh": "跑步是對心臟很好的運動。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"expect": {
+"meaning": "期待；預期",
+"phon": "/ɪkˈspekt/",
+"ex": [
+{
+"en": "We expect the rain to stop soon.",
+"zh": "我們預期雨很快就會停。"
+},
+{
+"en": "The teacher expects us to finish on time.",
+"zh": "老師期待我們準時完成。"
+},
+{
+"en": "I did not expect to see you here!",
+"zh": "我沒想到會在這裡見到你！"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"expensive": {
+"meaning": "昂貴的",
+"phon": "/ɪkˈspensɪv/",
+"ex": [
+{
+"en": "This watch is too expensive for me.",
+"zh": "這支手錶對我來說太貴了。"
+},
+{
+"en": "The hotel in Taipei is very expensive.",
+"zh": "台北的旅館非常貴。"
+},
+{
+"en": "Is this bag expensive? I like it very much.",
+"zh": "這個包包貴嗎？我非常喜歡它。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"eye": {
+"meaning": "眼睛",
+"phon": "/aɪ/",
+"ex": [
+{
+"en": "She has big brown eyes.",
+"zh": "她有一雙棕色的大眼睛。"
+},
+{
+"en": "Please keep your eyes on the blackboard.",
+"zh": "請看著黑板。"
+},
+{
+"en": "My eyes hurt after reading for a long time.",
+"zh": "讀了很久的書後，我的眼睛很痛。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"face": {
+"meaning": "臉；面對",
+"phon": "/feɪs/",
+"ex": [
+{
+"en": "She washed her face before going to bed.",
+"zh": "她睡前洗了臉。"
+},
+{
+"en": "We must face the problem bravely.",
+"zh": "我們必須勇敢地面對問題。"
+},
+{
+"en": "His face turned red when he was shy.",
+"zh": "他害羞時臉都紅了。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"fact": {
+"meaning": "事實",
+"phon": "/fækt/",
+"ex": [
+{
+"en": "It is a fact that the earth is round.",
+"zh": "地球是圓的，這是事實。"
+},
+{
+"en": "Please tell me the fact, not a lie.",
+"zh": "請告訴我事實，不要說謊。"
+},
+{
+"en": "In fact, I do not like spicy food at all.",
+"zh": "事實上，我一點也不喜歡辣的食物。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"factory": {
+"meaning": "工廠",
+"phon": "/ˈfæktri/",
+"ex": [
+{
+"en": "Her father works in a shoe factory.",
+"zh": "她的爸爸在一家鞋廠工作。"
+},
+{
+"en": "The factory makes cars for people around the world.",
+"zh": "這家工廠為全世界的人製造汽車。"
+},
+{
+"en": "There is a new factory near our school.",
+"zh": "我們學校附近有一家新工廠。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"fail": {
+"meaning": "失敗；不及格",
+"phon": "/feɪl/",
+"ex": [
+{
+"en": "Do not be afraid to fail; just try again.",
+"zh": "不要害怕失敗，再試一次就好。"
+},
+{
+"en": "He failed the math test because he did not study.",
+"zh": "他因為沒讀書，數學考試不及格。"
+},
+{
+"en": "If you fail to plan, you plan to fail.",
+"zh": "如果你不做計畫，就是計畫著失敗。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"fair": {
+"meaning": "公平的；相當好的",
+"phon": "/fer/",
+"ex": [
+{
+"en": "The game was fair, and both teams played well.",
+"zh": "比賽很公平，兩隊都打得很好。"
+},
+{
+"en": "It is not fair to blame him for everything.",
+"zh": "把一切都怪在他身上是不公平的。"
+},
+{
+"en": "The weather is fair today, so let us go hiking.",
+"zh": "今天天氣很好，我們去爬山吧。"
+}
+],
+"pos": "adj./n./adv.",
+"level": 2
+},
+"fall": {
+"meaning": "掉落；秋天",
+"phon": "/fɔːl/",
+"ex": [
+{
+"en": "Be careful not to fall off the bike.",
+"zh": "小心不要從腳踏車上摔下來。"
+},
+{
+"en": "Leaves fall from the trees in fall.",
+"zh": "秋天時樹葉從樹上落下。"
+},
+{
+"en": "The price of the ticket may fall next month.",
+"zh": "票價下個月可能會下降。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"family": {
+"meaning": "家庭；家人",
+"phon": "/ˈfæmli/",
+"ex": [
+{
+"en": "My family has four people.",
+"zh": "我家有四個人。"
+},
+{
+"en": "We have dinner with our family every night.",
+"zh": "我們每天晚上都和家人一起吃晚飯。"
+},
+{
+"en": "Family is the most important thing in my life.",
+"zh": "家庭是我生命中最重要的事。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"famous": {
+"meaning": "著名的",
+"phon": "/ˈfeɪməs/",
+"ex": [
+{
+"en": "Taipei 101 is a famous building in Taiwan.",
+"zh": "台北 101 是台灣著名的建築。"
+},
+{
+"en": "She wants to become a famous singer one day.",
+"zh": "她希望有一天成為著名的歌手。"
+},
+{
+"en": "This restaurant is famous for its beef noodles.",
+"zh": "這家餐廳以牛肉麵聞名。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"far": {
+"meaning": "遠的；遠遠地",
+"phon": "/fɑːr/",
+"ex": [
+{
+"en": "How far is it from here to the school?",
+"zh": "從這裡到學校有多遠？"
+},
+{
+"en": "The moon is far away from the earth.",
+"zh": "月亮離地球很遠。"
+},
+{
+"en": "So far, we have learned fifty new words.",
+"zh": "到目前為止，我們已經學了五十個新單字。"
+}
+],
+"pos": "adv./adj.",
+"level": 1
+},
+"farm": {
+"meaning": "農場",
+"phon": "/fɑːrm/",
+"ex": [
+{
+"en": "My uncle has a farm with many cows.",
+"zh": "我叔叔有一個有很多牛的農場。"
+},
+{
+"en": "They grow vegetables on their farm.",
+"zh": "他們在農場裡種蔬菜。"
+},
+{
+"en": "We visited a farm during our school trip.",
+"zh": "校外教學時我們參觀了一個農場。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"farmer": {
+"meaning": "農夫",
+"phon": "/ˈfɑːrmər/",
+"ex": [
+{
+"en": "The farmer gets up early to feed the animals.",
+"zh": "農夫很早起床餵動物。"
+},
+{
+"en": "Farmers work hard to grow rice for us.",
+"zh": "農夫辛勤工作，為我們種稻。"
+},
+{
+"en": "My grandfather was a farmer in the countryside.",
+"zh": "我爺爺是鄉下的農夫。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"fast": {
+"meaning": "快的；快速地",
+"phon": "/fæst/",
+"ex": [
+{
+"en": "The train is very fast; it takes only one hour.",
+"zh": "火車非常快，只需要一小時。"
+},
+{
+"en": "She runs fast in every race.",
+"zh": "她每次比賽都跑得很快。"
+},
+{
+"en": "Please do not drive so fast on this road.",
+"zh": "請不要在這條路上開這麼快。"
+}
+],
+"pos": "adv./adj.",
+"level": 1
+},
+"fat": {
+"meaning": "胖的；脂肪",
+"phon": "/fæt/",
+"ex": [
+{
+"en": "The cat is fat because it eats too much.",
+"zh": "那隻貓因為吃太多而變胖了。"
+},
+{
+"en": "Too much fat in food is not good for you.",
+"zh": "食物裡太多脂肪對你不好。"
+},
+{
+"en": "He is a little fat, but he is very healthy.",
+"zh": "他有一點胖，但非常健康。"
+}
+],
+"pos": "n./adj.",
+"level": 1
+},
+"father": {
+"meaning": "父親；爸爸",
+"phon": "/ˈfɑːðər/",
+"ex": [
+{
+"en": "My father drives me to school every day.",
+"zh": "我爸爸每天開車送我上學。"
+},
+{
+"en": "Her father is a doctor at the hospital.",
+"zh": "她的爸爸是醫院的醫生。"
+},
+{
+"en": "Father's Day is in August in Taiwan.",
+"zh": "台灣的父親節在八月。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"favorite": {
+"meaning": "最喜歡的",
+"phon": "/ˈfeɪvərɪt/",
+"ex": [
+{
+"en": "What is your favorite subject at school?",
+"zh": "你在學校最喜歡哪一科？"
+},
+{
+"en": "My favorite food is dumplings.",
+"zh": "我最喜歡的食物是水餃。"
+},
+{
+"en": "This song is my favorite song of all time.",
+"zh": "這首歌是我最喜歡的歌。"
+}
+],
+"pos": "adj./n.",
+"level": 2
+},
+"fear": {
+"meaning": "害怕；恐懼",
+"phon": "/fɪr/",
+"ex": [
+{
+"en": "Do not fear the dark; I am with you.",
+"zh": "不要害怕黑暗，我陪著你。"
+},
+{
+"en": "Her greatest fear is speaking in front of people.",
+"zh": "她最大的恐懼是在大家面前說話。"
+},
+{
+"en": "The little boy has no fear of dogs.",
+"zh": "那個小男孩一點也不怕狗。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"feel": {
+"meaning": "感覺；覺得",
+"phon": "/fiːl/",
+"ex": [
+{
+"en": "I feel happy today because it is sunny.",
+"zh": "今天天氣晴朗，我覺得很開心。"
+},
+{
+"en": "Do you feel sick? You look very tired.",
+"zh": "你覺得不舒服嗎？你看起來很累。"
+},
+{
+"en": "The water feels cold in the morning.",
+"zh": "早上的水摸起來很冷。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"few": {
+"meaning": "很少的；幾個",
+"phon": "/fjuː/",
+"ex": [
+{
+"en": "Only a few students came to class today.",
+"zh": "今天只有少數學生來上課。"
+},
+{
+"en": "I have a few questions about the lesson.",
+"zh": "我對這堂課有幾個問題。"
+},
+{
+"en": "Few people know the answer to this riddle.",
+"zh": "很少人知道這個謎語的答案。"
+}
+],
+"pos": "adj./pron.",
+"level": 1
+},
+"field": {
+"meaning": "田野；領域",
+"phon": "/fiːld/",
+"ex": [
+{
+"en": "The cows are eating grass in the field.",
+"zh": "牛群正在田野裡吃草。"
+},
+{
+"en": "She is a famous doctor in the field of medicine.",
+"zh": "她是醫學領域著名的醫生。"
+},
+{
+"en": "The soccer field is behind our school.",
+"zh": "足球場在我們學校後面。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"fight": {
+"meaning": "打架；戰鬥；爭吵",
+"phon": "/faɪt/",
+"ex": [
+{
+"en": "Do not fight with your classmates.",
+"zh": "不要和同學打架。"
+},
+{
+"en": "The soldiers fought bravely for their country.",
+"zh": "士兵們勇敢地為國家而戰。"
+},
+{
+"en": "We should fight against pollution together.",
+"zh": "我們應該一起對抗污染。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"fill": {
+"meaning": "填滿；裝滿",
+"phon": "/fɪl/",
+"ex": [
+{
+"en": "Please fill the bottle with water.",
+"zh": "請把瓶子裝滿水。"
+},
+{
+"en": "She filled the bag with books.",
+"zh": "她把書包裝滿了書。"
+},
+{
+"en": "Fill in your name on this form, please.",
+"zh": "請在這張表上填寫你的名字。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"final": {
+"meaning": "最後的；期末的",
+"phon": "/ˈfaɪnl/",
+"ex": [
+{
+"en": "The final exam is next week. Please study hard.",
+"zh": "期末考在下週，請努力讀書。"
+},
+{
+"en": "This is my final answer to the question.",
+"zh": "這是我對這個問題的最終答案。"
+},
+{
+"en": "The final game of the season was very exciting.",
+"zh": "本季最後一場比賽非常精彩。"
+}
+],
+"pos": "adj./n.",
+"level": 2
+},
+"find": {
+"meaning": "找到；發現",
+"phon": "/faɪnd/",
+"ex": [
+{
+"en": "I cannot find my keys. Can you help me?",
+"zh": "我找不到鑰匙了，你能幫我嗎？"
+},
+{
+"en": "She found a beautiful shell on the beach.",
+"zh": "她在海邊發現了一個美麗的貝殼。"
+},
+{
+"en": "It is easy to find this book in the library.",
+"zh": "在圖書館很容易找到這本書。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"fine": {
+"meaning": "好的；晴朗的；罰款",
+"phon": "/faɪn/",
+"ex": [
+{
+"en": "I am fine, thank you. And you?",
+"zh": "我很好，謝謝。你呢？"
+},
+{
+"en": "It is a fine day for a picnic.",
+"zh": "今天是個適合野餐的好天氣。"
+},
+{
+"en": "You must pay a fine if you park here.",
+"zh": "如果你在這裡停車，必須繳罰款。"
+}
+],
+"pos": "adj./adv./v./n.",
+"level": 1
+},
+"finger": {
+"meaning": "手指",
+"phon": "/ˈfɪŋɡər/",
+"ex": [
+{
+"en": "She hurt her finger when she closed the door.",
+"zh": "她關門時弄傷了手指。"
+},
+{
+"en": "Please point at the picture with your finger.",
+"zh": "請用手指指著那張圖片。"
+},
+{
+"en": "He has ten fingers on his two hands.",
+"zh": "他兩隻手共有十根手指。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"ear": {
+"meaning": "耳朵",
+"phon": "/ɪr/",
+"ex": [
+{
+"en": "I hurt my ear when I fell down.",
+"zh": "我跌倒時傷了耳朵。"
+},
+{
+"en": "She listens to music with her ears every day.",
+"zh": "她每天用耳朵聽音樂。"
+},
+{
+"en": "Please speak into my ear; it is too noisy here.",
+"zh": "請對著我的耳朵說，這裡太吵了。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"envelope": {
+"meaning": "信封",
+"phon": "/ˈenvəloʊp/",
+"ex": [
+{
+"en": "Please put the letter in an envelope.",
+"zh": "請把信放進信封裡。"
+},
+{
+"en": "She wrote her name on the envelope.",
+"zh": "她在信封上寫了自己的名字。"
+},
+{
+"en": "The envelope is red and very beautiful.",
+"zh": "這個信封是紅色的，非常漂亮。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"earn": {
+"meaning": "賺得；獲得",
+"phon": "/ɜːrn/",
+"ex": [
+{
+"en": "He works hard to earn money for his family.",
+"zh": "他努力工作，為家人賺錢。"
+},
+{
+"en": "She earned a gold medal in the race.",
+"zh": "她在比賽中贏得了一面金牌。"
+},
+{
+"en": "You can earn points by finishing your homework.",
+"zh": "完成作業可以賺到點數。"
+}
+],
+"pos": "v.",
+"level": 2
+},
+"ease": {
+"meaning": "容易；舒適；減輕",
+"phon": "/iːz/",
+"ex": [
+{
+"en": "With ease, she finished the difficult test.",
+"zh": "她輕鬆地完成了困難的考試。"
+},
+{
+"en": "This medicine can ease your headache.",
+"zh": "這種藥可以減輕你的頭痛。"
+},
+{
+"en": "He felt at ease in his new school.",
+"zh": "他在新學校感到很自在。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"edge": {
+"meaning": "邊緣；刀刃",
+"phon": "/edʒ/",
+"ex": [
+{
+"en": "Be careful at the edge of the cliff.",
+"zh": "在懸崖邊緣要小心。"
+},
+{
+"en": "The edge of the table is sharp.",
+"zh": "桌子的邊緣很尖銳。"
+},
+{
+"en": "She sat on the edge of her seat during the movie.",
+"zh": "看電影時，她坐在座位的邊緣。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"elder": {
+"meaning": "年長的；長輩",
+"phon": "/ˈeldər/",
+"ex": [
+{
+"en": "My elder brother is a college student.",
+"zh": "我哥哥是大學生。"
+},
+{
+"en": "We should respect our elders.",
+"zh": "我們應該尊敬長輩。"
+},
+{
+"en": "She is the elder of the two sisters.",
+"zh": "她是兩個姐妹中年紀較大的。"
+}
+],
+"pos": "n./adj.",
+"level": 2
+},
+"empty": {
+"meaning": "空的",
+"phon": "/ˈempti/",
+"ex": [
+{
+"en": "The bottle is empty. Please fill it with water.",
+"zh": "瓶子是空的，請裝滿水。"
+},
+{
+"en": "The classroom was empty after school.",
+"zh": "放學後教室是空的。"
+},
+{
+"en": "Do not leave your bowl empty; eat some rice.",
+"zh": "不要讓碗空著，吃點飯吧。"
+}
+],
+"pos": "adj./v.",
+"level": 2
+},
+"enemy": {
+"meaning": "敵人",
+"phon": "/ˈenəmi/",
+"ex": [
+{
+"en": "The soldiers fought against the enemy bravely.",
+"zh": "士兵們勇敢地對抗敵人。"
+},
+{
+"en": "Fear is the enemy of learning.",
+"zh": "恐懼是學習的敵人。"
+},
+{
+"en": "He has no enemies; everyone likes him.",
+"zh": "他沒有敵人，每個人都喜歡他。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"energy": {
+"meaning": "能量；精力",
+"phon": "/ˈenərdʒi/",
+"ex": [
+{
+"en": "The sun gives us light and energy.",
+"zh": "太陽給我們光和能量。"
+},
+{
+"en": "I have no energy after running for an hour.",
+"zh": "跑了一小時後，我一點精力都沒有了。"
+},
+{
+"en": "We should save energy by turning off the lights.",
+"zh": "我們應該關燈來節約能源。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"engine": {
+"ex": [
+{
+"en": "The engine of the car is very strong.",
+"zh": "這輛車的引擎非常強勁。"
+},
+{
+"en": "Please turn off the engine when you stop the car.",
+"zh": "停車時請關掉引擎。"
+},
+{
+"en": "The train has a big engine in the front.",
+"zh": "火車前面有一個大引擎。"
+}
+],
+"meaning": "引擎；發動機",
+"phon": "/ˈendʒɪn/",
+"pos": "n.",
+"level": 2
+},
+"entrance": {
+"ex": [
+{
+"en": "The entrance to the park is on the left.",
+"zh": "公園的入口在左邊。"
+},
+{
+"en": "Please wait for me at the entrance of the school.",
+"zh": "請在學校門口等我。"
+},
+{
+"en": "The entrance fee for the museum is 100 dollars.",
+"zh": "博物館的門票是 100 元。"
+}
+],
+"meaning": "入口；進入",
+"phon": "/ˈentrəns/",
+"pos": "n.",
+"level": 2
 }
 }

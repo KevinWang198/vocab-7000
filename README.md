@@ -20,7 +20,8 @@
 - Level 3（10 字）：aboard、accurate、admire、adventure、advantage、advanced、advise、afford、aim、alarm
 - Level 4（5 字）：absolute、abstract、accent、access、academic
 - 第二批（62 字，2026-12-02）：each、early、earth、east、easy、eat、egg、either、elephant、else、email、end、enough、enter、evening、every、everything、example、excellent、except、excited、excuse、exercise、expect、expensive、eye、face、fact、factory、fail、fair、fall、family、famous、far、farm、farmer、fast、fat、father、favorite、fear、feel、few、field、fight、fill、final、find、fine、finger、ear、envelope、earn、ease、edge、elder、empty、enemy、energy、engine、entrance
-- 其餘 5,808 字目前只有字＋詞性，總表看得到，小考還不能考；例句與中文意思分批補齊。
+- 第三批（60 字，2026-12-02）：game、garden、gate、gather、gentle、get、gift、girl、give、glad、glass、go、goal、goat、gold、good、goodbye、grade、grandfather、grandmother、grape、grass、great、green、ground、group、grow、guess、guest、guide、guitar、hair、half、hall、hand、happy、hard、hat、have、head、health、healthy、hear、heart、heat、heavy、hello、help、here、high、hill、history、hit、hobby、hold、hole、holiday、home、homework、honest
+- 其餘 5,748 字目前只有字＋詞性，總表看得到，小考還不能考；例句與中文意思分批補齊。
 
 ## 已完成階段（2026-12-02）
 

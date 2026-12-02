@@ -222,7 +222,7 @@ function primaryPos(pos) { return (pos || "").split("/")[0].replace(".", ""); }
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 // 把句子裡的單字（或它的變化形）挖空
 // 不規則變化形（例句裡出現時，挖空也要認得）
-const IRREG = { fight: ["fought"], find: ["found"], eat: ["ate", "eaten"], fall: ["fell", "fallen"], feel: ["felt"], fly: ["flew", "flown"], forget: ["forgot", "forgotten"], give: ["gave", "given"], go: ["went", "gone"], see: ["saw", "seen"], take: ["took", "taken"], speak: ["spoke", "spoken"], write: ["wrote", "written"], break: ["broke", "broken"], choose: ["chose", "chosen"], drive: ["drove", "driven"], drink: ["drank", "drunk"], grow: ["grew", "grown"], know: ["knew", "known"], ride: ["rode", "ridden"], run: ["ran"], sing: ["sang", "sung"], swim: ["swam", "swum"], teach: ["taught"], tell: ["told"], think: ["thought"], win: ["won"], begin: ["began", "begun"] };
+const IRREG = { fight: ["fought"], find: ["found"], eat: ["ate", "eaten"], fall: ["fell", "fallen"], feel: ["felt"], fly: ["flew", "flown"], forget: ["forgot", "forgotten"], give: ["gave", "given"], go: ["went", "gone"], see: ["saw", "seen"], take: ["took", "taken"], speak: ["spoke", "spoken"], write: ["wrote", "written"], break: ["broke", "broken"], choose: ["chose", "chosen"], drive: ["drove", "driven"], drink: ["drank", "drunk"], grow: ["grew", "grown"], know: ["knew", "known"], ride: ["rode", "ridden"], run: ["ran"], sing: ["sang", "sung"], swim: ["swam", "swum"], teach: ["taught"], tell: ["told"], think: ["thought"], win: ["won"], begin: ["began", "begun"], get: ["got", "gotten"], hold: ["held"], heavy: ["heavily"], catch: ["caught"], buy: ["bought"], bring: ["brought"], hear: ["heard"], leave: ["left"], lose: ["lost"], make: ["made"], meet: ["met"], pay: ["paid"], sell: ["sold"], send: ["sent"], sit: ["sat"], sleep: ["slept"], spend: ["spent"], stand: ["stood"], understand: ["understood"] };
 function clozeSentence(en, word) {
   const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?\\b", "i");
   if (re.test(en)) return en.replace(re, "______");
@@ -230,11 +230,16 @@ function clozeSentence(en, word) {
     const reI = new RegExp("\\b" + escapeRe(form) + "\\b", "i");
     if (reI.test(en)) return en.replace(reI, "______");
   }
+  const last = word[word.length - 1]; // 雙寫子音：admit -> admitted, get -> getting
+  if (/[bcdfgklmnprstz]/.test(last)) {
+    const reD = new RegExp("\\b" + escapeRe(word + last) + "(ed|ing)\\b", "i");
+    if (reD.test(en)) return en.replace(reD, "______");
+  }
   if (word.endsWith("y")) { // activity -> activities 之類的不規則變化
     const re2 = new RegExp("\\b" + escapeRe(word.slice(0, -1)) + "ies\\b", "i");
     if (re2.test(en)) return en.replace(re2, "______");
   }
-  return en.replace(new RegExp(escapeRe(word), "i"), "______");
+  return en; // 沒有可挖空的詞形時原句回傳（建檔時驗證已排除此情況）
 }
 
 // ---------- 狀態 ----------

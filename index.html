@@ -164,6 +164,7 @@
         </div>
       </div>
       <div id="quizBox" class="hidden"></div>
+      <button id="endQuizBtn" class="secondary hidden" style="margin-top:10px">結束考試</button>
       <div id="quizResult" class="hidden">
         <h3>小考完成</h3>
         <p id="quizScore"></p>
@@ -713,6 +714,8 @@ function buildPracticeQuiz() {
   $("quizSetup").classList.add("hidden");
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
+  $("endQuizBtn").classList.remove("hidden");
+  $("endQuizBtn").classList.remove("hidden");
   renderQuiz();
 }
 function buildQuiz() {
@@ -798,6 +801,7 @@ async function finishQuiz() {
     attempts.unshift(Object.assign({ id: ref.id }, rec));
   } catch (e) {}
   $("quizBox").classList.add("hidden");
+  $("endQuizBtn").classList.add("hidden");
   $("quizResult").classList.remove("hidden");
   if (quizKind === "practice") {
     $("quizScore").textContent = "練習 · 短期記憶 — 答對 " + quizScore + " / " + quizQuestions.length + " 題（不計入狀態）";
@@ -822,6 +826,17 @@ $("startPracticeBtn").onclick = () => {
   buildPracticeQuiz();
 };
 $("retryBtn").onclick = () => { $("quizResult").classList.add("hidden"); $("quizSetup").classList.remove("hidden"); };
+// ---------- 小考中結束考試（2026-12-02） ----------
+// 中途離開：不算完成一次小考，不寫 quizHistory、不編分數、未答的題不算。
+// 已經答過的題目在答題當下已個別處理（正式小考才呼叫 applyAnswer），維持原樣，不另外補算。
+$("endQuizBtn").onclick = () => {
+  quizQuestions = []; quizIdx = 0; quizScore = 0; quizItems = [];
+  $("quizBox").classList.add("hidden");
+  $("quizResult").classList.add("hidden");
+  $("endQuizBtn").classList.add("hidden");
+  $("quizSetup").classList.remove("hidden");
+  buildQuizSources(); // 刷新可考字數／練習提示
+};
 function buildQuizSources() {
   const box = $("quizSourceChips");
   box.innerHTML = "";

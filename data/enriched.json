@@ -1,0 +1,1202 @@
+{
+"abandon": {
+"meaning": "放棄；拋棄",
+"phon": "/əˈbændən/",
+"ex": [
+{
+"en": "They had to abandon their car in the snow.",
+"zh": "他們不得不把車子棄置在雪地裡。"
+},
+{
+"en": "Please do not abandon your friends when they need help.",
+"zh": "朋友需要幫忙時，請不要拋棄他們。"
+},
+{
+"en": "The old factory was abandoned many years ago.",
+"zh": "那座舊工廠很多年前就被廢棄了。"
+}
+],
+"pos": "v.",
+"level": 4
+},
+"ability": {
+"meaning": "能力；才能",
+"phon": "/əˈbɪləti/",
+"ex": [
+{
+"en": "She has the ability to learn languages quickly.",
+"zh": "她有快速學習語言的能力。"
+},
+{
+"en": "His ability to solve problems surprised everyone.",
+"zh": "他解決問題的能力讓大家很驚訝。"
+},
+{
+"en": "Reading every day can improve your ability to understand English.",
+"zh": "每天閱讀可以提升你理解英文的能力。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"abroad": {
+"meaning": "到國外；在國外",
+"phon": "/əˈbrɔːd/",
+"ex": [
+{
+"en": "She is currently studying abroad in Canada.",
+"zh": "她目前在加拿大留學。"
+},
+{
+"en": "My brother wants to work abroad after he graduates.",
+"zh": "我哥哥畢業後想去國外工作。"
+},
+{
+"en": "Many students dream of traveling abroad one day.",
+"zh": "很多學生夢想有一天能出國旅行。"
+}
+],
+"pos": "adv.",
+"level": 1
+},
+"absent": {
+"meaning": "缺席的；不在的",
+"phon": "/ˈæbsənt/",
+"ex": [
+{
+"en": "Tom was absent from school yesterday.",
+"zh": "湯姆昨天沒來上學。"
+},
+{
+"en": "She was absent from the meeting because she was sick.",
+"zh": "她因為生病缺席了會議。"
+},
+{
+"en": "Two students were absent today, so the teacher took notes for them.",
+"zh": "今天有兩位學生缺席，所以老師幫他們做了筆記。"
+}
+],
+"pos": "adj./v.",
+"level": 2
+},
+"absorb": {
+"meaning": "吸收；使專心",
+"phon": "/əbˈzɔːrb/",
+"ex": [
+{
+"en": "Plants absorb water from the soil.",
+"zh": "植物從土壤中吸收水分。"
+},
+{
+"en": "A sponge can absorb a lot of water quickly.",
+"zh": "海綿可以很快吸收很多水。"
+},
+{
+"en": "It takes time to absorb all the new information in this lesson.",
+"zh": "要花一點時間才能吸收這堂課所有的新資訊。"
+}
+],
+"pos": "v.",
+"level": 4
+},
+"able": {
+"meaning": "能夠的；有能力的",
+"phon": "/ˈeɪbl/",
+"ex": [
+{
+"en": "Are you able to finish the work by Friday?",
+"zh": "你能在星期五前完成這份工作嗎？"
+},
+{
+"en": "She is able to speak three languages.",
+"zh": "她會說三種語言。"
+},
+{
+"en": "I was not able to sleep well last night.",
+"zh": "我昨晚睡不好。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"above": {
+"meaning": "在……上面；超過",
+"phon": "/əˈbʌv/",
+"ex": [
+{
+"en": "The picture hangs above the desk.",
+"zh": "那幅畫掛在書桌上方。"
+},
+{
+"en": "The temperature is above thirty degrees today.",
+"zh": "今天的氣溫超過三十度。"
+},
+{
+"en": "Please read the example above and answer the questions.",
+"zh": "請讀上面的例子，再回答問題。"
+}
+],
+"pos": "prep./adv./adj.",
+"level": 1
+},
+"across": {
+"meaning": "橫過；對面",
+"phon": "/əˈkrɔːs/",
+"ex": [
+{
+"en": "They walked across the bridge to the other side.",
+"zh": "他們走過橋到對岸。"
+},
+{
+"en": "The bank is across the street from the school.",
+"zh": "銀行在學校對面的街上。"
+},
+{
+"en": "A small boat sailed across the lake.",
+"zh": "一艘小船駛過湖面。"
+}
+],
+"pos": "prep./adv.",
+"level": 1
+},
+"act": {
+"meaning": "行動；演出；扮演",
+"phon": "/ækt/",
+"ex": [
+{
+"en": "We must act quickly to solve this problem.",
+"zh": "我們必須迅速行動來解決這個問題。"
+},
+{
+"en": "She will act the part of a teacher in the school play.",
+"zh": "她將在學校的話劇中扮演老師。"
+},
+{
+"en": "Think before you act, or you may regret it later.",
+"zh": "行動之前先想一想，否則以後可能會後悔。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"action": {
+"meaning": "行動；動作",
+"phon": "/ˈækʃn/",
+"ex": [
+{
+"en": "We need to take action to protect the environment.",
+"zh": "我們需要採取行動保護環境。"
+},
+{
+"en": "His quick action saved the little boy from danger.",
+"zh": "他迅速的行動救了小男孩一命。"
+},
+{
+"en": "The movie is full of action and excitement.",
+"zh": "這部電影充滿了動作場面和刺激情節。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"add": {
+"meaning": "增加；加",
+"phon": "/æd/",
+"ex": [
+{
+"en": "Please add some sugar to the coffee.",
+"zh": "請在咖啡裡加一點糖。"
+},
+{
+"en": "If you add three and four, you get seven.",
+"zh": "三加四等於七。"
+},
+{
+"en": "The teacher asked us to add one more example to our report.",
+"zh": "老師要我們在報告裡再加一個例子。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"afraid": {
+"meaning": "害怕的；擔心的",
+"phon": "/əˈfreɪd/",
+"ex": [
+{
+"en": "Are you afraid of the dark?",
+"zh": "你怕黑嗎？"
+},
+{
+"en": "I am afraid that I cannot come to the party tomorrow.",
+"zh": "恐怕我明天不能來參加派對。"
+},
+{
+"en": "Do not be afraid to ask questions in class.",
+"zh": "上課時不要害怕提問。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"afternoon": {
+"meaning": "下午",
+"phon": "/ˌæftərˈnuːn/",
+"ex": [
+{
+"en": "We have a math class this afternoon.",
+"zh": "今天下午我們有一堂數學課。"
+},
+{
+"en": "She usually takes a short walk in the afternoon.",
+"zh": "她下午通常會短暫散步。"
+},
+{
+"en": "It rained all afternoon, so we stayed at home.",
+"zh": "整整一個下午都在下雨，所以我們待在家裡。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"age": {
+"meaning": "年齡；年紀",
+"phon": "/eɪdʒ/",
+"ex": [
+{
+"en": "What is the age of your little sister?",
+"zh": "你妹妹幾歲？"
+},
+{
+"en": "At the age of sixteen, she started to learn the piano.",
+"zh": "她十六歲時開始學鋼琴。"
+},
+{
+"en": "People of all ages enjoy this beautiful park.",
+"zh": "各個年齡層的人都喜歡這座美麗的公園。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"air": {
+"meaning": "空氣",
+"phon": "/er/",
+"ex": [
+{
+"en": "Fresh air is good for your health.",
+"zh": "新鮮空氣對健康有益。"
+},
+{
+"en": "The air in the mountains is clean and cool.",
+"zh": "山裡的空氣乾淨又涼爽。"
+},
+{
+"en": "Please open the window and let in some air.",
+"zh": "請開窗讓一些空氣進來。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"airport": {
+"meaning": "機場",
+"phon": "/ˈerpɔːrt/",
+"ex": [
+{
+"en": "We arrived at the airport two hours early.",
+"zh": "我們提早兩小時到達機場。"
+},
+{
+"en": "Her father works at the airport near our town.",
+"zh": "她的爸爸在我們鎮附近的機場工作。"
+},
+{
+"en": "The airport is very busy during the holidays.",
+"zh": "假期期間機場非常忙碌。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"allow": {
+"meaning": "允許；讓",
+"phon": "/əˈlaʊ/",
+"ex": [
+{
+"en": "My parents do not allow me to stay out late.",
+"zh": "我父母不允許我晚歸。"
+},
+{
+"en": "The school does not allow students to use phones in class.",
+"zh": "學校不允許學生在課堂上使用手機。"
+},
+{
+"en": "Please allow me to help you with your homework.",
+"zh": "請讓我幫你做功課。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"almost": {
+"meaning": "幾乎；差不多",
+"phon": "/ˈɔːlmoʊst/",
+"ex": [
+{
+"en": "It is almost time for lunch.",
+"zh": "快到吃午飯的時間了。"
+},
+{
+"en": "She almost missed the bus this morning.",
+"zh": "她今天早上差點錯過公車。"
+},
+{
+"en": "Almost all the students passed the test.",
+"zh": "幾乎所有的學生都通過了考試。"
+}
+],
+"pos": "adv.",
+"level": 1
+},
+"always": {
+"meaning": "總是；一直",
+"phon": "/ˈɔːlweɪz/",
+"ex": [
+{
+"en": "She always gets up at six in the morning.",
+"zh": "她早上總是六點起床。"
+},
+{
+"en": "Always remember to bring your umbrella on rainy days.",
+"zh": "下雨天記得一定要帶傘。"
+},
+{
+"en": "He is always ready to help his classmates.",
+"zh": "他總是樂意幫助同學。"
+}
+],
+"pos": "adv.",
+"level": 1
+},
+"angry": {
+"meaning": "生氣的",
+"phon": "/ˈæŋɡri/",
+"ex": [
+{
+"en": "Why are you angry with me?",
+"zh": "你為什麼生我的氣？"
+},
+{
+"en": "The angry dog barked at the stranger.",
+"zh": "那隻生氣的狗對陌生人吠叫。"
+},
+{
+"en": "Do not make angry faces at your little brother.",
+"zh": "不要對你弟弟擺出生氣的臉。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"animal": {
+"meaning": "動物",
+"phon": "/ˈænɪml/",
+"ex": [
+{
+"en": "The dog is my favorite animal.",
+"zh": "狗是我最喜歡的動物。"
+},
+{
+"en": "Many wild animals live in the forest.",
+"zh": "許多野生動物住在森林裡。"
+},
+{
+"en": "We should be kind to every animal.",
+"zh": "我們應該善待每一種動物。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"another": {
+"meaning": "另一個；再一個",
+"phon": "/əˈnʌðər/",
+"ex": [
+{
+"en": "Would you like another cup of tea?",
+"zh": "你想再來一杯茶嗎？"
+},
+{
+"en": "She bought another book at the bookstore.",
+"zh": "她在書店又買了一本書。"
+},
+{
+"en": "Let us try another way to solve this problem.",
+"zh": "我們換另一種方法來解決這個問題吧。"
+}
+],
+"pos": "adj./pron.",
+"level": 1
+},
+"answer": {
+"meaning": "回答；答案",
+"phon": "/ˈænsər/",
+"ex": [
+{
+"en": "Please answer the question in English.",
+"zh": "請用英文回答這個問題。"
+},
+{
+"en": "I do not know the answer to this math problem.",
+"zh": "我不知道這道數學題的答案。"
+},
+{
+"en": "He answered my letter last week.",
+"zh": "他上週回了我的信。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"appear": {
+"meaning": "出現；似乎",
+"phon": "/əˈpɪr/",
+"ex": [
+{
+"en": "A rainbow appeared in the sky after the rain.",
+"zh": "雨後天空中出現了一道彩虹。"
+},
+{
+"en": "She appears to be happy today.",
+"zh": "她今天看起來很快樂。"
+},
+{
+"en": "The stars appear at night.",
+"zh": "星星在夜晚出現。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"apple": {
+"meaning": "蘋果",
+"phon": "/ˈæpl/",
+"ex": [
+{
+"en": "I eat an apple every morning.",
+"zh": "我每天早上吃一顆蘋果。"
+},
+{
+"en": "The apple on the table is red and sweet.",
+"zh": "桌上的蘋果又紅又甜。"
+},
+{
+"en": "She bought a bag of apples at the market.",
+"zh": "她在市場買了一袋蘋果。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"area": {
+"meaning": "地區；面積",
+"phon": "/ˈeriə/",
+"ex": [
+{
+"en": "This area is famous for its beautiful beaches.",
+"zh": "這個地區以美麗的海灘聞名。"
+},
+{
+"en": "The area of the park is very large.",
+"zh": "這座公園的面積很大。"
+},
+{
+"en": "Please do not play in this area; it is dangerous.",
+"zh": "請不要在這個地區玩，很危險。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"arm": {
+"meaning": "手臂；胳膊",
+"phon": "/ɑːrm/",
+"ex": [
+{
+"en": "He hurt his arm while playing basketball.",
+"zh": "他打籃球時傷了手臂。"
+},
+{
+"en": "She carried the baby in her arms.",
+"zh": "她用雙臂抱著嬰兒。"
+},
+{
+"en": "Raise your arm if you know the answer.",
+"zh": "如果你知道答案，請舉手。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"around": {
+"meaning": "在……周圍；大約",
+"phon": "/əˈraʊnd/",
+"ex": [
+{
+"en": "There are many trees around the school.",
+"zh": "學校周圍有很多樹。"
+},
+{
+"en": "We will meet at around three o'clock.",
+"zh": "我們大約三點見面。"
+},
+{
+"en": "The children ran around the playground happily.",
+"zh": "孩子們在操場上快樂地跑來跑去。"
+}
+],
+"pos": "prep./adv.",
+"level": 1
+},
+"arrive": {
+"meaning": "到達",
+"phon": "/əˈraɪv/",
+"ex": [
+{
+"en": "We will arrive in Taipei tomorrow morning.",
+"zh": "我們明天早上到達台北。"
+},
+{
+"en": "The train arrived at the station on time.",
+"zh": "火車準時到達車站。"
+},
+{
+"en": "Please arrive at school before eight o'clock.",
+"zh": "請在八點前到達學校。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"ask": {
+"meaning": "問；請求",
+"phon": "/æsk/",
+"ex": [
+{
+"en": "If you do not understand, please ask the teacher.",
+"zh": "如果你不懂，請問老師。"
+},
+{
+"en": "She asked me a difficult question.",
+"zh": "她問了我一個很難的問題。"
+},
+{
+"en": "May I ask you for some help?",
+"zh": "我可以請你幫個忙嗎？"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"attack": {
+"meaning": "攻擊；襲擊",
+"phon": "/əˈtæk/",
+"ex": [
+{
+"en": "The dog may attack strangers, so be careful.",
+"zh": "那隻狗可能會攻擊陌生人，要小心。"
+},
+{
+"en": "The small town was attacked by a storm last night.",
+"zh": "這個小鎮昨晚遭到暴風雨襲擊。"
+},
+{
+"en": "We should protect ourselves from a heart attack by eating well.",
+"zh": "我們應該吃得健康，預防心臟病發作。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"away": {
+"meaning": "離開；遠離",
+"phon": "/əˈweɪ/",
+"ex": [
+{
+"en": "Please put your toys away after you play.",
+"zh": "玩完後請把玩具收起來。"
+},
+{
+"en": "The birds flew away when we came near.",
+"zh": "我們靠近時，鳥兒飛走了。"
+},
+{
+"en": "My father is away on a business trip this week.",
+"zh": "我爸爸這週出差不在家。"
+}
+],
+"pos": "adv.",
+"level": 1
+},
+"baby": {
+"meaning": "嬰兒",
+"phon": "/ˈbeɪbi/",
+"ex": [
+{
+"en": "The baby is sleeping in the room.",
+"zh": "嬰兒正在房間裡睡覺。"
+},
+{
+"en": "She takes good care of her baby every day.",
+"zh": "她每天都細心照顧她的寶寶。"
+},
+{
+"en": "The baby cried because she was hungry.",
+"zh": "嬰兒因為餓了而哭了。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"back": {
+"meaning": "回來；背部；後面的",
+"phon": "/bæk/",
+"ex": [
+{
+"en": "Please come back home before dark.",
+"zh": "請在天黑前回家。"
+},
+{
+"en": "He hurt his back when he fell down.",
+"zh": "他跌倒時傷了背。"
+},
+{
+"en": "The back door of the house is open.",
+"zh": "房子的後門開著。"
+}
+],
+"pos": "adv./n./v./adj.",
+"level": 1
+},
+"bad": {
+"meaning": "壞的；不好的",
+"phon": "/bæd/",
+"ex": [
+{
+"en": "Smoking is bad for your health.",
+"zh": "抽菸對健康不好。"
+},
+{
+"en": "I had a bad cold last week.",
+"zh": "我上週得了重感冒。"
+},
+{
+"en": "Do not say bad words to your friends.",
+"zh": "不要對朋友說難聽的話。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"absence": {
+"meaning": "缺席；不在",
+"phon": "/ˈæbsəns/",
+"ex": [
+{
+"en": "His absence from class worried the teacher.",
+"zh": "他缺課讓老師很擔心。"
+},
+{
+"en": "In the absence of her mother, she cooked dinner herself.",
+"zh": "媽媽不在的時候，她自己煮晚餐。"
+},
+{
+"en": "The teacher noticed his long absence and called his parents.",
+"zh": "老師注意到他長時間缺席，便打電話給他的父母。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"accept": {
+"meaning": "接受；承認",
+"phon": "/əkˈsept/",
+"ex": [
+{
+"en": "Please accept my thanks for your help.",
+"zh": "請接受我對你幫助的感謝。"
+},
+{
+"en": "She accepted the job offer from the company.",
+"zh": "她接受了那家公司的工作邀請。"
+},
+{
+"en": "We cannot accept your excuse this time.",
+"zh": "這次我們不能接受你的藉口。"
+}
+],
+"pos": "v.",
+"level": 2
+},
+"accident": {
+"meaning": "意外；事故",
+"phon": "/ˈæksɪdənt/",
+"ex": [
+{
+"en": "He broke his leg in a car accident.",
+"zh": "他在一場車禍中摔斷了腿。"
+},
+{
+"en": "I met my old friend by accident at the market.",
+"zh": "我在市場偶然遇到了老朋友。"
+},
+{
+"en": "Please drive carefully to avoid an accident.",
+"zh": "請小心駕駛，避免發生事故。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"active": {
+"meaning": "積極的；活躍的",
+"phon": "/ˈæktɪv/",
+"ex": [
+{
+"en": "She is an active member of the English club.",
+"zh": "她是英文社的積極成員。"
+},
+{
+"en": "Playing sports keeps you active and healthy.",
+"zh": "運動讓你保持活躍和健康。"
+},
+{
+"en": "The volcano is still active after many years.",
+"zh": "這座火山多年後仍然活躍。"
+}
+],
+"pos": "adj.",
+"level": 2
+},
+"activity": {
+"meaning": "活動",
+"phon": "/ækˈtɪvəti/",
+"ex": [
+{
+"en": "Swimming is my favorite outdoor activity.",
+"zh": "游泳是我最喜歡的戶外活動。"
+},
+{
+"en": "The school plans many activities for students every year.",
+"zh": "學校每年為學生安排許多活動。"
+},
+{
+"en": "What activity do you enjoy most on weekends?",
+"zh": "週末你最喜歡什麼活動？"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"address": {
+"meaning": "地址；稱呼；演講",
+"phon": "/əˈdres/",
+"ex": [
+{
+"en": "Please write your home address on this form.",
+"zh": "請在這張表上寫下你的家庭地址。"
+},
+{
+"en": "The teacher will address the students at the meeting.",
+"zh": "老師將在會議上向學生們致詞。"
+},
+{
+"en": "Do you know the address of the new library?",
+"zh": "你知道新圖書館的地址嗎？"
+}
+],
+"pos": "v./n.",
+"level": 2
+},
+"admit": {
+"meaning": "承認；准許進入",
+"phon": "/ədˈmɪt/",
+"ex": [
+{
+"en": "He admitted that he had made a mistake.",
+"zh": "他承認自己犯了一個錯誤。"
+},
+{
+"en": "This ticket admits two people to the museum.",
+"zh": "這張票可以讓兩個人進入博物館。"
+},
+{
+"en": "She was admitted to her dream high school last year.",
+"zh": "她去年考上了夢想中的高中。"
+}
+],
+"pos": "v.",
+"level": 2
+},
+"adult": {
+"meaning": "成年人",
+"phon": "/əˈdʌlt/",
+"ex": [
+{
+"en": "Only adults can drive a car in Taiwan.",
+"zh": "在台灣只有成年人才能開車。"
+},
+{
+"en": "He became an adult when he turned eighteen.",
+"zh": "他滿十八歲時成了成年人。"
+},
+{
+"en": "The movie is for adults, not for children.",
+"zh": "這部電影是給成年人看的，不是給兒童的。"
+}
+],
+"pos": "n./adj.",
+"level": 2
+},
+"advice": {
+"meaning": "建議；忠告",
+"phon": "/ədˈvaɪs/",
+"ex": [
+{
+"en": "Can you give me some advice on learning English?",
+"zh": "你能給我一些學英文的建議嗎？"
+},
+{
+"en": "She followed her teacher's advice and studied hard.",
+"zh": "她聽從老師的建議，努力讀書。"
+},
+{
+"en": "Good advice is easy to give but hard to follow.",
+"zh": "好的建議容易給，卻很難做到。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"advance": {
+"meaning": "前進；進步；預先的",
+"phon": "/ədˈvæns/",
+"ex": [
+{
+"en": "Science has made great advances in recent years.",
+"zh": "近年來科學取得了很大的進步。"
+},
+{
+"en": "The army advanced slowly toward the city.",
+"zh": "軍隊緩緩向城市前進。"
+},
+{
+"en": "Please book your ticket in advance during the holidays.",
+"zh": "假期期間請提前訂票。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"aboard": {
+"meaning": "在船（飛機、車）上",
+"phon": "/əˈbɔːrd/",
+"ex": [
+{
+"en": "Welcome aboard! Please take your seat.",
+"zh": "歡迎搭乘！請就座。"
+},
+{
+"en": "All the passengers aboard the plane were safe.",
+"zh": "飛機上的所有乘客都平安。"
+},
+{
+"en": "We went aboard the ship at nine in the morning.",
+"zh": "我們早上九點登上了船。"
+}
+],
+"pos": "prep./adv.",
+"level": 3
+},
+"accurate": {
+"meaning": "準確的；精確的",
+"phon": "/ˈækjərət/",
+"ex": [
+{
+"en": "Your answer is accurate. Well done!",
+"zh": "你的答案很準確，做得好！"
+},
+{
+"en": "The weather report is usually accurate.",
+"zh": "天氣預報通常很準確。"
+},
+{
+"en": "Please give me an accurate number, not a guess.",
+"zh": "請給我一個準確的數字，不要猜。"
+}
+],
+"pos": "adj.",
+"level": 3
+},
+"admire": {
+"meaning": "欣賞；欽佩",
+"phon": "/ədˈmaɪər/",
+"ex": [
+{
+"en": "I admire her for her hard work and kindness.",
+"zh": "我欽佩她的努力和善良。"
+},
+{
+"en": "We stopped to admire the beautiful sunset.",
+"zh": "我們停下來欣賞美麗的日落。"
+},
+{
+"en": "Many students admire their English teacher.",
+"zh": "許多學生很敬佩他們的英文老師。"
+}
+],
+"pos": "v.",
+"level": 3
+},
+"adventure": {
+"meaning": "冒險；奇遇",
+"phon": "/ədˈventʃər/",
+"ex": [
+{
+"en": "Climbing the high mountain was a great adventure.",
+"zh": "爬那座高山是一次很棒的冒險。"
+},
+{
+"en": "The book tells the story of a boy's adventure in the forest.",
+"zh": "這本書講述一個男孩在森林裡的冒險故事。"
+},
+{
+"en": "Are you ready for an adventure this summer?",
+"zh": "今年夏天你準備好去冒險了嗎？"
+}
+],
+"pos": "n.",
+"level": 3
+},
+"advantage": {
+"meaning": "優點；優勢",
+"phon": "/ədˈvæntɪdʒ/",
+"ex": [
+{
+"en": "Knowing two languages is a great advantage.",
+"zh": "會兩種語言是一大優勢。"
+},
+{
+"en": "The tall player has an advantage in basketball.",
+"zh": "高個子球員在籃球上有優勢。"
+},
+{
+"en": "Take advantage of your free time to read more books.",
+"zh": "利用你的空閒時間多讀書。"
+}
+],
+"pos": "n.",
+"level": 3
+},
+"advanced": {
+"meaning": "高級的；先進的",
+"phon": "/ədˈvænst/",
+"ex": [
+{
+"en": "She is taking an advanced English course this year.",
+"zh": "她今年修了一門進階英文課程。"
+},
+{
+"en": "This country has advanced technology in many areas.",
+"zh": "這個國家在許多領域擁有先進的科技。"
+},
+{
+"en": "The advanced class is not easy, but it is very useful.",
+"zh": "進階班不容易，但非常有用。"
+}
+],
+"pos": "adj.",
+"level": 3
+},
+"advise": {
+"meaning": "建議；勸告",
+"phon": "/ədˈvaɪz/",
+"ex": [
+{
+"en": "The doctor advised him to rest for a few days.",
+"zh": "醫生建議他休息幾天。"
+},
+{
+"en": "I advise you to study a little every day.",
+"zh": "我建議你每天讀一點書。"
+},
+{
+"en": "She advised me not to go out alone at night.",
+"zh": "她勸我晚上不要單獨外出。"
+}
+],
+"pos": "v.",
+"level": 3
+},
+"afford": {
+"meaning": "負擔得起",
+"phon": "/əˈfɔːrd/",
+"ex": [
+{
+"en": "I cannot afford to buy a new bike now.",
+"zh": "我現在買不起一輛新腳踏車。"
+},
+{
+"en": "Can we afford a trip to Japan this year?",
+"zh": "我們今年負擔得起去日本旅行嗎？"
+},
+{
+"en": "Many families cannot afford expensive English classes.",
+"zh": "許多家庭負擔不起昂貴的英文課。"
+}
+],
+"pos": "v.",
+"level": 3
+},
+"aim": {
+"meaning": "目標；瞄準",
+"phon": "/eɪm/",
+"ex": [
+{
+"en": "Her aim is to become a doctor one day.",
+"zh": "她的目標是有一天成為醫生。"
+},
+{
+"en": "We should aim high and work hard every day.",
+"zh": "我們應該立定高遠目標，每天努力。"
+},
+{
+"en": "The player aimed at the basket and threw the ball.",
+"zh": "球員瞄準籃框，把球投了出去。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"alarm": {
+"meaning": "警報；鬧鐘；使驚恐",
+"phon": "/əˈlɑːrm/",
+"ex": [
+{
+"en": "My alarm clock rings at six every morning.",
+"zh": "我的鬧鐘每天早上六點響。"
+},
+{
+"en": "The fire alarm went off, and everyone left the building.",
+"zh": "火災警報響了，大家都離開了大樓。"
+},
+{
+"en": "Do not be alarmed; the sound is only a test.",
+"zh": "不要驚慌，那聲音只是一次測試。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"absolute": {
+"meaning": "絕對的；完全的",
+"phon": "/ˈæbsəluːt/",
+"ex": [
+{
+"en": "The king had absolute power over his people.",
+"zh": "國王對人民擁有絕對的權力。"
+},
+{
+"en": "It is an absolute fact that the earth moves around the sun.",
+"zh": "地球繞著太陽轉是絕對的事實。"
+},
+{
+"en": "There was absolute silence in the classroom during the test.",
+"zh": "考試時教室裡一片寂靜。"
+}
+],
+"pos": "adj.",
+"level": 4
+},
+"abstract": {
+"meaning": "抽象的",
+"phon": "/ˈæbstrækt/",
+"ex": [
+{
+"en": "Love is an abstract idea; you cannot touch it.",
+"zh": "愛是一個抽象的概念，你摸不到它。"
+},
+{
+"en": "The painting is too abstract for me to understand.",
+"zh": "這幅畫太抽象了，我看不懂。"
+},
+{
+"en": "Happiness and freedom are abstract words.",
+"zh": "幸福和自由都是抽象的詞。"
+}
+],
+"pos": "adj.",
+"level": 4
+},
+"accent": {
+"meaning": "口音；重音",
+"phon": "/ˈæksent/",
+"ex": [
+{
+"en": "She speaks English with a strong accent.",
+"zh": "她說英文帶著很重的口音。"
+},
+{
+"en": "The accent of this word falls on the first part.",
+"zh": "這個字的重音在第一個音節。"
+},
+{
+"en": "People from different places may have different accents.",
+"zh": "不同地方的人可能有不同的口音。"
+}
+],
+"pos": "n.",
+"level": 4
+},
+"access": {
+"meaning": "進入；使用權；通道",
+"phon": "/ˈækses/",
+"ex": [
+{
+"en": "Students can access the library after school.",
+"zh": "學生放學後可以使用圖書館。"
+},
+{
+"en": "The internet gives us easy access to a lot of information.",
+"zh": "網路讓我們很容易取得許多資訊。"
+},
+{
+"en": "The only access to the village is a small road.",
+"zh": "通往這個村莊的唯一通道是一條小路。"
+}
+],
+"pos": "n./v.",
+"level": 4
+},
+"academic": {
+"meaning": "學術的；學業的",
+"phon": "/ˌækəˈdemɪk/",
+"ex": [
+{
+"en": "She has excellent academic results in all subjects.",
+"zh": "她各科的學業成績都非常優秀。"
+},
+{
+"en": "The academic year starts in September in Taiwan.",
+"zh": "台灣的學年從九月開始。"
+},
+{
+"en": "He plans to have an academic career at a university.",
+"zh": "他計畫在大學從事學術工作。"
+}
+],
+"pos": "adj.",
+"level": 4
+}
+}

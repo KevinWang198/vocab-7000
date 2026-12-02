@@ -15738,5 +15738,1205 @@
     ],
     "pos": "v.",
     "level": 3
+  },
+  "assembly": {
+    "meaning": "集會；裝配",
+    "phon": "/əˈsembli/",
+    "ex": [
+      {
+        "en": "The whole school met in the hall for the morning assembly.",
+        "zh": "全校師生早上在禮堂集合開朝會。"
+      },
+      {
+        "en": "The assembly of the new bike took about an hour.",
+        "zh": "組裝這輛新腳踏車花了大約一小時。"
+      },
+      {
+        "en": "Workers in the factory are busy with the assembly of cars.",
+        "zh": "工廠裡的工人正忙著組裝汽車。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "widen": {
+    "meaning": "加寬；變寬",
+    "phon": "/ˈwaɪdən/",
+    "ex": [
+      {
+        "en": "The city plans to widen this road next year.",
+        "zh": "市政府計畫明年把這條路加寬。"
+      },
+      {
+        "en": "Her eyes widened in surprise when she saw the gift.",
+        "zh": "她看到禮物時，眼睛驚訝地睜大了。"
+      },
+      {
+        "en": "The river widens as it flows toward the sea.",
+        "zh": "這條河越往大海流就變得越寬。"
+      }
+    ],
+    "pos": "v.",
+    "level": 3
+  },
+  "bulk": {
+    "meaning": "大量；大批",
+    "phon": "/bʌlk/",
+    "ex": [
+      {
+        "en": "The bulk of the students come to school by bus.",
+        "zh": "大部分學生都搭公車上學。"
+      },
+      {
+        "en": "Buying rice in bulk is cheaper than buying a small bag.",
+        "zh": "大量購買白米比買小包裝便宜。"
+      },
+      {
+        "en": "The bulk of the work was finished before noon.",
+        "zh": "大部分工作在中午前就完成了。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "essence": {
+    "meaning": "本質；精華",
+    "phon": "/ˈesəns/",
+    "ex": [
+      {
+        "en": "The essence of this story is about friendship.",
+        "zh": "這個故事的精華是關於友誼。"
+      },
+      {
+        "en": "Hard work is the essence of success.",
+        "zh": "努力是成功的本質。"
+      },
+      {
+        "en": "In essence, the plan is simple: study a little every day.",
+        "zh": "基本上，這個計畫很簡單：每天讀一點書。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "timber": {
+    "meaning": "木材；木料",
+    "phon": "/ˈtɪmbər/",
+    "ex": [
+      {
+        "en": "The house is built of strong timber.",
+        "zh": "這棟房子是用堅固的木材建造的。"
+      },
+      {
+        "en": "Workers cut timber in the forest and carried it away.",
+        "zh": "工人們在森林裡砍伐木材並運走。"
+      },
+      {
+        "en": "This table is made from fine timber.",
+        "zh": "這張桌子是用優質木材做的。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "realm": {
+    "meaning": "領域；王國",
+    "phon": "/relm/",
+    "ex": [
+      {
+        "en": "Music is a realm where she feels free.",
+        "zh": "音樂是讓她感到自由的領域。"
+      },
+      {
+        "en": "Scientists are exploring new realms of space.",
+        "zh": "科學家正在探索太空的新領域。"
+      },
+      {
+        "en": "The king ruled over a large realm for many years.",
+        "zh": "國王統治一個大王國很多年。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "chaos": {
+    "meaning": "混亂；雜亂",
+    "phon": "/ˈkeɪɒs/",
+    "ex": [
+      {
+        "en": "The classroom was in chaos after the fire alarm rang.",
+        "zh": "火災警報響起後，教室裡一片混亂。"
+      },
+      {
+        "en": "Traffic chaos followed the heavy rain.",
+        "zh": "大雨過後交通一片混亂。"
+      },
+      {
+        "en": "Without a plan, the party turned into chaos.",
+        "zh": "沒有計畫，派對變得一片混亂。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "memorial": {
+    "meaning": "紀念的；紀念碑",
+    "phon": "/məˈmɔːriəl/",
+    "ex": [
+      {
+        "en": "A memorial was built to honor the soldiers.",
+        "zh": "人們建了一座紀念碑來紀念士兵。"
+      },
+      {
+        "en": "We visited a memorial hall for the famous writer.",
+        "zh": "我們參觀了為著名作家設立的紀念館。"
+      },
+      {
+        "en": "The school held a memorial service for its founder.",
+        "zh": "學校為創辦人舉行了紀念儀式。"
+      }
+    ],
+    "pos": "adj./n.",
+    "level": 4
+  },
+  "temptation": {
+    "meaning": "誘惑",
+    "phon": "/tempˈteɪʃən/",
+    "ex": [
+      {
+        "en": "It is hard to resist the temptation of ice cream on a hot day.",
+        "zh": "在炎熱的日子裡，很難抗拒冰淇淋的誘惑。"
+      },
+      {
+        "en": "He gave in to the temptation to play games instead of studying.",
+        "zh": "他抵擋不住誘惑，放下書本去打遊戲。"
+      },
+      {
+        "en": "The temptation to quit was strong, but she kept going.",
+        "zh": "想放棄的誘惑很強烈，但她還是堅持下去了。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "scenery": {
+    "meaning": "風景；景色",
+    "phon": "/ˈsiːnəri/",
+    "ex": [
+      {
+        "en": "The scenery along the east coast is beautiful.",
+        "zh": "東海岸沿途的風景很美。"
+      },
+      {
+        "en": "We stopped to take photos of the mountain scenery.",
+        "zh": "我們停下來拍山景的照片。"
+      },
+      {
+        "en": "The scenery from the top of the hill is amazing.",
+        "zh": "從山頂看出去的景色令人驚嘆。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "semester": {
+    "meaning": "學期",
+    "phon": "/sɪˈmestər/",
+    "ex": [
+      {
+        "en": "This semester, I have six subjects to study.",
+        "zh": "這個學期，我有六個科目要讀。"
+      },
+      {
+        "en": "The new semester starts on the first of September.",
+        "zh": "新學期從九月一日開始。"
+      },
+      {
+        "en": "She got good grades last semester.",
+        "zh": "她上學期成績很好。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "intensive": {
+    "meaning": "密集的；加強的",
+    "phon": "/ɪnˈtensɪv/",
+    "ex": [
+      {
+        "en": "She took an intensive English course during the summer.",
+        "zh": "她暑假參加了一個密集英語課程。"
+      },
+      {
+        "en": "The team did intensive training before the game.",
+        "zh": "比賽前，隊伍做了密集訓練。"
+      },
+      {
+        "en": "Intensive study for two weeks helped him pass the test.",
+        "zh": "兩週的密集讀書幫助他通過了測驗。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 4
+  },
+  "wealthy": {
+    "meaning": "富有的",
+    "phon": "/ˈwelθi/",
+    "ex": [
+      {
+        "en": "The wealthy man built a school in his hometown.",
+        "zh": "這位富有的人在家鄉建了一所學校。"
+      },
+      {
+        "en": "She comes from a wealthy family, but she works hard.",
+        "zh": "她來自富裕的家庭，但她很努力工作。"
+      },
+      {
+        "en": "A wealthy country can spend more on education.",
+        "zh": "富有的國家可以在教育上花更多錢。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 3
+  },
+  "evolve": {
+    "meaning": "演變；進化",
+    "phon": "/ɪˈvɒlv/",
+    "ex": [
+      {
+        "en": "Birds evolved from dinosaurs millions of years ago.",
+        "zh": "鳥類在數百萬年前從恐龍演變而來。"
+      },
+      {
+        "en": "The Internet has evolved quickly in the last twenty years.",
+        "zh": "網際網路在過去二十年裡迅速發展。"
+      },
+      {
+        "en": "His ideas evolved as he read more books.",
+        "zh": "隨著他讀的書越來越多，他的想法也逐漸改變。"
+      }
+    ],
+    "pos": "v.",
+    "level": 5
+  },
+  "document": {
+    "meaning": "文件；記錄",
+    "phon": "/ˈdɒkjumənt/",
+    "ex": [
+      {
+        "en": "Please read this document carefully before you sign it.",
+        "zh": "請在簽名前仔細閱讀這份文件。"
+      },
+      {
+        "en": "The teacher asked us to document our experiment results.",
+        "zh": "老師要我們把實驗結果記錄下來。"
+      },
+      {
+        "en": "You need a document to prove your age.",
+        "zh": "你需要一份文件來證明你的年齡。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 5
+  },
+  "fluid": {
+    "meaning": "流體；流動的",
+    "phon": "/ˈfluːɪd/",
+    "ex": [
+      {
+        "en": "Water and air are both fluids.",
+        "zh": "水和空氣都是流體。"
+      },
+      {
+        "en": "Please drink plenty of fluids when you have a fever.",
+        "zh": "發燒時請多喝流質飲料。"
+      },
+      {
+        "en": "Her English is fluent, but her writing is not yet fluid.",
+        "zh": "她的英語口語流利，但寫作還不夠流暢。"
+      }
+    ],
+    "pos": "n./adj.",
+    "level": 5
+  },
+  "disclose": {
+    "meaning": "透露；揭露",
+    "phon": "/dɪsˈkləʊz/",
+    "ex": [
+      {
+        "en": "The company refused to disclose the price of the new phone.",
+        "zh": "這家公司拒絕透露新手機的價格。"
+      },
+      {
+        "en": "Please do not disclose your password to anyone.",
+        "zh": "請不要向任何人透露你的密碼。"
+      },
+      {
+        "en": "The report discloses the names of the winners.",
+        "zh": "這份報告公布了獲獎者的名字。"
+      }
+    ],
+    "pos": "v.",
+    "level": 5
+  },
+  "junior": {
+    "meaning": "年少的；低年級的；晚輩",
+    "phon": "/ˈdʒuːniər/",
+    "ex": [
+      {
+        "en": "My brother is a junior high school student.",
+        "zh": "我弟弟是國中生。"
+      },
+      {
+        "en": "She is the junior member of the team.",
+        "zh": "她是隊伍裡資歷最淺的成員。"
+      },
+      {
+        "en": "Junior students should learn from the seniors.",
+        "zh": "低年級學生應該向學長姐學習。"
+      }
+    ],
+    "pos": "adj./n.",
+    "level": 3
+  },
+  "compulsory": {
+    "meaning": "義務的；強制的",
+    "phon": "/kəmˈpʌlsəri/",
+    "ex": [
+      {
+        "en": "English is a compulsory subject in Taiwan.",
+        "zh": "英語在台灣是必修科目。"
+      },
+      {
+        "en": "School is compulsory for children between six and fifteen.",
+        "zh": "六到十五歲的孩子必須上學。"
+      },
+      {
+        "en": "Wearing a helmet is compulsory for motorcycle riders.",
+        "zh": "騎機車戴安全帽是強制規定的。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 5
+  },
+  "cushion": {
+    "meaning": "墊子；坐墊",
+    "phon": "/ˈkʊʃən/",
+    "ex": [
+      {
+        "en": "Put a cushion on the chair to make it more comfortable.",
+        "zh": "在椅子上放個墊子，讓它更舒服。"
+      },
+      {
+        "en": "She sat on a soft cushion by the window.",
+        "zh": "她坐在窗邊的軟墊上。"
+      },
+      {
+        "en": "The sofa has four colorful cushions.",
+        "zh": "沙發上有四個彩色的墊子。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 4
+  },
+  "fame": {
+    "meaning": "名聲；名氣",
+    "phon": "/feɪm/",
+    "ex": [
+      {
+        "en": "The singer became famous and gained fame around the world.",
+        "zh": "這位歌手成名了，在世界各地獲得名氣。"
+      },
+      {
+        "en": "He does not care about fame or money.",
+        "zh": "他不在乎名聲或金錢。"
+      },
+      {
+        "en": "Her fame grew after she won the singing contest.",
+        "zh": "她贏得歌唱比賽後名氣越來越大。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "cricket": {
+    "meaning": "蟋蟀；板球",
+    "phon": "/ˈkrɪkɪt/",
+    "ex": [
+      {
+        "en": "We could hear a cricket singing in the grass at night.",
+        "zh": "晚上我們聽見草叢裡有蟋蟀在叫。"
+      },
+      {
+        "en": "Cricket is a popular sport in India.",
+        "zh": "板球在印度是很受歡迎的運動。"
+      },
+      {
+        "en": "The cricket jumped out of the box and ran away.",
+        "zh": "蟋蟀從盒子裡跳出來跑走了。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "cheerful": {
+    "meaning": "開朗的；愉快的",
+    "phon": "/ˈtʃɪəfəl/",
+    "ex": [
+      {
+        "en": "She is a cheerful girl who always smiles.",
+        "zh": "她是個開朗的女孩，總是面帶笑容。"
+      },
+      {
+        "en": "The cheerful music made everyone happy.",
+        "zh": "愉快的音樂讓大家都很開心。"
+      },
+      {
+        "en": "He gave a cheerful greeting to his classmates.",
+        "zh": "他愉快地向同學們打招呼。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 3
+  },
+  "profitable": {
+    "meaning": "有利可圖的；賺錢的",
+    "phon": "/ˈprɒfɪtəbəl/",
+    "ex": [
+      {
+        "en": "The small shop became profitable after one year.",
+        "zh": "這家小店一年後開始賺錢。"
+      },
+      {
+        "en": "Selling drinks at the fair was a profitable idea.",
+        "zh": "在園遊會賣飲料是個賺錢的主意。"
+      },
+      {
+        "en": "A profitable business needs good planning.",
+        "zh": "賺錢的生意需要良好的規劃。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 4
+  },
+  "publisher": {
+    "meaning": "出版商；發行人",
+    "phon": "/ˈpʌblɪʃər/",
+    "ex": [
+      {
+        "en": "The publisher printed one million copies of the book.",
+        "zh": "出版商印了一百萬本這本書。"
+      },
+      {
+        "en": "She works for a famous publisher in Taipei.",
+        "zh": "她在台北一家著名的出版社工作。"
+      },
+      {
+        "en": "The publisher decided to sell the book online.",
+        "zh": "出版商決定在網路上販售這本書。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "procedure": {
+    "meaning": "程序；手續",
+    "phon": "/prəˈsiːdʒər/",
+    "ex": [
+      {
+        "en": "Please follow the procedure to borrow a book.",
+        "zh": "請按照程序借書。"
+      },
+      {
+        "en": "The procedure for joining the club is very simple.",
+        "zh": "加入社團的手續非常簡單。"
+      },
+      {
+        "en": "Doctors must follow a strict procedure before surgery.",
+        "zh": "醫生在手術前必須遵守嚴格的程序。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "passive": {
+    "meaning": "被動的；消極的",
+    "phon": "/ˈpæsɪv/",
+    "ex": [
+      {
+        "en": "In a passive sentence, the subject receives the action.",
+        "zh": "在被動句中，主詞是動作的接受者。"
+      },
+      {
+        "en": "He took a passive role in the group and said nothing.",
+        "zh": "他在小組裡扮演被動的角色，什麼也沒說。"
+      },
+      {
+        "en": "Smoking is bad for you, and passive smoking is bad too.",
+        "zh": "吸菸對你不好，二手菸也不好。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 4
+  },
+  "accidental": {
+    "meaning": "意外的；偶然的",
+    "phon": "/ˌæksɪˈdentəl/",
+    "ex": [
+      {
+        "en": "It was an accidental meeting; we did not plan it.",
+        "zh": "那是一次偶然的相遇，我們並沒有計畫。"
+      },
+      {
+        "en": "The fire was accidental, not started on purpose.",
+        "zh": "這場火災是意外的，不是故意引起的。"
+      },
+      {
+        "en": "An accidental fall broke his arm.",
+        "zh": "一次意外的跌倒摔斷了他的手臂。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 4
+  },
+  "determine": {
+    "meaning": "決定；確定",
+    "phon": "/dɪˈtɜːmɪn/",
+    "ex": [
+      {
+        "en": "Hard work will determine your success.",
+        "zh": "努力將決定你的成功。"
+      },
+      {
+        "en": "We need to determine the date of the school trip.",
+        "zh": "我們需要確定校外教學的日期。"
+      },
+      {
+        "en": "The test will determine which class you are in.",
+        "zh": "這次測驗將決定你在哪一個班級。"
+      }
+    ],
+    "pos": "v.",
+    "level": 3
+  },
+  "continental": {
+    "meaning": "大陸的；洲際的",
+    "phon": "/ˌkɒntɪˈnentəl/",
+    "ex": [
+      {
+        "en": "A continental breakfast usually has bread and coffee.",
+        "zh": "歐陸式早餐通常有麵包和咖啡。"
+      },
+      {
+        "en": "The continental climate is cold in winter and hot in summer.",
+        "zh": "大陸性氣候冬天冷、夏天熱。"
+      },
+      {
+        "en": "They took a continental flight across Europe.",
+        "zh": "他們搭乘了一班橫越歐洲大陸的航班。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 5
+  },
+  "jury": {
+    "meaning": "陪審團",
+    "phon": "/ˈdʒʊəri/",
+    "ex": [
+      {
+        "en": "The jury found the man not guilty.",
+        "zh": "陪審團判定那名男子無罪。"
+      },
+      {
+        "en": "Twelve people were chosen to be on the jury.",
+        "zh": "十二個人被選為陪審團成員。"
+      },
+      {
+        "en": "The jury will meet again tomorrow to discuss the case.",
+        "zh": "陪審團明天將再開會討論這個案子。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "symbolic": {
+    "meaning": "象徵的；象徵性的",
+    "phon": "/sɪmˈbɒlɪk/",
+    "ex": [
+      {
+        "en": "The dove is a symbolic bird of peace.",
+        "zh": "鴿子是和平的象徵。"
+      },
+      {
+        "en": "The red rose has symbolic meaning in many cultures.",
+        "zh": "紅玫瑰在許多文化中具有象徵意義。"
+      },
+      {
+        "en": "The gift was symbolic; its value was not in money.",
+        "zh": "這份禮物具有象徵意義，它的價值不在金錢。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 5
+  },
+  "passport": {
+    "meaning": "護照",
+    "phon": "/ˈpɑːspɔːt/",
+    "ex": [
+      {
+        "en": "You need a passport to travel to another country.",
+        "zh": "去另一個國家旅行需要護照。"
+      },
+      {
+        "en": "Please keep your passport safe during the trip.",
+        "zh": "旅行期間請妥善保管你的護照。"
+      },
+      {
+        "en": "Her passport will expire next year, so she must renew it.",
+        "zh": "她的護照明年到期，所以她必須換發。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "journey": {
+    "meaning": "旅程；旅行",
+    "phon": "/ˈdʒɜːni/",
+    "ex": [
+      {
+        "en": "The journey from Taipei to Kaohsiung takes two hours by train.",
+        "zh": "從台北到高雄搭火車要兩個小時。"
+      },
+      {
+        "en": "They had a long journey across the desert.",
+        "zh": "他們經歷了一段橫越沙漠的長途旅行。"
+      },
+      {
+        "en": "Learning English is a long journey, so be patient.",
+        "zh": "學英文是一段漫長的旅程，所以要有耐心。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 3
+  },
+  "ultimate": {
+    "meaning": "最終的；極限的",
+    "phon": "/ˈʌltɪmət/",
+    "ex": [
+      {
+        "en": "The ultimate goal of the project is to help poor children.",
+        "zh": "這個計畫的最終目標是幫助貧困兒童。"
+      },
+      {
+        "en": "Winning the game was the ultimate prize for the team.",
+        "zh": "贏得比賽是這支隊伍的最終獎賞。"
+      },
+      {
+        "en": "She reached the ultimate level in the video game.",
+        "zh": "她在電動遊戲中達到了最高等級。"
+      }
+    ],
+    "pos": "adj./n.",
+    "level": 5
+  },
+  "cinema": {
+    "meaning": "電影院；電影",
+    "phon": "/ˈsɪnəmə/",
+    "ex": [
+      {
+        "en": "We went to the cinema to watch a new movie.",
+        "zh": "我們去電影院看了一部新電影。"
+      },
+      {
+        "en": "The cinema near my house is big and clean.",
+        "zh": "我家附近的電影院又大又乾淨。"
+      },
+      {
+        "en": "Cinema is a popular way to spend the weekend.",
+        "zh": "看電影是度過週末的熱門方式。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "manufacturer": {
+    "meaning": "製造商",
+    "phon": "/ˌmænjʊˈfæktʃərər/",
+    "ex": [
+      {
+        "en": "The manufacturer makes shoes in this factory.",
+        "zh": "這家製造商在這間工廠生產鞋子。"
+      },
+      {
+        "en": "A car manufacturer in Japan is famous all over the world.",
+        "zh": "日本的一家汽車製造商聞名全世界。"
+      },
+      {
+        "en": "The manufacturer will fix the phone for free.",
+        "zh": "製造商會免費修理這支手機。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "citizenship": {
+    "meaning": "公民身分；國籍",
+    "phon": "/ˈsɪtɪzənʃɪp/",
+    "ex": [
+      {
+        "en": "He has Taiwanese citizenship because he was born here.",
+        "zh": "他因為在這裡出生，所以有台灣國籍。"
+      },
+      {
+        "en": "She applied for American citizenship last year.",
+        "zh": "她去年申請了美國公民身分。"
+      },
+      {
+        "en": "Citizenship gives you the right to vote.",
+        "zh": "公民身分賦予你投票的權利。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "ego": {
+    "meaning": "自我；自尊",
+    "phon": "/ˈiːɡəʊ/",
+    "ex": [
+      {
+        "en": "His ego was hurt when he lost the game.",
+        "zh": "他輸掉比賽時，自尊心受到了傷害。"
+      },
+      {
+        "en": "Do not let your ego stop you from saying sorry.",
+        "zh": "不要讓自尊心阻止你說對不起。"
+      },
+      {
+        "en": "A strong ego can make it hard to accept advice.",
+        "zh": "過強的自我會讓人難以接受建議。"
+      }
+    ],
+    "pos": "n.",
+    "level": 5
+  },
+  "mighty": {
+    "meaning": "強大的；巨大的",
+    "phon": "/ˈmaɪti/",
+    "ex": [
+      {
+        "en": "The mighty river flows into the sea.",
+        "zh": "這條大河流向大海。"
+      },
+      {
+        "en": "He is a mighty warrior in the story.",
+        "zh": "他在故事裡是一位強大的戰士。"
+      },
+      {
+        "en": "The mighty wind blew down many trees.",
+        "zh": "強風吹倒了許多樹。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 3
+  },
+  "fiscal": {
+    "meaning": "財政的；財務的",
+    "phon": "/ˈfɪskəl/",
+    "ex": [
+      {
+        "en": "The government made a new fiscal plan for next year.",
+        "zh": "政府為明年制定了新的財政計畫。"
+      },
+      {
+        "en": "The fiscal year starts in April in Japan.",
+        "zh": "日本的會計年度從四月開始。"
+      },
+      {
+        "en": "Fiscal problems made it hard for the city to build schools.",
+        "zh": "財政問題讓這個城市很難興建學校。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 5
+  },
+  "perfection": {
+    "meaning": "完美；完善",
+    "phon": "/pəˈfekʃən/",
+    "ex": [
+      {
+        "en": "Practice makes perfection, so keep trying.",
+        "zh": "熟能生巧，所以要繼續努力。"
+      },
+      {
+        "en": "She aims for perfection in everything she does.",
+        "zh": "她做任何事都追求完美。"
+      },
+      {
+        "en": "The cake was cooked to perfection.",
+        "zh": "這個蛋糕烤得恰到好處。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "cruelty": {
+    "meaning": "殘酷；虐待",
+    "phon": "/ˈkruːəlti/",
+    "ex": [
+      {
+        "en": "Cruelty to animals is wrong and against the law.",
+        "zh": "虐待動物是錯誤的，也是違法的。"
+      },
+      {
+        "en": "The story shows the cruelty of war.",
+        "zh": "這個故事展現了戰爭的殘酷。"
+      },
+      {
+        "en": "We should speak out against cruelty in any form.",
+        "zh": "我們應該反對任何形式的殘酷行為。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "pineapple": {
+    "meaning": "鳳梨",
+    "phon": "/ˈpaɪnæpəl/",
+    "ex": [
+      {
+        "en": "Taiwan is famous for its sweet pineapple.",
+        "zh": "台灣以甜美的鳳梨聞名。"
+      },
+      {
+        "en": "She cut a pineapple into small pieces for the salad.",
+        "zh": "她把鳳梨切成小塊放進沙拉裡。"
+      },
+      {
+        "en": "Pineapple juice is my favorite drink in summer.",
+        "zh": "鳳梨汁是我夏天最喜歡的飲料。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "county": {
+    "meaning": "縣；郡",
+    "phon": "/ˈkaʊnti/",
+    "ex": [
+      {
+        "en": "Taoyuan County became a city in 2014.",
+        "zh": "桃園縣在 2014 年升格為市。"
+      },
+      {
+        "en": "Each county in Taiwan has its own special food.",
+        "zh": "台灣每個縣都有自己的特色食物。"
+      },
+      {
+        "en": "The school is in a small county in the south.",
+        "zh": "這所學校位於南部的一個小縣。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "pulse": {
+    "meaning": "脈搏；脈動",
+    "phon": "/pʌls/",
+    "ex": [
+      {
+        "en": "The doctor checked the patient's pulse.",
+        "zh": "醫生檢查了病人的脈搏。"
+      },
+      {
+        "en": "After running, my pulse was very fast.",
+        "zh": "跑步之後，我的脈搏跳得很快。"
+      },
+      {
+        "en": "You can feel your pulse on your wrist.",
+        "zh": "你可以在手腕上感覺到脈搏。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 5
+  },
+  "juicy": {
+    "meaning": "多汁的",
+    "phon": "/ˈdʒuːsi/",
+    "ex": [
+      {
+        "en": "This orange is very juicy and sweet.",
+        "zh": "這顆橘子很多汁又很甜。"
+      },
+      {
+        "en": "She took a bite of the juicy peach.",
+        "zh": "她咬了一口多汁的水蜜桃。"
+      },
+      {
+        "en": "The juicy steak made everyone hungry.",
+        "zh": "多汁的牛排讓大家都餓了。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 3
+  },
+  "shepherd": {
+    "meaning": "牧羊人",
+    "phon": "/ˈʃepəd/",
+    "ex": [
+      {
+        "en": "The shepherd takes care of the sheep in the field.",
+        "zh": "牧羊人在田野裡照顧羊群。"
+      },
+      {
+        "en": "A shepherd and his dog walked up the hill.",
+        "zh": "一位牧羊人和他的狗走上山丘。"
+      },
+      {
+        "en": "In the story, the shepherd found a lost sheep.",
+        "zh": "在故事裡，牧羊人找到了一隻走失的羊。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "constitution": {
+    "meaning": "憲法；體質",
+    "phon": "/ˌkɒnstɪˈtjuːʃən/",
+    "ex": [
+      {
+        "en": "The constitution protects the rights of all citizens.",
+        "zh": "憲法保障所有公民的權利。"
+      },
+      {
+        "en": "Students learn about the constitution in civics class.",
+        "zh": "學生在公民課上學習憲法。"
+      },
+      {
+        "en": "He has a strong constitution and rarely gets sick.",
+        "zh": "他體質強壯，很少生病。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "miserable": {
+    "meaning": "痛苦的；悲慘的",
+    "phon": "/ˈmɪzrəbəl/",
+    "ex": [
+      {
+        "en": "He felt miserable after losing his wallet.",
+        "zh": "他弄丟錢包後感到很痛苦。"
+      },
+      {
+        "en": "The cold and rain made the trip miserable.",
+        "zh": "寒冷和下雨讓這趟旅行很糟。"
+      },
+      {
+        "en": "She had a miserable day at work.",
+        "zh": "她在工作上度過了悲慘的一天。"
+      }
+    ],
+    "pos": "adj.",
+    "level": 4
+  },
+  "bet": {
+    "meaning": "打賭；賭注",
+    "phon": "/bet/",
+    "ex": [
+      {
+        "en": "I bet you cannot finish this puzzle in one minute.",
+        "zh": "我打賭你一分鐘內解不開這個謎題。"
+      },
+      {
+        "en": "They made a bet on which team would win.",
+        "zh": "他們打賭哪一隊會贏。"
+      },
+      {
+        "en": "Do not bet all your money on one game.",
+        "zh": "不要把所有錢都賭在一場比賽上。"
+      }
+    ],
+    "pos": "v./n.",
+    "level": 3
+  },
+  "manufacture": {
+    "meaning": "製造；生產",
+    "phon": "/ˌmænjʊˈfæktʃər/",
+    "ex": [
+      {
+        "en": "This factory manufactures cars for many countries.",
+        "zh": "這間工廠為許多國家製造汽車。"
+      },
+      {
+        "en": "Taiwan manufactures many computer parts.",
+        "zh": "台灣製造許多電腦零件。"
+      },
+      {
+        "en": "The company plans to manufacture a new phone next year.",
+        "zh": "這家公司計畫明年生產一款新手機。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 4
+  },
+  "hollow": {
+    "meaning": "中空的；空洞的",
+    "phon": "/ˈhɒləʊ/",
+    "ex": [
+      {
+        "en": "The old tree is hollow inside.",
+        "zh": "這棵老樹裡面是中空的。"
+      },
+      {
+        "en": "He felt hollow after hearing the sad news.",
+        "zh": "他聽到壞消息後感到心裡空空的。"
+      },
+      {
+        "en": "The hollow sound came from the empty room.",
+        "zh": "空洞的聲音從空房間傳來。"
+      }
+    ],
+    "pos": "adj./n./v.",
+    "level": 3
+  },
+  "drunk": {
+    "meaning": "喝醉的",
+    "phon": "/drʌŋk/",
+    "ex": [
+      {
+        "en": "He was drunk after drinking too much beer.",
+        "zh": "他喝太多啤酒後醉了。"
+      },
+      {
+        "en": "Do not drive when you are drunk.",
+        "zh": "喝醉時不要開車。"
+      },
+      {
+        "en": "The drunk man fell asleep on the bench.",
+        "zh": "喝醉的男子在長椅上睡著了。"
+      }
+    ],
+    "pos": "adj./n.",
+    "level": 3
+  },
+  "frost": {
+    "meaning": "霜；結霜",
+    "phon": "/frɒst/",
+    "ex": [
+      {
+        "en": "Frost covered the grass in the early morning.",
+        "zh": "清晨時霜覆蓋了草地。"
+      },
+      {
+        "en": "The window was white with frost in winter.",
+        "zh": "冬天窗戶上結滿了白霜。"
+      },
+      {
+        "en": "Frost can hurt young plants in spring.",
+        "zh": "霜會傷害春天幼嫩的植物。"
+      }
+    ],
+    "pos": "n./v.",
+    "level": 4
+  },
+  "aspect": {
+    "meaning": "方面；外觀",
+    "phon": "/ˈæspekt/",
+    "ex": [
+      {
+        "en": "We need to think about every aspect of the problem.",
+        "zh": "我們需要考慮這個問題的每個方面。"
+      },
+      {
+        "en": "Health is one important aspect of life.",
+        "zh": "健康是生活的一個重要方面。"
+      },
+      {
+        "en": "The house has a nice aspect from the street.",
+        "zh": "從街上看，這棟房子的外觀很好。"
+      }
+    ],
+    "pos": "n.",
+    "level": 4
+  },
+  "frustrate": {
+    "meaning": "使沮喪；挫敗",
+    "phon": "/frʌˈstreɪt/",
+    "ex": [
+      {
+        "en": "The long wait began to frustrate the passengers.",
+        "zh": "漫長的等待開始讓乘客們感到沮喪。"
+      },
+      {
+        "en": "It frustrates me when the computer stops working.",
+        "zh": "電腦當機時讓我很沮喪。"
+      },
+      {
+        "en": "The rain frustrated our plan to have a picnic.",
+        "zh": "下雨打亂了我們野餐的計畫。"
+      }
+    ],
+    "pos": "v.",
+    "level": 4
+  },
+  "lest": {
+    "meaning": "以免；唯恐",
+    "phon": "/lest/",
+    "ex": [
+      {
+        "en": "Study hard lest you fail the exam.",
+        "zh": "努力讀書，以免考試不及格。"
+      },
+      {
+        "en": "He spoke quietly lest he wake the baby.",
+        "zh": "他輕聲說話，以免吵醒寶寶。"
+      },
+      {
+        "en": "Save some money lest you need it later.",
+        "zh": "存一點錢，以免以後需要用。"
+      }
+    ],
+    "pos": "conj.",
+    "level": 5
+  },
+  "passenger": {
+    "meaning": "乘客",
+    "phon": "/ˈpæsɪndʒər/",
+    "ex": [
+      {
+        "en": "Every passenger must wear a seat belt.",
+        "zh": "每位乘客都必須繫安全帶。"
+      },
+      {
+        "en": "The bus was full of passengers in the morning.",
+        "zh": "早上公車上擠滿了乘客。"
+      },
+      {
+        "en": "A passenger asked the driver to stop at the next station.",
+        "zh": "一位乘客請司機在下一站停車。"
+      }
+    ],
+    "pos": "n.",
+    "level": 3
+  },
+  "beloved": {
+    "meaning": "心愛的；深受喜愛的",
+    "phon": "/bɪˈlʌvɪd/",
+    "ex": [
+      {
+        "en": "My beloved grandmother taught me to cook.",
+        "zh": "我親愛的奶奶教我做菜。"
+      },
+      {
+        "en": "He lost his beloved dog last year.",
+        "zh": "他去年失去了心愛的狗。"
+      },
+      {
+        "en": "The beloved teacher retired after thirty years.",
+        "zh": "這位深受喜愛的老師在任教三十年後退休了。"
+      }
+    ],
+    "pos": "adj./n.",
+    "level": 5
   }
 }

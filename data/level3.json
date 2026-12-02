@@ -1,0 +1,4957 @@
+[
+{
+"word": "aboard",
+"pos": "prep./adv.",
+"level": 3
+},
+{
+"word": "acceptable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "accurate",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "ache",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "additional",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "admire",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "advanced",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "advantage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "adventure",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "advise",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "adviser/advisor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "afford",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "agriculture",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "airline",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "alley",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "almond",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "alphabet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ambassador",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ambition",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ambulance",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "angel",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "anxious",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "anyhow",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "apart",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "apologize",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "appeal",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "approve",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "apron",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "armed",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "arrest",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "ash",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "aside",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "assist",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "assistant",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "assume",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "athlete",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "attitude",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "attract",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "attractive",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "audience",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "automatic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "automobile/auto",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "avenue",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "awake",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "awaken",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "award",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "aware",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "awful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "awkward",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "background",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bacon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bacteria",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "badly",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "baggage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bait",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "bamboo",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bang",
+"pos": "n./v./adv.",
+"level": 3
+},
+{
+"word": "banker",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bare",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "barely",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "barn",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "barrel",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "basement",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bay",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bead",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "beam",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "beast",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "beetle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "beneath",
+"pos": "prep.",
+"level": 3
+},
+{
+"word": "benefit",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "berry",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "besides",
+"pos": "adv./prep.",
+"level": 3
+},
+{
+"word": "bet",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "bind",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "bitter",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "bleed",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "bless",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "bloody",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "blouse",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bold",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "bomb",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "bookcase",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "boot",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "bore",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "bowling",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "brake",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "brass",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "bravery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "breast",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "breath",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "breathe",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "breeze",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "brick",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bride",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "broadcast",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "brunch",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bubble",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "bucket",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bud",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "budget",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "buffalo",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "buffet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bulb",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bull",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bullet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bump",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "bunch",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bundle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "bury",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "bush",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "buzz",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cabin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cable",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cafeteria",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "campus",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "canyon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "capable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "captain",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "capture",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "career",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "carpenter",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "carpet",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "carriage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cart",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cast",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "casual",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "cattle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cave",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "champion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "charm",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "chat",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cheek",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cheerful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "cherry",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "chest",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "chill",
+"pos": "n./v./adj.",
+"level": 3
+},
+{
+"word": "chilly",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "chimney",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "chin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "chip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "chop",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cigarette",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cinema",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "circus",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "citizen",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "civil",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "clay",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cleaner",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "client",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "clinic",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "clip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "closet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "clothe",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "clown",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "clue",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "coach",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cock",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cocktail",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "coconut",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "collar",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "collection",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "colony",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "colorful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "column",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "comfort",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "comma",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "committee",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "communicate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "comparison",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "compete",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "complain",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "complaint",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "concert",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "conclusion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cone",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "confirm",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "confuse",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "connect",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "conscious",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "considerable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "constant",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "continent",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "controller",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cooker",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "costly",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "cotton",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cough",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "countable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "county",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "crab",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cradle",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "crane",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "crash",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "crawl",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "creative",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "creator",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "creature",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "credit",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "crew",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "cricket",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "criminal",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "crispy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "crop",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "crown",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "cruel",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "cupboard",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dairy",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dam",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dare",
+"pos": "aux./v.",
+"level": 3
+},
+{
+"word": "darling",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "dash",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "database",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dawn",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dealer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "decade",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "deck",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "decorate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "decrease",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "deed",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "deepen",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "definition",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "democracy",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "democratic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "deposit",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "designer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "desirable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "desire",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dessert",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "destroy",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "detect",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "determine",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "devil",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dim",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "dime",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dine",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "dinosaur",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dip",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "dirt",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "discount",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dishonest",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "disk/disc",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dislike",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "ditch",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dive",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dizzy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "dock",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "dolphin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "donkey",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dose",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "doubtful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "doughnut",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "downtown",
+"pos": "adj./adv./n.",
+"level": 3
+},
+{
+"word": "drag",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "dragonfly",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "drain",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "dramatic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "drip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "drown",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "drugstore",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "drunk",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "dumb",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "dump",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "dumpling",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "dust",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "eager",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "echo",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "edit",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "editor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "educate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "educational",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "efficient",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "elbow",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "elderly",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "elect",
+"pos": "v./adj.",
+"level": 3
+},
+{
+"word": "election",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "electricity",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "electronic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "element",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "elevator",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "emergency",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "emotional",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "emperor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "enable",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "energetic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "enjoyable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "entry",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "envy",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "erase",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "excellence",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "exchange",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "exhibition",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "expectation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "experiment",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "explode",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "explore",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "export",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "expressive",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "extreme",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "fade",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "faint",
+"pos": "adj./v./n.",
+"level": 3
+},
+{
+"word": "fairly",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "fairy",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "faith",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fake",
+"pos": "adj./v./n.",
+"level": 3
+},
+{
+"word": "familiar",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "fancy",
+"pos": "adj./n./v.",
+"level": 3
+},
+{
+"word": "fare",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "farther",
+"pos": "adv./adj.",
+"level": 3
+},
+{
+"word": "fashionable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "faucet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fearful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "feather",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fence",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fighter",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "firework",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fist",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flame",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flash",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flashlight",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "flavor",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flesh",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "float",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "flock",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flood",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "flour",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "flute",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "foggy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "fold",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "follower",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fond",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "forever",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "fortune",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "fountain",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "frank",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "freeze",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "freezer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "frequent",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "fright",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "frighten",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "fuel",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "fund",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "fur",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "gallon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "gamble",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "gang",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "gap",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "garage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "gasoline/gas",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "geography",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "gesture",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "glance",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "global",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "glory",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "glow",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "golf",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "gossip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "governor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "grab",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "graduate",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "grasp",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "grasshopper",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "grassy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "greedy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "greenhouse",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "grin",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "grocery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "guidance",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "gum",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hairdresser",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hallway",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hammer",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "handful",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "handkerchief",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "handy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "hanger",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "harbor",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "harm",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "harmful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "harvest",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hasty",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "hatch",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hateful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "hay",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "headline",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "headquarters",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "heal",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "heap",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "heater",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "heel",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hell",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "helmet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hesitate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "hint",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hire",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "historian",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "historic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "holder",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hollow",
+"pos": "adj./n./v.",
+"level": 3
+},
+{
+"word": "holy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "homesick",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "hometown",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "honesty",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "honor",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hopeful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "horn",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "horrible",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "horror",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hourly",
+"pos": "adj./adv.",
+"level": 3
+},
+{
+"word": "housekeeper",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hug",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "hum",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "humid",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "humor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "humorous",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "hunger",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "hut",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "icy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "imagination",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "immediate",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "import",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "impress",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "indoor",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "indoors",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "industrial",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "inferior",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "inform",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "information",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "injury",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "inn",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "inner",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "innocent",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "inspect",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "inspector",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "intelligent",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "interrupt",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "invent",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "inventor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "investigate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "invitation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ivory",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "jail",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "jar",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jaw",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jazz",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jealous",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "jeep",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jelly",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jet",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "jewel",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "jewelry",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "journey",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "joyful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "juicy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "jungle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "junior",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "junk",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "kangaroo",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "keyboard",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "kidney",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "kilometer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "kindergarten",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "kingdom",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "kit",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "knight",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "knit",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "knot",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "koala",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "label",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "lace",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "ladder",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lately",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "laughter",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "laundry",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lawn",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "leak",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "leap",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "learning",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "leather",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "leisure",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lemonade",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "leopard",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lettuce",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "liberty",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lick",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "lifetime",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lighthouse",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lightning",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lily",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "limb",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "litter",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "lively",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "loaf",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lobby",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "locate",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "location",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lock",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "log",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "lollipop",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "loose",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "lord",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "loser",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lover",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "luggage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "lung",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "magical",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "magician",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "magnet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "maid",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "majority",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "mall",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "marble",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "march",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "marker",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "marvelous",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "mathematical",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "mayor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "meadow",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "meaningful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "meanwhile",
+"pos": "n./adv.",
+"level": 3
+},
+{
+"word": "medal",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "medium/media",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "melon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "melt",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "mend",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "mental",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "merry",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "mess",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "microphone/mike",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "microwave",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "mighty",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "minus",
+"pos": "prep./n./adj.",
+"level": 3
+},
+{
+"word": "miracle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "misery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "missile",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "missing",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "mission",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "mist",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "mob",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "mobile",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "moist",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "moisture",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "monk",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "monster",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "monthly",
+"pos": "adj./adv./n.",
+"level": 3
+},
+{
+"word": "moral",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "mosquito",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "mostly",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "motel",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "moth",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "motor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "multiply",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "murder",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "muscle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "mushroom",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "mystery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "naked",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "nap",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "napkin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "native",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "navy",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "neat",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "necessity",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "necktie",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "neighborhood",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "nest",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "nickname",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "normal",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "novelist",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "nun",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "oak",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "observe",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "occasion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "odd",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "omit",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "ongoing",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "onion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "onto",
+"pos": "prep.",
+"level": 3
+},
+{
+"word": "operation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "opportunity",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "optimistic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "oral",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "organic",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "organize",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "original",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "outdoor",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "outdoors",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "outer",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "outline",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "oven",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "overseas",
+"pos": "adv./adj.",
+"level": 3
+},
+{
+"word": "owe",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "owl",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ownership",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ox",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pad",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "painter",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pal",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "palace",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "palm",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pancake",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "panic",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "parade",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "paradise",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "parcel",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "parrot",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "passage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "passenger",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "passion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "passport",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pat",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "patience",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pause",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pea",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "peanut",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pearl",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "peel",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "penguin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "penny",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pepper",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "perform",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "performance",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "permission",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "permit",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "persuade",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "photographer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pigeon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pile",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pill",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pilot",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pine",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pineapple",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pint",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pit",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pitch",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pity",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "plastic",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "playful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "plenty",
+"pos": "pron./n./adv.",
+"level": 3
+},
+{
+"word": "plug",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pole",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "political",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "politician",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "politics",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "poll",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "pollute",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "pollution",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "porcelain",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "portion",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "portrait",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "poster",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pottery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pour",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "poverty",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "powder",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "practical",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "precious",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "preparation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "presence",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pretend",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "prevent",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "previous",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "probable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "process",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "producer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "product",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "professor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "profit",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "promote",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "pronounce",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "proof",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "property",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "protection",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pub",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pump",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "punch",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "puppet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "pure",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "purse",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "queer",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "quit",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "quote",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "racial",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "rag",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "rank",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "rate",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "raw",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "ray",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "razor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "react",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "reaction",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "reasonable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "receipt",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "receiver",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "recognize",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "recorder",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "rectangle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "reduce",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "regional",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "regret",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "relax",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "release",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "reliable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "relief",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "religious",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "rely",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "remain",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "remind",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "remote",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "represent",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "representative",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "republic",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "request",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "reserve",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "resist",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "resource",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "response",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "responsibility",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "restrict",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "reveal",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "ribbon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "rid",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "ripe",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "risk",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "roar",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "roast",
+"pos": "adj./n./v.",
+"level": 3
+},
+{
+"word": "rob",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "robbery",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "robe",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "rocket",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "romantic",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "rot",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "rotten",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "rough",
+"pos": "adj./adv./n.",
+"level": 3
+},
+{
+"word": "roughly",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "routine",
+"pos": "n./adj.",
+"level": 3
+},
+{
+"word": "rug",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "rumor",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "rush",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "rust",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "sack",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "sake",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "salary",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "satisfactory",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sauce",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "saucer",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "sausage",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "saving(s)",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scale(s)",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scarce",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "scarf",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scary",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "scatter",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "scholar",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scholarship",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scientific",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "scientist",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scissors",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "scout",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "scream",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "screw",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "scrub",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "seal",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "security",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "semester",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "senior",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "sensible",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "separation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "sexual",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sexy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "shadow",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "shallow",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "shampoo",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "shepherd",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "shiny",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "shorten",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "shortly",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "shovel",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "shrimp",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "shrink",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "sigh",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "signal",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "significant",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "silk",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "similarity",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "sin",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "sincere",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sink",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "sip",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "situation",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "skate",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "ski",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "skillful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "skinny",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "skip",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "slave",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "sleeve",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "slender",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "slice",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "slippery",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "slope",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "snap",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "solid",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "someday",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "somehow",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "sometime",
+"pos": "adv.",
+"level": 3
+},
+{
+"word": "sorrow",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "spaghetti",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "specific",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "spice",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "spill",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "spin",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "spinach",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "spit",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "spite",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "splash",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "spoil",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "spray",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "spy",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "squeeze",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "squirrel",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "stable",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "stadium",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "staff",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "stale",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "stare",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "starve",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "statue",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "steady",
+"pos": "adj./v./adv./n.",
+"level": 3
+},
+{
+"word": "steal",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "steam",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "steep",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sticky",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "stiff",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sting",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "stir",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "stitch",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "stomach",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "stool",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "stormy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "stove",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "strategy",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "straw",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "strength",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "strip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "structure",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "stubborn",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "studio",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "stuff",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "substance",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "subtract",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "suburb",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "suck",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "suffer",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "sufficient",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "suicide",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "sum",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "summary",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "summit",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "superior",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "surround",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "survey",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "survivor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "suspect",
+"pos": "v./n./adj.",
+"level": 3
+},
+{
+"word": "suspicion",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "swan",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "swear",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "sweat",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "swell",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "swift",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "sword",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tablet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tag",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tailor",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "talent",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "talkative",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tame",
+"pos": "adj./v.",
+"level": 3
+},
+{
+"word": "tangerine",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tank",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tap",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "tasty",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tease",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "technical",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "technique",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "teenage",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "temper",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "temporary",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tend",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "tender",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tent",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "terrific",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "territory",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "thankful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "theory",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "thirst",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "thread",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "threat",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "threaten",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "thumb",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tide",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tight",
+"pos": "adj./adv.",
+"level": 3
+},
+{
+"word": "tighten",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "timber",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tobacco",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "ton",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "toss",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "tough",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tourism",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tourist",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tow",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tower",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "trace",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "trader",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "trail",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "transport",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "traveler",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tray",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "trend",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tribe",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tricky",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "troop",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tropical",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "trumpet",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "trunk",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "truthful",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "tub",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "tug",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tune",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tunnel",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "tutor",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "twin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "twist",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "underlying",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "underwear",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "union",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "unique",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "unite",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "unity",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "urban",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "vacant",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "van",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "vanish",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "variety",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "various",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "vary",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "vase",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "vehicle",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "verse",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "vest",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "victim",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "violence",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "violent",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "violet",
+"pos": "adj./n.",
+"level": 3
+},
+{
+"word": "visible",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "vision",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "vitamin",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "vivid",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "vocabulary",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "volleyball",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "volume",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "voter",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wage(s)",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wagon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wander",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "warmth",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "warn",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "waterfall",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wax",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "weaken",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "wealthy",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "weapon",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "weave",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "web",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wed",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "weed",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "weekly",
+"pos": "adj./adv./n.",
+"level": 3
+},
+{
+"word": "weep",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "wheat",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "whip",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "whistle",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "wicked",
+"pos": "adj.",
+"level": 3
+},
+{
+"word": "widen",
+"pos": "v.",
+"level": 3
+},
+{
+"word": "wipe",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "wisdom",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "wrap",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "wrist",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "yearly",
+"pos": "adj./adv.",
+"level": 3
+},
+{
+"word": "yell",
+"pos": "v./n.",
+"level": 3
+},
+{
+"word": "yolk",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "youngster",
+"pos": "n.",
+"level": 3
+},
+{
+"word": "zipper",
+"pos": "n./v.",
+"level": 3
+},
+{
+"word": "zone",
+"pos": "n./v.",
+"level": 3
+}
+]

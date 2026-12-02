@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 只有登入的使用者本人，才能讀寫自己 users/{uid}/ 底下的資料
+    // （學習進度存在 users/{uid}/progress/{word}）。
+    // 其他人、未登入者，一律拒絕。
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

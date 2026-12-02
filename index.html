@@ -3,21 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>英文單字測試版 · 5字</title>
+<title>英文單字正式版 · 7000字</title>
 <style>
   * { box-sizing: border-box; }
   body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #f6f7f9; color: #222; }
-  .wrap { max-width: 560px; margin: 0 auto; padding: 16px; }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 16px; }
   h1 { font-size: 20px; margin: 8px 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  h3 { font-size: 16px; margin: 12px 0 6px; }
   .sub { color: #666; font-size: 14px; margin-bottom: 16px; }
   .card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
-  input { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px; }
+  input, select { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px; }
   button { padding: 12px 16px; font-size: 16px; border: none; border-radius: 8px; background: #1a73e8; color: #fff; cursor: pointer; width: 100%; }
   button.secondary { background: #eee; color: #222; }
+  button.small { width: auto; padding: 6px 12px; font-size: 14px; }
   button:disabled { opacity: .5; }
   .row { display: flex; gap: 8px; }
   .row button { flex: 1; }
-  .flash { text-align: center; cursor: pointer; min-height: 220px; }
+  .flash { text-align: center; min-height: 220px; }
   .flash .word { font-size: 36px; font-weight: 700; margin: 16px 0 4px; }
   .flash .pos { color: #666; }
   .flash .phon { color: #666; margin-bottom: 12px; }
@@ -28,27 +31,43 @@
   .opts button.correct { background: #d9f2dd; border-color: #34a853; }
   .opts button.wrong { background: #fbe3e1; border-color: #d93025; }
   .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 13px; background: #eee; }
+  .badge.learning { background: #fef3c7; }
+  .badge.reviewing { background: #dbeafe; }
   .badge.learned { background: #d9f2dd; }
   .badge.unfamiliar { background: #fbe3e1; }
+  .badge.tag { background: #f3e8ff; }
   .sync { font-size: 13px; color: #666; text-align: right; }
   .sync.ok { color: #188038; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  td { padding: 8px 4px; border-bottom: 1px solid #eee; }
+  td { padding: 8px 4px; border-bottom: 1px solid #eee; vertical-align: top; }
   .err { color: #d93025; font-size: 14px; min-height: 20px; }
-  .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
-  .tabs button { flex: 1; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+  .tabs button { flex: 1; min-width: 60px; padding: 10px 4px; font-size: 15px; }
   .tabs button.active { background: #174ea6; }
   .hidden { display: none; }
   .field { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 15px; }
-  .field select { padding: 8px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; }
+  .field select { width: auto; padding: 8px; font-size: 16px; margin-bottom: 0; }
+  .chip { display: inline-block; padding: 4px 10px; border: 1px solid #ccc; border-radius: 999px; font-size: 14px; margin: 0 4px 6px 0; background: #fff; cursor: pointer; }
+  .chip.on { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+  .suggest { border: 1px solid #ddd; border-radius: 8px; background: #fff; margin: -6px 0 10px; max-height: 180px; overflow: auto; }
+  .suggest div { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; cursor: pointer; font-size: 15px; }
+  .suggest div:hover { background: #f0f6ff; }
+  .attempt { border: 1px solid #e0e0e0; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; }
+  .attempt .meta { font-size: 14px; color: #555; }
+  .wrong-word { color: #d93025; }
+  .ok-word { color: #188038; }
+  .pron { font-size: 14px; }
+  .pron a { color: #1a73e8; }
+  .levelbtn { flex: 1; min-width: 40px; padding: 8px 4px; font-size: 15px; }
+  .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
+  .pager button { width: auto; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>英文單字測試版 · 5字</h1>
-  <p class="sub">這只是 5 個字的測試版，用來測試登入、介面、流程和跨裝置同步，不是正式開始。</p>
+  <h1>英文單字正式版 · 7000字</h1>
+  <p class="sub">大考中心 7000 字表 · 克漏字小考 · 考出來才算會 · 進度雲端同步</p>
 
-  <!-- 登入 -->
   <div id="loginView" class="card">
     <h2 style="font-size:18px;margin-top:0">登入</h2>
     <input id="email" type="email" value="shian@home.local" autocomplete="username" placeholder="帳號">
@@ -58,7 +77,6 @@
     <p class="hint">密碼由家長在 Firebase 身分驗證裡設定，這裡不提供註冊。</p>
   </div>
 
-  <!-- App -->
   <div id="appView" class="hidden">
     <div class="row" style="margin-bottom:12px">
       <span id="userLabel" style="flex:1;font-size:14px;color:#555"></span>
@@ -68,32 +86,23 @@
 
     <div class="card" id="settingsView">
       <div class="field"><label for="wordsPerSession">每次要背幾個字</label>
-        <select id="wordsPerSession">
-          <option value="1">1 個</option>
-          <option value="2">2 個</option>
-          <option value="3">3 個</option>
-          <option value="4">4 個</option>
-          <option value="5" selected>5 個</option>
-        </select>
+        <select id="wordsPerSession"></select>
       </div>
       <div class="field"><label for="quizCount">每次考幾題</label>
-        <select id="quizCount">
-          <option value="1">1 題</option>
-          <option value="2">2 題</option>
-          <option value="3">3 題</option>
-          <option value="4">4 題</option>
-          <option value="5" selected>5 題</option>
-        </select>
+        <select id="quizCount"></select>
       </div>
-      <p class="hint" style="margin:0">測試版只有 5 個字，所以最多只能選 5。正式版字多了，選擇會跟著變多。</p>
+      <p class="hint" style="margin:0">正式版：單字卡只顯示可小考的字（已有中文意思和例句的字）；總表可以看到全部 7000 字，字庫會一批一批補齊。</p>
     </div>
 
     <div class="tabs">
       <button id="tabCard" class="active">單字卡</button>
       <button id="tabQuiz">小考</button>
       <button id="tabList">單字表</button>
+      <button id="tabGroup">字庫</button>
+      <button id="tabRecord">紀錄</button>
     </div>
 
+    <!-- 單字卡 -->
     <div id="cardView" class="card flash">
       <div class="word" id="fWord"></div>
       <div class="pos" id="fPos"></div>
@@ -102,27 +111,85 @@
         <div class="meaning" id="fMeaning"></div>
         <div class="ex" id="fExEn"></div>
         <div class="ex" id="fExZh"></div>
+        <div class="pron" style="margin-top:10px">
+          <button id="speakBtn" class="small secondary">🔊 念給我聽</button>
+          <a id="cambridgeLink" href="#" target="_blank" rel="noopener">劍橋真人發音 ↗</a>
+        </div>
       </div>
       <p class="hint" id="fHint">點一下卡片看中文意思和例句</p>
       <div class="row" style="margin-top:16px">
         <button id="prevBtn" class="secondary">上一個</button>
         <button id="nextBtn" class="secondary">下一個</button>
       </div>
+      <div style="margin-top:12px;text-align:left">
+        <label for="addGroupSelect" style="font-size:14px;color:#555">加入字庫：</label>
+        <div class="row" style="margin-top:6px">
+          <select id="addGroupSelect" style="flex:1;margin-bottom:0"></select>
+          <button id="addToGroupBtn" class="small" style="width:auto">加入</button>
+        </div>
+        <p class="hint" id="addGroupMsg" style="margin:6px 0 0"></p>
+      </div>
       <p class="hint" id="fCount"></p>
     </div>
 
+    <!-- 小考 -->
     <div id="quizView" class="card hidden">
-      <div id="quizBox"></div>
+      <div id="quizSetup">
+        <h3 style="margin-top:0">考哪些字？</h3>
+        <p class="hint">不勾就是考全部可考的字。勾字庫或標籤可以多選，會混著考。</p>
+        <div id="quizSourceChips"></div>
+        <p class="hint" id="quizPoolHint"></p>
+        <button id="startQuizBtn">開始小考</button>
+        <p class="hint" style="margin-top:10px">防短期記憶：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。</p>
+      </div>
+      <div id="quizBox" class="hidden"></div>
       <div id="quizResult" class="hidden">
         <h3>小考完成</h3>
         <p id="quizScore"></p>
-        <p class="hint">答對才算已背；答錯的會標成「不熟」，要再複習。</p>
+        <div id="quizWrongList"></div>
+        <p class="hint">答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。</p>
         <button id="retryBtn" class="secondary">再考一次</button>
       </div>
     </div>
 
+    <!-- 單字表 -->
     <div id="listView" class="card hidden">
+      <div class="row" id="levelBtns" style="margin-bottom:10px"></div>
+      <input id="searchInput" placeholder="搜尋單字（英文）">
+      <div id="statusChips" style="margin-bottom:8px"></div>
+      <p class="hint" id="listCount"></p>
       <table id="wordTable"></table>
+      <div class="pager">
+        <button id="prevPageBtn" class="small secondary">上一頁</button>
+        <span id="pageLabel" style="font-size:14px"></span>
+        <button id="nextPageBtn" class="small secondary">下一頁</button>
+      </div>
+    </div>
+
+    <!-- 字庫 -->
+    <div id="groupView" class="card hidden">
+      <h3 style="margin-top:0">自建字庫（群組）</h3>
+      <p class="hint">7000 字是 base，每個字的進度只有一份，跟著 7000 字走；群組只是分組，不會各存一份進度。</p>
+      <div class="row">
+        <input id="newGroupName" placeholder="新增群組名稱，例如：期中考" style="flex:1;margin-bottom:0">
+        <button id="createGroupBtn" class="small" style="width:auto">新增</button>
+      </div>
+      <div id="groupList" style="margin-top:12px"></div>
+      <div id="groupDetail" class="hidden" style="margin-top:12px">
+        <h3 id="groupDetailTitle"></h3>
+        <input id="groupAddInput" placeholder="輸入要加的字，例如：fa… 會自動提示" autocomplete="off">
+        <div id="groupSuggest" class="suggest hidden"></div>
+        <div id="groupWords"></div>
+        <button id="backToGroupsBtn" class="secondary" style="margin-top:8px">回字庫列表</button>
+      </div>
+    </div>
+
+    <!-- 紀錄 -->
+    <div id="recordView" class="card hidden">
+      <h3 style="margin-top:0">小考紀錄（家長查閱）</h3>
+      <p class="hint">每次小考都有一筆紀錄，可以重複考，每次都留得下來。點一筆看錯了哪些字。</p>
+      <div id="weekSummary" style="margin-bottom:12px"></div>
+      <div id="attemptList"></div>
     </div>
   </div>
 </div>
@@ -130,7 +197,7 @@
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getFirestore, doc, setDoc, getDoc, getDocs, addDoc, deleteDoc, collection, query, orderBy, limit } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAYuqCZ9zfw9RsfcMYGk6Mjc_odZqe75Ds",
@@ -141,136 +208,195 @@ const firebaseConfig = {
   appId: "1:622632399999:web:82e96814ad4f40e2ea7b4a",
   measurementId: "G-P6HKLF10DC"
 };
-
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 
-const WORDS = [
-  { word: "abandon", pos: "v.", phon: "/əˈbændən/", meaning: "放棄；拋棄", exEn: "He had to abandon his car in the snow.", exZh: "他不得不把車子棄置在雪地裡。" },
-  { word: "ability", pos: "n.", phon: "/əˈbɪləti/", meaning: "能力；才能", exEn: "She has the ability to learn languages quickly.", exZh: "她有快速學習語言的能力。" },
-  { word: "abroad", pos: "adv.", phon: "/əˈbrɔːd/", meaning: "到國外；在國外", exEn: "She is currently studying abroad in Canada.", exZh: "她目前在加拿大留學。" },
-  { word: "absent", pos: "adj.", phon: "/ˈæbsənt/", meaning: "缺席的；不在的", exEn: "Tom was absent from school yesterday.", exZh: "湯姆昨天沒來上學。" },
-  { word: "absorb", pos: "v.", phon: "/əbˈzɔːrb/", meaning: "吸收；使專心", exEn: "Plants absorb water from the soil.", exZh: "植物從土壤中吸收水分。" }
-];
-
-const STATUS_LABEL = { unlearned: "未背", learned: "已背", unfamiliar: "不熟" };
-let uid = null;
-let progress = {}; // word -> {status, lastQuizCorrect}
-let cardIdx = 0;
-let quizQuestions = [];
-let quizIdx = 0;
-let quizScore = 0;
-let quizAnswered = false;
-let wordsPerSession = 5;
-let quizCount = 5;
-let sessionWords = WORDS.slice();
-
+// ---------- 工具 ----------
 const $ = (id) => document.getElementById(id);
-const syncLabel = $("syncLabel");
-function setSync(text, ok) {
-  syncLabel.textContent = text;
-  syncLabel.classList.toggle("ok", !!ok);
+const todayStr = () => new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" }); // YYYY-MM-DD
+const addDays = (dstr, n) => { const d = new Date(dstr + "T00:00:00+08:00"); d.setDate(d.getDate() + n); return d.toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" }); };
+const daysBetween = (a, b) => Math.round((new Date(b + "T00:00:00+08:00") - new Date(a + "T00:00:00+08:00")) / 86400000);
+function shuffle(a) { const arr = a.slice(); for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; }
+function primaryPos(pos) { return (pos || "").split("/")[0].replace(".", ""); }
+function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+// 把句子裡的單字（或它的變化形）挖空
+function clozeSentence(en, word) {
+  const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?\\b", "i");
+  if (re.test(en)) return en.replace(re, "______");
+  return en.replace(new RegExp(escapeRe(word), "i"), "______");
 }
-function shuffle(a) {
-  const arr = a.slice();
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
+
+// ---------- 狀態 ----------
+let uid = null;
+let enriched = {};      // word -> {meaning, phon, ex:[{en,zh}]}
+let levelCache = {};    // level -> [{word,pos,level}]
+let wordsIndex = null;  // [[word, level], ...] for autocomplete
+let progress = {};      // word -> progress doc
+let groups = {};        // groupId -> {name, words:[...]}
+let attempts = [];      // quiz history, newest first
+let wordsPerSession = 10, quizCount = 10;
+let sessionWords = [];
+let cardIdx = 0;
+let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
+let selectedGroups = new Set(), selectedTags = new Set();
+let listLevel = 1, listFilter = "all", listSearch = "", listPage = 0;
+const PAGE_SIZE = 50;
+const STATUS_LABEL = { unlearned: "未背", learning: "學習中", reviewing: "複習中", learned: "已背" };
+
+// ---------- 同步指示 ----------
+function setSync(text, ok) { $("syncLabel").textContent = text; $("syncLabel").classList.toggle("ok", !!ok); }
+
+// ---------- 進度模型（SM-2 簡化版 + FSRS 欄位預留） ----------
+// progress/{word}: {firstSeen, correctDays[], wrong, consec, stability, difficulty, nextReview, lastQuiz, difficult, wrongList, wrongListCorrect}
+function defaultProgress() { return { firstSeen: null, correctDays: [], wrong: 0, consec: 0, stability: 0, difficulty: 0.3, nextReview: null, lastQuiz: null, difficult: false, wrongList: false, wrongListCorrect: 0 }; }
 function statusOf(w) {
-  return (progress[w] && progress[w].status) || "unlearned";
+  const p = progress[w];
+  if (!p || !p.firstSeen) return "unlearned";
+  const n = (p.correctDays || []).length;
+  if (n === 0) return "learning";
+  if (n >= 3) return "learned";
+  const first = p.correctDays[0], last = p.correctDays[p.correctDays.length - 1];
+  if (daysBetween(first, last) >= 21) return "learned";
+  return "reviewing";
 }
-function cacheLocal() {
-  try { localStorage.setItem("vocab5-progress-" + uid, JSON.stringify(progress)); } catch (e) {}
-}
-function loadLocal() {
-  try {
-    const raw = localStorage.getItem("vocab5-progress-" + uid);
-    if (raw) progress = JSON.parse(raw) || {};
-  } catch (e) {}
-}
-async function loadProgress() {
+function isDifficult(w) { const p = progress[w]; return !!(p && p.difficult); }
+function isWrongList(w) { const p = progress[w]; return !!(p && p.wrongList); }
+async function saveProgress(word) {
+  const p = progress[word];
+  try { localStorage.setItem("vocab-progress-" + uid, JSON.stringify(progress)); } catch (e) {}
   setSync("同步中…", false);
-  // Firestore 是唯一的真相來源；先讀雲端，失敗才用本機備份。
+  try { await setDoc(doc(db, "users", uid, "progress", word), p); setSync("已同步", true); }
+  catch (e) { setSync("同步失敗，已存本機", false); }
+}
+async function loadAllProgress() {
+  setSync("同步中…", false);
   try {
-    for (const w of WORDS) {
-      const snap = await getDoc(doc(db, "users", uid, "progress", w.word));
-      if (snap.exists()) progress[w.word] = snap.data();
-    }
-    cacheLocal();
+    const snap = await getDocs(collection(db, "users", uid, "progress"));
+    progress = {};
+    snap.forEach(d => { progress[d.id] = Object.assign(defaultProgress(), d.data()); });
+    try { localStorage.setItem("vocab-progress-" + uid, JSON.stringify(progress)); } catch (e) {}
     setSync("已同步", true);
   } catch (e) {
-    loadLocal();
+    try { progress = JSON.parse(localStorage.getItem("vocab-progress-" + uid) || "{}"); } catch (e2) { progress = {}; }
     setSync("同步失敗，用本機備份", false);
   }
-  renderList();
 }
-async function saveProgress(word, status, correct) {
-  progress[word] = { status, lastQuizCorrect: correct };
-  cacheLocal();
-  setSync("同步中…", false);
-  try {
-    await setDoc(doc(db, "users", uid, "progress", word), progress[word]);
-    setSync("已同步", true);
-  } catch (e) {
-    setSync("同步失敗，已存本機", false);
+// 答題後更新進度：correct=true/false；SM-2 簡化間隔 1/3/7/14/30 天
+function applyAnswer(word, correct) {
+  const p = progress[word] || (progress[word] = defaultProgress());
+  const today = todayStr();
+  p.lastQuiz = today;
+  if (correct) {
+    if (!p.correctDays.includes(today)) p.correctDays.push(today);
+    p.consec = (p.consec || 0) + 1;
+    const intervals = [1, 3, 7, 14, 30];
+    const iv = intervals[Math.min(p.consec - 1, intervals.length - 1)];
+    p.stability = iv;
+    p.difficulty = Math.max(0.1, (p.difficulty || 0.3) - 0.05);
+    p.nextReview = addDays(today, iv);
+    if (p.wrongList) { p.wrongListCorrect = (p.wrongListCorrect || 0) + 1; if (p.wrongListCorrect >= 2) { p.wrongList = false; p.wrongListCorrect = 0; } }
+  } else {
+    p.wrong = (p.wrong || 0) + 1;
+    p.consec = 0;
+    p.stability = 0;
+    p.difficulty = Math.min(0.9, (p.difficulty || 0.3) + 0.1);
+    p.nextReview = addDays(today, 1);
+    p.wrongList = true; p.wrongListCorrect = 0;
+    if (p.wrong >= 3) p.difficult = true;
   }
-  renderList();
+  return saveProgress(word);
 }
 
-// ---- 自訂設定：每次背幾個字、考幾題，存到 Firestore users/{uid}/settings/main ----
-function applySettings() {
-  wordsPerSession = Math.min(5, Math.max(1, parseInt($("wordsPerSession").value, 10) || 5));
-  quizCount = Math.min(5, Math.max(1, parseInt($("quizCount").value, 10) || 5));
-  sessionWords = shuffle(WORDS).slice(0, wordsPerSession);
+// ---------- 資料載入 ----------
+async function loadEnriched() {
+  const r = await fetch("data/enriched.json");
+  enriched = await r.json();
+}
+async function loadLevel(lv) {
+  if (levelCache[lv]) return levelCache[lv];
+  const r = await fetch("data/level" + lv + ".json");
+  levelCache[lv] = await r.json();
+  return levelCache[lv];
+}
+async function loadWordsIndex() {
+  if (wordsIndex) return wordsIndex;
+  const r = await fetch("data/words.json");
+  wordsIndex = await r.json();
+  return wordsIndex;
+}
+async function loadGroups() {
+  try {
+    const snap = await getDocs(collection(db, "users", uid, "groups"));
+    groups = {};
+    snap.forEach(d => { groups[d.id] = d.data(); });
+  } catch (e) { groups = {}; }
+}
+async function loadAttempts() {
+  try {
+    const snap = await getDocs(query(collection(db, "users", uid, "quizHistory"), orderBy("ts", "desc"), limit(100)));
+    attempts = [];
+    snap.forEach(d => { attempts.push(Object.assign({ id: d.id }, d.data())); });
+  } catch (e) { attempts = []; }
+}
+
+// ---------- 設定 ----------
+function buildSettingOptions() {
+  const w = $("wordsPerSession"), q = $("quizCount");
+  w.innerHTML = ""; q.innerHTML = "";
+  for (let i = 1; i <= 20; i++) {
+    const o1 = document.createElement("option"); o1.value = i; o1.textContent = i + " 個"; w.appendChild(o1);
+    const o2 = document.createElement("option"); o2.value = i; o2.textContent = i + " 題"; q.appendChild(o2);
+  }
+  w.value = String(wordsPerSession); q.value = String(quizCount);
 }
 async function loadSettings() {
   try {
     const snap = await getDoc(doc(db, "users", uid, "settings", "main"));
     if (snap.exists()) {
       const s = snap.data();
-      if (s.wordsPerSession) $("wordsPerSession").value = String(Math.min(5, s.wordsPerSession));
-      if (s.quizCount) $("quizCount").value = String(Math.min(5, s.quizCount));
+      if (s.wordsPerSession) wordsPerSession = Math.min(20, Math.max(1, s.wordsPerSession));
+      if (s.quizCount) quizCount = Math.min(20, Math.max(1, s.quizCount));
     }
   } catch (e) {}
-  applySettings();
+  buildSettingOptions();
 }
 async function saveSettings() {
-  applySettings();
+  wordsPerSession = parseInt($("wordsPerSession").value, 10) || 10;
+  quizCount = parseInt($("quizCount").value, 10) || 10;
   try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount }); } catch (e) {}
+  buildSession();
   showCard(0);
-  startQuiz();
 }
 $("wordsPerSession").onchange = saveSettings;
 $("quizCount").onchange = saveSettings;
 
-// ---- 登入 ----
+// ---------- 登入 ----------
 $("loginBtn").onclick = async () => {
   $("loginErr").textContent = "";
   $("loginBtn").disabled = true;
-  try {
-    await signInWithEmailAndPassword(auth, $("email").value.trim(), $("password").value);
-  } catch (e) {
-    $("loginErr").textContent = "登入失敗，請檢查帳號密碼。";
-  }
+  try { await signInWithEmailAndPassword(auth, $("email").value.trim(), $("password").value); }
+  catch (e) { $("loginErr").textContent = "登入失敗，請檢查帳號密碼。"; }
   $("loginBtn").disabled = false;
 };
 $("logoutBtn").onclick = () => signOut(auth);
-
 onAuthStateChanged(auth, async (user) => {
   if (user) {
     uid = user.uid;
     $("userLabel").textContent = user.email || "";
     $("loginView").classList.add("hidden");
     $("appView").classList.remove("hidden");
-    progress = {};
+    await loadEnriched();
     await loadSettings();
-    await loadProgress();
+    await loadAllProgress();
+    await loadGroups();
+    await loadAttempts();
+    buildSession();
     showCard(0);
-    startQuiz();
+    buildQuizSources();
+    buildListUI();
+    renderGroups();
+    renderRecords();
   } else {
     uid = null;
     $("appView").classList.add("hidden");
@@ -278,51 +404,145 @@ onAuthStateChanged(auth, async (user) => {
   }
 });
 
-// ---- 分頁 ----
+// ---------- 分頁 ----------
 function showTab(name) {
-  ["tabCard", "tabQuiz", "tabList"].forEach(id => $(id).classList.remove("active"));
-  $("cardView").classList.add("hidden");
-  $("quizView").classList.add("hidden");
-  $("listView").classList.add("hidden");
-  if (name === "card") { $("tabCard").classList.add("active"); $("cardView").classList.remove("hidden"); }
-  if (name === "quiz") { $("tabQuiz").classList.add("active"); $("quizView").classList.remove("hidden"); }
-  if (name === "list") { $("tabList").classList.add("active"); $("listView").classList.remove("hidden"); renderList(); }
+  ["tabCard", "tabQuiz", "tabList", "tabGroup", "tabRecord"].forEach(id => $(id).classList.remove("active"));
+  ["cardView", "quizView", "listView", "groupView", "recordView"].forEach(id => $(id).classList.add("hidden"));
+  const map = { card: ["tabCard", "cardView"], quiz: ["tabQuiz", "quizView"], list: ["tabList", "listView"], group: ["tabGroup", "groupView"], record: ["tabRecord", "recordView"] };
+  $(map[name][0]).classList.add("active");
+  $(map[name][1]).classList.remove("hidden");
+  if (name === "list") renderList();
+  if (name === "record") renderRecords();
+  if (name === "group") renderGroups();
 }
 $("tabCard").onclick = () => showTab("card");
 $("tabQuiz").onclick = () => showTab("quiz");
 $("tabList").onclick = () => showTab("list");
+$("tabGroup").onclick = () => showTab("group");
+$("tabRecord").onclick = () => showTab("record");
 
-// ---- 單字卡：只翻這次設定要背的幾個字 ----
+// ---------- 單字卡 ----------
+// 本次要背的字：到期複習的優先，再來是還沒學過的（按 Level 順序）；已背的不主動排進來
+function buildSession() {
+  const today = todayStr();
+  const all = Object.keys(enriched);
+  const due = all.filter(w => { const p = progress[w]; return p && p.nextReview && p.nextReview <= today && statusOf(w) !== "learned"; });
+  const fresh = all.filter(w => !progress[w] || !progress[w].firstSeen);
+  const rest = all.filter(w => !due.includes(w) && !fresh.includes(w));
+  sessionWords = shuffle(due).concat(shuffle(fresh)).concat(shuffle(rest)).slice(0, wordsPerSession);
+  if (sessionWords.length === 0) sessionWords = shuffle(all).slice(0, wordsPerSession);
+}
 function showCard(i) {
+  if (!sessionWords.length) return;
   cardIdx = (i + sessionWords.length) % sessionWords.length;
   const w = sessionWords[cardIdx];
-  $("fWord").textContent = w.word;
-  $("fPos").textContent = w.pos;
-  $("fPhon").textContent = w.phon;
-  $("fMeaning").textContent = w.meaning;
-  $("fExEn").textContent = w.exEn;
-  $("fExZh").textContent = w.exZh;
+  const e = enriched[w];
+  $("fWord").textContent = w;
+  $("fPos").textContent = e.pos || "";
+  $("fPhon").textContent = e.phon || "";
+  $("fMeaning").textContent = e.meaning;
+  const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
+  $("fExEn").textContent = ex.en;
+  $("fExZh").textContent = ex.zh;
+  $("cambridgeLink").href = "https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w);
   $("fAnswer").classList.add("hidden");
   $("fHint").textContent = "點一下卡片看中文意思和例句";
-  $("fCount").textContent = (cardIdx + 1) + " / " + sessionWords.length + " · " + STATUS_LABEL[statusOf(w.word)];
+  const st = statusOf(w);
+  $("fCount").textContent = (cardIdx + 1) + " / " + sessionWords.length + " · " + STATUS_LABEL[st] + (isDifficult(w) ? " · 困難字" : "") + (isWrongList(w) ? " · 錯題" : "");
+  // 第一次看到這個字：記下學習日（只是學過，不是已背；已背只能靠小考）
+  const p = progress[w] || (progress[w] = defaultProgress());
+  if (!p.firstSeen) { p.firstSeen = todayStr(); saveProgress(w); }
+  refreshAddGroupSelect();
 }
-$("cardView").onclick = (e) => {
-  if (e.target.tagName === "BUTTON") return;
-  $("fAnswer").classList.toggle("hidden");
-};
+$("cardView").onclick = (e) => { if (e.target.tagName === "BUTTON" || e.target.tagName === "SELECT" || e.target.tagName === "A") return; $("fAnswer").classList.toggle("hidden"); };
 $("prevBtn").onclick = () => showCard(cardIdx - 1);
 $("nextBtn").onclick = () => showCard(cardIdx + 1);
+$("speakBtn").onclick = (e) => {
+  e.stopPropagation();
+  const w = sessionWords[cardIdx];
+  try { const u = new SpeechSynthesisUtterance(w); u.lang = "en-US"; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w), "_blank"); }
+};
 
-// ---- 小考：克漏字，1-2 句英文挖空格，選項是英文單字，只有一個正確答案 ----
-function startQuiz() {
-  quizQuestions = shuffle(WORDS).slice(0, quizCount).map(w => ({
-    word: w,
-    cloze: w.exEn.replace(new RegExp(w.word, "i"), "______"),
-    // 4 個選項：正確答案加 3 個干擾選項
-    options: shuffle([w.word, ...shuffle(WORDS.filter(x => x.word !== w.word)).slice(0, 3).map(x => x.word)])
-  }));
-  quizIdx = 0;
-  quizScore = 0;
+// 單字卡加入字庫
+function refreshAddGroupSelect() {
+  const sel = $("addGroupSelect");
+  sel.innerHTML = "";
+  const ids = Object.keys(groups);
+  if (!ids.length) { const o = document.createElement("option"); o.value = ""; o.textContent = "還沒有字庫，先到「字庫」新增"; sel.appendChild(o); return; }
+  ids.forEach(id => { const o = document.createElement("option"); o.value = id; o.textContent = groups[id].name; sel.appendChild(o); });
+}
+$("addToGroupBtn").onclick = async () => {
+  const gid = $("addGroupSelect").value;
+  const w = sessionWords[cardIdx];
+  if (!gid || !w) return;
+  const g = groups[gid];
+  if (!g.words.includes(w)) {
+    g.words.push(w);
+    try { await setDoc(doc(db, "users", uid, "groups", gid), g); } catch (e) {}
+    $("addGroupMsg").textContent = "已把「" + w + "」加入「" + g.name + "」。";
+  } else {
+    $("addGroupMsg").textContent = "「" + w + "」已經在「" + g.name + "」裡了。";
+  }
+  renderGroups();
+};
+
+// ---------- 小考 ----------
+// 混題：新字（學過但還沒在不同天答對、且不是今天才學）約 3 成、複習（學習中/複習中、到期）約 4 成、已背抽考約 3 成
+// 今天已考過的字今天不再考；今天剛學的字今天不考。
+function eligibleWords() {
+  let pool = Object.keys(enriched);
+  if (selectedGroups.size || selectedTags.size) {
+    const set = new Set();
+    selectedGroups.forEach(gid => { (groups[gid]?.words || []).forEach(w => { if (enriched[w]) set.add(w); }); });
+    if (selectedTags.has("difficult")) Object.keys(enriched).forEach(w => { if (isDifficult(w)) set.add(w); });
+    if (selectedTags.has("wrongList")) Object.keys(enriched).forEach(w => { if (isWrongList(w)) set.add(w); });
+    pool = [...set];
+  }
+  const today = todayStr();
+  return pool.filter(w => {
+    const p = progress[w];
+    if (p && p.lastQuiz === today) return false;          // 今天考過，不重複考
+    if (p && p.firstSeen === today) return false;          // 今天剛學，今天不考
+    return true;
+  });
+}
+function buildQuiz() {
+  const pool = eligibleWords();
+  const today = todayStr();
+  const news = [], reviews = [], spots = [];
+  pool.forEach(w => {
+    const st = statusOf(w);
+    const p = progress[w] || {};
+    if (st === "learned") spots.push(w);
+    else if (st === "learning" || st === "reviewing") {
+      if (!p.nextReview || p.nextReview <= today) reviews.push(w); else news.push(w);
+    } else news.push(w); // 未背但學過（firstSeen 非今天）→ 當新字
+  });
+  const n = Math.min(quizCount, pool.length);
+  const nNew = Math.round(n * 0.3), nSpot = Math.round(n * 0.3), nRev = n - nNew - nSpot;
+  let picked = [];
+  const take = (arr, k) => { const s = shuffle(arr).slice(0, Math.max(0, k)); picked = picked.concat(s); return s.length; };
+  let gotNew = take(news, nNew), gotRev = take(reviews, nRev), gotSpot = take(spots, nSpot);
+  // 池不夠就用其他池補滿
+  const rest = shuffle(pool.filter(w => !picked.includes(w)));
+  while (picked.length < n && rest.length) picked.push(rest.shift());
+  picked = shuffle(picked);
+  quizQuestions = picked.map(w => {
+    const e = enriched[w];
+    const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
+    const pos = primaryPos(e.pos);
+    const samePos = shuffle(Object.keys(enriched).filter(x => x !== w && primaryPos(enriched[x].pos) === pos && enriched[x].pos));
+    let distract = samePos.slice(0, 3);
+    if (distract.length < 3) {
+      const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
+      distract = distract.concat(others.slice(0, 3 - distract.length));
+    }
+    return { word: w, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([w, ...distract]) };
+  });
+  quizIdx = 0; quizScore = 0; quizItems = [];
+  quizSources = [...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || "")) .concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")));
+  $("quizSetup").classList.add("hidden");
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
   renderQuiz();
@@ -340,7 +560,7 @@ function renderQuiz() {
   q.options.forEach(opt => {
     const b = document.createElement("button");
     b.textContent = opt;
-    b.onclick = () => answerQuiz(b, opt === q.word.word);
+    b.onclick = () => answerQuiz(b, opt === q.word);
     opts.appendChild(b);
   });
   box.appendChild(opts);
@@ -349,49 +569,220 @@ async function answerQuiz(btn, correct) {
   if (quizAnswered) return;
   quizAnswered = true;
   const q = quizQuestions[quizIdx];
-  const buttons = document.querySelectorAll("#quizBox .opts button");
-  buttons.forEach(b => {
+  document.querySelectorAll("#quizBox .opts button").forEach(b => {
     b.disabled = true;
-    if (b.textContent === q.word.word) b.classList.add("correct");
+    if (b.textContent === q.word) b.classList.add("correct");
   });
   if (!correct) btn.classList.add("wrong");
   if (correct) quizScore++;
-  // 只有答對才算已背；答錯標成不熟。立刻存到 Firestore。
-  await saveProgress(q.word.word, correct ? "learned" : "unfamiliar", correct);
+  quizItems.push({ word: q.word, correct, sentence: q.sentence });
+  await applyAnswer(q.word, correct);
   const next = document.createElement("button");
   next.textContent = quizIdx + 1 < quizQuestions.length ? "下一題" : "看結果";
-  next.onclick = () => {
+  next.onclick = async () => {
     quizIdx++;
     if (quizIdx < quizQuestions.length) renderQuiz();
-    else {
-      $("quizBox").classList.add("hidden");
-      $("quizResult").classList.remove("hidden");
-      $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
-    }
+    else await finishQuiz();
   };
   $("quizBox").appendChild(next);
 }
-$("retryBtn").onclick = startQuiz;
+async function finishQuiz() {
+  const rec = { date: todayStr(), ts: Date.now(), score: quizScore, total: quizQuestions.length, items: quizItems, sources: quizSources };
+  try {
+    const ref = await addDoc(collection(db, "users", uid, "quizHistory"), rec);
+    attempts.unshift(Object.assign({ id: ref.id }, rec));
+  } catch (e) {}
+  $("quizBox").classList.add("hidden");
+  $("quizResult").classList.remove("hidden");
+  $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+  const wrongs = quizItems.filter(i => !i.correct);
+  $("quizWrongList").innerHTML = wrongs.length
+    ? "<p>錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span></p>"
+    : "<p>全部答對！</p>";
+  buildSession();
+  renderRecords();
+}
+$("startQuizBtn").onclick = () => {
+  if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
+  buildQuiz();
+};
+$("retryBtn").onclick = () => { $("quizResult").classList.add("hidden"); $("quizSetup").classList.remove("hidden"); };
+function buildQuizSources() {
+  const box = $("quizSourceChips");
+  box.innerHTML = "";
+  const mk = (label, key, set) => {
+    const c = document.createElement("span");
+    c.className = "chip" + (set.has(key) ? " on" : "");
+    c.textContent = label;
+    c.onclick = () => { set.has(key) ? set.delete(key) : set.add(key); buildQuizSources(); };
+    box.appendChild(c);
+  };
+  Object.keys(groups).forEach(gid => mk("📁 " + groups[gid].name, gid, selectedGroups));
+  mk("🏷 困難字", "difficult", selectedTags);
+  mk("🏷 錯題", "wrongList", selectedTags);
+  const pool = eligibleWords();
+  $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個（已排除今天學過、今天考過的字）。";
+}
 
-// ---- 單字表 ----
-function renderList() {
+// ---------- 單字表 ----------
+function buildListUI() {
+  const lb = $("levelBtns");
+  lb.innerHTML = "";
+  for (let lv = 1; lv <= 6; lv++) {
+    const b = document.createElement("button");
+    b.className = "levelbtn secondary";
+    b.textContent = "L" + lv;
+    b.onclick = () => { listLevel = lv; listPage = 0; renderList(); };
+    lb.appendChild(b);
+  }
+  const chips = $("statusChips");
+  chips.innerHTML = "";
+  [["all", "全部"], ["unlearned", "未背"], ["learning", "學習中"], ["reviewing", "複習中"], ["learned", "已背"], ["difficult", "困難字"], ["wrongList", "錯題"]].forEach(([k, label]) => {
+    const c = document.createElement("span");
+    c.className = "chip" + (listFilter === k ? " on" : "");
+    c.textContent = label;
+    c.onclick = () => { listFilter = k; listPage = 0; renderList(); };
+    chips.appendChild(c);
+  });
+  $("searchInput").oninput = (e) => { listSearch = e.target.value.trim().toLowerCase(); listPage = 0; renderList(); };
+  $("prevPageBtn").onclick = () => { if (listPage > 0) { listPage--; renderList(); } };
+  $("nextPageBtn").onclick = () => { listPage++; renderList(); };
+}
+async function renderList() {
+  buildListUI();
+  const words = await loadLevel(listLevel);
+  let rows = words;
+  if (listSearch) rows = rows.filter(e => e.word.includes(listSearch));
+  if (listFilter !== "all") {
+    rows = rows.filter(e => listFilter === "difficult" ? isDifficult(e.word) : listFilter === "wrongList" ? isWrongList(e.word) : statusOf(e.word) === listFilter);
+  }
+  const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+  listPage = Math.min(listPage, totalPages - 1);
+  const page = rows.slice(listPage * PAGE_SIZE, (listPage + 1) * PAGE_SIZE);
   const t = $("wordTable");
   t.innerHTML = "";
-  WORDS.forEach(w => {
+  page.forEach(e => {
     const tr = document.createElement("tr");
-    const s = statusOf(w.word);
-    const badge = document.createElement("span");
-    badge.className = "badge" + (s === "learned" ? " learned" : s === "unfamiliar" ? " unfamiliar" : "");
-    badge.textContent = STATUS_LABEL[s];
-    const td1 = document.createElement("td");
-    td1.innerHTML = "<b>" + w.word + "</b> <span style='color:#666'>" + w.pos + "</span><br><span style='color:#555'>" + w.meaning + "</span>";
-    const td2 = document.createElement("td");
-    td2.style.textAlign = "right";
-    td2.appendChild(badge);
-    tr.appendChild(td1);
-    tr.appendChild(td2);
+    const st = statusOf(e.word);
+    const en = enriched[e.word];
+    const badges = "<span class='badge " + st + "'>" + STATUS_LABEL[st] + "</span>" +
+      (isDifficult(e.word) ? " <span class='badge tag'>困難字</span>" : "") +
+      (isWrongList(e.word) ? " <span class='badge tag'>錯題</span>" : "");
+    tr.innerHTML = "<td><b>" + e.word + "</b> <span style='color:#666'>" + e.pos + "</span><br><span style='color:#555'>" + (en ? en.meaning : "— 尚未補齊中文意思與例句 —") + "</span></td><td style='text-align:right'>" + badges + "</td>";
     t.appendChild(tr);
   });
+  $("listCount").textContent = "Level " + listLevel + "：共 " + words.length + " 字，符合篩選 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）";
+  $("pageLabel").textContent = (listPage + 1) + " / " + totalPages;
+}
+
+// ---------- 字庫 ----------
+async function renderGroups() {
+  const list = $("groupList");
+  list.innerHTML = "";
+  const ids = Object.keys(groups);
+  if (!ids.length) { list.innerHTML = "<p class='hint'>還沒有字庫。上面新增一個，例如「期中考」。</p>"; }
+  ids.forEach(id => {
+    const g = groups[id];
+    const div = document.createElement("div");
+    div.className = "attempt";
+    div.innerHTML = "<b>" + g.name + "</b> <span class='meta'>· " + (g.words || []).length + " 字</span>";
+    div.onclick = () => openGroup(id);
+    list.appendChild(div);
+  });
+  refreshAddGroupSelect();
+}
+$("createGroupBtn").onclick = async () => {
+  const name = $("newGroupName").value.trim();
+  if (!name) return;
+  try {
+    const ref = await addDoc(collection(db, "users", uid, "groups"), { name, words: [] });
+    groups[ref.id] = { name, words: [] };
+  } catch (e) {}
+  $("newGroupName").value = "";
+  renderGroups();
+  buildQuizSources();
+};
+let openGroupId = null;
+function openGroup(id) {
+  openGroupId = id;
+  $("groupList").classList.add("hidden");
+  $("groupDetail").classList.remove("hidden");
+  $("groupDetailTitle").textContent = groups[id].name + "（" + (groups[id].words || []).length + " 字）";
+  renderGroupWords();
+}
+$("backToGroupsBtn").onclick = () => { $("groupDetail").classList.add("hidden"); $("groupList").classList.remove("hidden"); renderGroups(); };
+function renderGroupWords() {
+  const g = groups[openGroupId];
+  const box = $("groupWords");
+  box.innerHTML = "";
+  (g.words || []).forEach(w => {
+    const en = enriched[w];
+    const div = document.createElement("div");
+    div.style.cssText = "display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee";
+    div.innerHTML = "<span><b>" + w + "</b> <span style='color:#666'>" + (en ? en.meaning : "") + "</span> <span class='badge " + statusOf(w) + "'>" + STATUS_LABEL[statusOf(w)] + "</span></span>";
+    const b = document.createElement("button");
+    b.className = "small secondary"; b.textContent = "移除";
+    b.onclick = async () => { g.words = g.words.filter(x => x !== w); await setDoc(doc(db, "users", uid, "groups", openGroupId), g); openGroup(openGroupId); };
+    div.appendChild(b);
+    box.appendChild(div);
+  });
+}
+// 加入字庫時的自動完成（只在這裡有，考試裡沒有）
+$("groupAddInput").addEventListener("input", async (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  const sug = $("groupSuggest");
+  if (q.length < 2) { sug.classList.add("hidden"); return; }
+  const idx = await loadWordsIndex();
+  const hits = idx.filter(([w]) => w.startsWith(q)).slice(0, 8);
+  sug.innerHTML = "";
+  if (!hits.length) { sug.classList.add("hidden"); return; }
+  hits.forEach(([w, lv]) => {
+    const d = document.createElement("div");
+    d.textContent = w + "（Level " + lv + "）";
+    d.onclick = async () => {
+      const g = groups[openGroupId];
+      if (!g.words.includes(w)) { g.words.push(w); await setDoc(doc(db, "users", uid, "groups", openGroupId), g); }
+      $("groupAddInput").value = "";
+      sug.classList.add("hidden");
+      openGroup(openGroupId);
+      buildQuizSources();
+    };
+    sug.appendChild(d);
+  });
+  sug.classList.remove("hidden");
+});
+
+// ---------- 紀錄（家長查閱） ----------
+function renderRecords() {
+  const box = $("attemptList");
+  box.innerHTML = "";
+  if (!attempts.length) { box.innerHTML = "<p class='hint'>還沒有小考紀錄。</p>"; }
+  attempts.forEach(a => {
+    const div = document.createElement("div");
+    div.className = "attempt";
+    const wrongs = (a.items || []).filter(i => !i.correct);
+    div.innerHTML = "<b>" + a.date + "</b> · " + a.score + " / " + a.total + " 題" +
+      (a.sources && a.sources.length ? " · " + a.sources.join("、") : "") +
+      "<br><span class='meta'>" + (wrongs.length ? "錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span>" : "全部答對") + "</span>";
+    div.onclick = () => {
+      const detail = div.querySelector(".detail");
+      if (detail) { detail.remove(); return; }
+      const d = document.createElement("div");
+      d.className = "detail";
+      d.style.marginTop = "8px";
+      d.innerHTML = (a.items || []).map(i => "<div style='padding:4px 0;border-top:1px solid #f0f0f0'>" + (i.correct ? "<span class='ok-word'>✓</span>" : "<span class='wrong-word'>✗</span>") + " <b>" + i.word + "</b> <span style='color:#666;font-size:14px'>" + (i.sentence || "") + "</span></div>").join("");
+      div.appendChild(d);
+    };
+    box.appendChild(div);
+  });
+  // 本週摘要
+  const now = new Date();
+  const weekAgo = Date.now() - 7 * 86400000;
+  const week = attempts.filter(a => a.ts >= weekAgo);
+  const totalQ = week.reduce((s, a) => s + a.total, 0);
+  const totalC = week.reduce((s, a) => s + a.score, 0);
+  const newLearned = Object.values(progress).filter(p => p.firstSeen && daysBetween(p.firstSeen, todayStr()) <= 7).length;
+  $("weekSummary").innerHTML = "<div class='card' style='margin:0;background:#f8fafd'><b>本週摘要</b><br>小考 " + week.length + " 次，共 " + totalQ + " 題，答對率 " + (totalQ ? Math.round(totalC / totalQ * 100) + "%" : "—") + "；本週新學 " + newLearned + " 字；目前已背 " + Object.keys(progress).filter(w => statusOf(w) === "learned").length + " 字、困難字 " + Object.keys(progress).filter(w => isDifficult(w)).length + " 字、錯題 " + Object.keys(progress).filter(w => isWrongList(w)).length + " 字。</div>";
 }
 </script>
 </body>

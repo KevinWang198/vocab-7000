@@ -1,0 +1,2122 @@
+{
+ "a": {
+  "meaning": "一個（不定冠詞）",
+  "phon": "/ə/",
+  "pos": "art.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "I have a dog.",
+    "zh": "我有一隻狗。"
+   },
+   {
+    "en": "She is a teacher.",
+    "zh": "她是一位老師。"
+   },
+   {
+    "en": "A cat is on the mat.",
+    "zh": "一隻貓在墊子上。"
+   }
+  ]
+ },
+ "an": {
+  "meaning": "一個（用在母音開頭的字前面）",
+  "phon": "/ən/",
+  "pos": "art.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "She is an artist.",
+    "zh": "她是一位藝術家。"
+   },
+   {
+    "en": "He ate an apple for lunch.",
+    "zh": "他午餐吃了一個蘋果。"
+   },
+   {
+    "en": "An apple a day keeps the doctor away.",
+    "zh": "一天一蘋果，醫生遠離我。"
+   }
+  ]
+ },
+ "a.m": {
+  "meaning": "上午；午前",
+  "phon": "/ˌeɪˈem/",
+  "pos": "adv.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The meeting starts at 9 a.m. on Monday.",
+    "zh": "會議在星期一上午九點開始。"
+   },
+   {
+    "en": "I get up at 6 a.m. every day.",
+    "zh": "我每天上午六點起床。"
+   },
+   {
+    "en": "The shop opens at 8 a.m. on Sundays.",
+    "zh": "這家店星期日上午八點開門。"
+   }
+  ]
+ },
+ "actor": {
+  "meaning": "男演員",
+  "phon": "/ˈæktər/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "He is a famous actor.",
+    "zh": "他是一位有名的男演員。"
+   },
+   {
+    "en": "The actor played the king in the film.",
+    "zh": "這位男演員在電影裡演國王。"
+   },
+   {
+    "en": "My brother wants to be an actor.",
+    "zh": "我哥哥想當男演員。"
+   }
+  ]
+ },
+ "actress": {
+  "meaning": "女演員",
+  "phon": "/ˈæktrəs/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "She is a famous actress.",
+    "zh": "她是一位有名的女演員。"
+   },
+   {
+    "en": "The actress wore a red dress.",
+    "zh": "這位女演員穿了一件紅洋裝。"
+   },
+   {
+    "en": "My sister wants to be an actress.",
+    "zh": "我妹妹想當女演員。"
+   }
+  ]
+ },
+ "airplane": {
+  "meaning": "飛機",
+  "phon": "/ˈeərpleɪn/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "We took an airplane to Japan.",
+    "zh": "我們搭飛機去日本。"
+   },
+   {
+    "en": "The airplane is flying over the sea.",
+    "zh": "飛機正在海上飛行。"
+   },
+   {
+    "en": "Children like to watch the airplane in the sky.",
+    "zh": "孩子們喜歡看天上的飛機。"
+   }
+  ]
+ },
+ "plane": {
+  "meaning": "飛機",
+  "phon": "/pleɪn/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The plane landed safely.",
+    "zh": "飛機安全降落了。"
+   },
+   {
+    "en": "We will take a plane to Taipei tomorrow.",
+    "zh": "我們明天要搭飛機去台北。"
+   },
+   {
+    "en": "The plane was late because of the rain.",
+    "zh": "飛機因為下雨誤點了。"
+   }
+  ]
+ },
+ "anybody": {
+  "meaning": "任何人",
+  "phon": "/ˈenibɑːdi/",
+  "pos": "pron.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Is anybody home?",
+    "zh": "有人在家嗎？"
+   },
+   {
+    "en": "Anybody can join the club.",
+    "zh": "任何人都可以加入社團。"
+   },
+   {
+    "en": "I did not see anybody in the room.",
+    "zh": "我在房間裡沒看到任何人。"
+   }
+  ]
+ },
+ "anyone": {
+  "meaning": "任何人",
+  "phon": "/ˈeniwʌn/",
+  "pos": "pron.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Anyone can learn English.",
+    "zh": "任何人都可以學英文。"
+   },
+   {
+    "en": "Does anyone know the answer?",
+    "zh": "有人知道答案嗎？"
+   },
+   {
+    "en": "I will help anyone in need.",
+    "zh": "我會幫助任何需要幫助的人。"
+   }
+  ]
+ },
+ "bicycle": {
+  "meaning": "腳踏車；自行車",
+  "phon": "/ˈbaɪsɪkəl/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "I ride my bicycle to school.",
+    "zh": "我騎腳踏車去上學。"
+   },
+   {
+    "en": "Her bicycle is red and new.",
+    "zh": "她的腳踏車是紅色的，很新。"
+   },
+   {
+    "en": "My father bought me a bicycle.",
+    "zh": "爸爸買了一輛腳踏車給我。"
+   }
+  ]
+ },
+ "bike": {
+  "meaning": "腳踏車；自行車（口語）",
+  "phon": "/baɪk/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "He fell off his bike.",
+    "zh": "他從腳踏車上摔下來了。"
+   },
+   {
+    "en": "Can I ride your bike?",
+    "zh": "我可以騎你的腳踏車嗎？"
+   },
+   {
+    "en": "She goes to work by bike every day.",
+    "zh": "她每天騎腳踏車上班。"
+   }
+  ]
+ },
+ "doctor": {
+  "meaning": "醫生",
+  "phon": "/ˈdɑːktər/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The doctor is very kind.",
+    "zh": "這位醫生非常親切。"
+   },
+   {
+    "en": "My mother is a doctor at the hospital.",
+    "zh": "我媽媽是醫院的醫生。"
+   },
+   {
+    "en": "Please call a doctor at once.",
+    "zh": "請馬上叫一位醫生來。"
+   }
+  ]
+ },
+ "doc": {
+  "meaning": "醫生（口語簡稱）",
+  "phon": "/dɑːk/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The doc said I need more rest.",
+    "zh": "醫生說我需要多休息。"
+   },
+   {
+    "en": "Let's ask the doc about it.",
+    "zh": "我們問問醫生吧。"
+   },
+   {
+    "en": "The doc will see you in ten minutes.",
+    "zh": "醫生十分鐘後會看診。"
+   }
+  ]
+ },
+ "god": {
+  "meaning": "神；男神",
+  "phon": "/ɡɑːd/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "In the story, the god is very strong.",
+    "zh": "在故事裡，這位神非常強大。"
+   },
+   {
+    "en": "People in the old town thank the god for the rain.",
+    "zh": "舊城的人們感謝神賜予雨水。"
+   },
+   {
+    "en": "The god of the sea lives in the deep water.",
+    "zh": "海神住在深水裡。"
+   }
+  ]
+ },
+ "goddess": {
+  "meaning": "女神",
+  "phon": "/ˈɡɑːdəs/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The goddess is kind to people.",
+    "zh": "這位女神對人們很親切。"
+   },
+   {
+    "en": "In the old story, the goddess brings spring.",
+    "zh": "在古老的故事裡，女神帶來春天。"
+   },
+   {
+    "en": "She looks like a goddess in the white dress.",
+    "zh": "她穿著白色洋裝，看起來像女神。"
+   }
+  ]
+ },
+ "mathematics": {
+  "meaning": "數學",
+  "phon": "/ˌmæθəˈmætɪks/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Mathematics is my favorite subject.",
+    "zh": "數學是我最喜歡的科目。"
+   },
+   {
+    "en": "He is good at mathematics.",
+    "zh": "他數學很好。"
+   },
+   {
+    "en": "We study mathematics every morning.",
+    "zh": "我們每天早上學數學。"
+   }
+  ]
+ },
+ "math": {
+  "meaning": "數學（口語簡稱）",
+  "phon": "/mæθ/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "I like math very much.",
+    "zh": "我非常喜歡數學。"
+   },
+   {
+    "en": "The math test is on Friday.",
+    "zh": "數學考試在星期五。"
+   },
+   {
+    "en": "She helps me with my math homework.",
+    "zh": "她幫我寫數學作業。"
+   }
+  ]
+ },
+ "movie": {
+  "meaning": "電影",
+  "phon": "/ˈmuːvi/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "We watched a movie last night.",
+    "zh": "我們昨晚看了一部電影。"
+   },
+   {
+    "en": "This movie is very interesting.",
+    "zh": "這部電影很有趣。"
+   },
+   {
+    "en": "Do you want to see a movie with me?",
+    "zh": "你想跟我一起看電影嗎？"
+   }
+  ]
+ },
+ "film": {
+  "meaning": "電影；影片",
+  "phon": "/fɪlm/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "This film is very interesting.",
+    "zh": "這部電影很有趣。"
+   },
+   {
+    "en": "The film tells a story about a brave girl.",
+    "zh": "這部電影講述一位勇敢女孩的故事。"
+   },
+   {
+    "en": "We saw a good film at the theater.",
+    "zh": "我們在戲院看了一部好電影。"
+   }
+  ]
+ },
+ "mr.": {
+  "meaning": "先生（用在男士姓氏前）",
+  "phon": "/ˈmɪstər/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Please ask Mr. Smith for help.",
+    "zh": "請向史密斯先生求助。"
+   },
+   {
+    "en": "Good morning, Mr. Lee.",
+    "zh": "早安，李先生。"
+   },
+   {
+    "en": "Mr. Brown is our English teacher.",
+    "zh": "布朗先生是我們的英文老師。"
+   }
+  ]
+ },
+ "mister": {
+  "meaning": "先生（正式稱呼）",
+  "phon": "/ˈmɪstər/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Mister Lee is our new teacher.",
+    "zh": "李先生是我們的新老師。"
+   },
+   {
+    "en": "Good morning, Mister Wang.",
+    "zh": "早安，王先生。"
+   },
+   {
+    "en": "The students call him Mister Chen.",
+    "zh": "學生們都叫他陳先生。"
+   }
+  ]
+ },
+ "no": {
+  "meaning": "不；沒有",
+  "phon": "/noʊ/",
+  "pos": "adj./adv./n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "He said no to the plan.",
+    "zh": "他拒絕了這個計畫。"
+   },
+   {
+    "en": "No, I don't want it.",
+    "zh": "不，我不要。"
+   },
+   {
+    "en": "There is no milk in the fridge.",
+    "zh": "冰箱裡沒有牛奶。"
+   }
+  ]
+ },
+ "nope": {
+  "meaning": "不；沒有（口語）",
+  "phon": "/noʊp/",
+  "pos": "adj./adv./n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Nope, I'm full.",
+    "zh": "不，我吃飽了。"
+   },
+   {
+    "en": "Do you want more rice? Nope, thanks.",
+    "zh": "你還要飯嗎？不，謝謝。"
+   },
+   {
+    "en": "Nope, that is not my bag.",
+    "zh": "不，那不是我的包包。"
+   }
+  ]
+ },
+ "photograph": {
+  "meaning": "照片；拍照",
+  "phon": "/ˈfoʊtəɡræf/",
+  "pos": "n./v.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "She took a photograph of the beach.",
+    "zh": "她拍了一張海灘的照片。"
+   },
+   {
+    "en": "This photograph is very beautiful.",
+    "zh": "這張照片非常漂亮。"
+   },
+   {
+    "en": "He likes to photograph birds in the park.",
+    "zh": "他喜歡在公園拍鳥。"
+   }
+  ]
+ },
+ "photo": {
+  "meaning": "照片（口語簡稱）",
+  "phon": "/ˈfoʊtoʊ/",
+  "pos": "n./v.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "This photo is very beautiful.",
+    "zh": "這張照片非常漂亮。"
+   },
+   {
+    "en": "He took a photo of his family.",
+    "zh": "他拍了一張全家福。"
+   },
+   {
+    "en": "Can you show me the photo?",
+    "zh": "你可以給我看那張照片嗎？"
+   }
+  ]
+ },
+ "pm": {
+  "meaning": "下午；午後",
+  "phon": "/ˌpiːˈem/",
+  "pos": "adv.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The class ends at 3 pm.",
+    "zh": "課程在下午三點結束。"
+   },
+   {
+    "en": "I go home at 5 pm every day.",
+    "zh": "我每天下午五點回家。"
+   },
+   {
+    "en": "The shop closes at 9 pm.",
+    "zh": "這家店晚上九點打烊。"
+   }
+  ]
+ },
+ "p.m": {
+  "meaning": "下午；午後",
+  "phon": "/ˌpiːˈem/",
+  "pos": "adv.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "The store closes at 10 p.m. every night.",
+    "zh": "這家店每天晚上十點打烊。"
+   },
+   {
+    "en": "We will meet at 2 p.m. tomorrow.",
+    "zh": "我們明天在下午兩點見面。"
+   },
+   {
+    "en": "The movie starts at 7 p.m.",
+    "zh": "電影在晚上七點開始。"
+   }
+  ]
+ },
+ "taxicab": {
+  "meaning": "計程車",
+  "phon": "/ˈtæksikæb/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "We took a taxicab to the station.",
+    "zh": "我們搭計程車去車站。"
+   },
+   {
+    "en": "The taxicab stopped in front of the hotel.",
+    "zh": "計程車停在飯店前面。"
+   },
+   {
+    "en": "Please call a taxicab for me.",
+    "zh": "請幫我叫一輛計程車。"
+   }
+  ]
+ },
+ "taxi": {
+  "meaning": "計程車",
+  "phon": "/ˈtæksi/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Let's take a taxi home.",
+    "zh": "我們搭計程車回家吧。"
+   },
+   {
+    "en": "The taxi driver is very kind.",
+    "zh": "計程車司機非常親切。"
+   },
+   {
+    "en": "I took a taxi to the airport.",
+    "zh": "我搭計程車去機場。"
+   }
+  ]
+ },
+ "cab": {
+  "meaning": "計程車（口語）",
+  "phon": "/kæb/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "He called a cab.",
+    "zh": "他叫了一輛計程車。"
+   },
+   {
+    "en": "Let's get a cab to the hotel.",
+    "zh": "我們搭計程車去飯店吧。"
+   },
+   {
+    "en": "The cab is waiting outside.",
+    "zh": "計程車正在外面等。"
+   }
+  ]
+ },
+ "telephone": {
+  "meaning": "電話",
+  "phon": "/ˈteləfoʊn/",
+  "pos": "n./v.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Please answer the telephone.",
+    "zh": "請接電話。"
+   },
+   {
+    "en": "The telephone is on the desk.",
+    "zh": "電話在桌子上。"
+   },
+   {
+    "en": "I will telephone you tomorrow.",
+    "zh": "我明天會打電話給你。"
+   }
+  ]
+ },
+ "phone": {
+  "meaning": "電話（口語簡稱）；打電話",
+  "phon": "/foʊn/",
+  "pos": "n./v.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "My phone is in my bag.",
+    "zh": "我的電話在包包裡。"
+   },
+   {
+    "en": "Please phone me later.",
+    "zh": "請你晚一點打電話給我。"
+   },
+   {
+    "en": "She is talking on the phone now.",
+    "zh": "她現在正在講電話。"
+   }
+  ]
+ },
+ "television": {
+  "meaning": "電視",
+  "phon": "/ˈteləvɪʒən/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "We watched television last night.",
+    "zh": "我們昨晚看了電視。"
+   },
+   {
+    "en": "The television is too loud.",
+    "zh": "電視聲音太大了。"
+   },
+   {
+    "en": "Children should not watch television all day.",
+    "zh": "孩子不應該整天看電視。"
+   }
+  ]
+ },
+ "tv": {
+  "meaning": "電視（簡稱）",
+  "phon": "/ˌtiːˈviː/",
+  "pos": "n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Please turn on the TV.",
+    "zh": "請把電視打開。"
+   },
+   {
+    "en": "We watch TV after dinner.",
+    "zh": "我們晚飯後看電視。"
+   },
+   {
+    "en": "The TV is in the living room.",
+    "zh": "電視在客廳裡。"
+   }
+  ]
+ },
+ "yes": {
+  "meaning": "是；對",
+  "phon": "/jes/",
+  "pos": "adv./n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Yes, I can help you.",
+    "zh": "是的，我可以幫你。"
+   },
+   {
+    "en": "She said yes to the question.",
+    "zh": "她對這個問題回答了是。"
+   },
+   {
+    "en": "Yes, that is my book.",
+    "zh": "是的，那是我的書。"
+   }
+  ]
+ },
+ "yeah": {
+  "meaning": "是；對（口語）",
+  "phon": "/jeə/",
+  "pos": "adv./n.",
+  "level": 1,
+  "ex": [
+   {
+    "en": "Yeah, I agree with you.",
+    "zh": "對，我同意你的看法。"
+   },
+   {
+    "en": "Yeah, let's go now.",
+    "zh": "對，我們現在就走吧。"
+   },
+   {
+    "en": "Do you like it? Yeah, very much.",
+    "zh": "你喜歡嗎？對，非常喜歡。"
+   }
+  ]
+ },
+ "cockroach": {
+  "meaning": "蟑螂",
+  "phon": "/ˈkɑːkroʊtʃ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "A cockroach is an insect.",
+    "zh": "蟑螂是一種昆蟲。"
+   },
+   {
+    "en": "There is a cockroach in the kitchen.",
+    "zh": "廚房裡有一隻蟑螂。"
+   },
+   {
+    "en": "The cockroach ran under the table.",
+    "zh": "蟑螂跑到桌子底下了。"
+   }
+  ]
+ },
+ "roach": {
+  "meaning": "蟑螂（口語簡稱）",
+  "phon": "/roʊtʃ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "There is a roach in the kitchen.",
+    "zh": "廚房裡有一隻蟑螂。"
+   },
+   {
+    "en": "He saw a roach on the wall.",
+    "zh": "他在牆上看到一隻蟑螂。"
+   },
+   {
+    "en": "A roach can live for a long time.",
+    "zh": "蟑螂可以活很久。"
+   }
+  ]
+ },
+ "cola": {
+  "meaning": "可樂",
+  "phon": "/ˈkoʊlə/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "Cola is a sweet drink.",
+    "zh": "可樂是一種甜飲料。"
+   },
+   {
+    "en": "I like to drink cola with ice.",
+    "zh": "我喜歡喝加冰塊的可樂。"
+   },
+   {
+    "en": "He bought a bottle of cola.",
+    "zh": "他買了一瓶可樂。"
+   }
+  ]
+ },
+ "coke": {
+  "meaning": "可樂（口語）",
+  "phon": "/koʊk/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "I want a coke, please.",
+    "zh": "我要一杯可樂，謝謝。"
+   },
+   {
+    "en": "She drank a coke after lunch.",
+    "zh": "她午餐後喝了一杯可樂。"
+   },
+   {
+    "en": "A coke is cold and sweet.",
+    "zh": "可樂冰冰甜甜的。"
+   }
+  ]
+ },
+ "examination": {
+  "meaning": "考試；檢查",
+  "phon": "/ɪɡˌzæməˈneɪʃən/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The examination will take two hours.",
+    "zh": "考試要花兩個小時。"
+   },
+   {
+    "en": "We have an examination next week.",
+    "zh": "我們下週有考試。"
+   },
+   {
+    "en": "The doctor gave him a full examination.",
+    "zh": "醫生給他做了全面檢查。"
+   }
+  ]
+ },
+ "exam": {
+  "meaning": "考試（口語簡稱）",
+  "phon": "/ɪɡˈzæm/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "I have an exam tomorrow.",
+    "zh": "我明天有考試。"
+   },
+   {
+    "en": "She studied hard for the exam.",
+    "zh": "她為考試努力讀書。"
+   },
+   {
+    "en": "The exam is not easy.",
+    "zh": "這次考試不簡單。"
+   }
+  ]
+ },
+ "eyebrow": {
+  "meaning": "眉毛",
+  "phon": "/ˈaɪbraʊ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "She has thick eyebrows.",
+    "zh": "她的眉毛很濃。"
+   },
+   {
+    "en": "He has one eyebrow higher than the other.",
+    "zh": "他一邊眉毛比另一邊高。"
+   },
+   {
+    "en": "Her eyebrow is black and beautiful.",
+    "zh": "她的眉毛又黑又漂亮。"
+   }
+  ]
+ },
+ "brow": {
+  "meaning": "眉毛（簡稱）",
+  "phon": "/braʊ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "He raised one brow.",
+    "zh": "他揚起一邊眉毛。"
+   },
+   {
+    "en": "She wiped the sweat from her brow.",
+    "zh": "她擦去額頭上的汗水。"
+   },
+   {
+    "en": "His brow is wet with rain.",
+    "zh": "他的額頭被雨淋濕了。"
+   }
+  ]
+ },
+ "fireman": {
+  "meaning": "消防員（男）",
+  "phon": "/ˈfaɪərmən/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "A fireman put out the fire.",
+    "zh": "一位消防員撲滅了火。"
+   },
+   {
+    "en": "The fireman saved the little cat.",
+    "zh": "消防員救了小貓。"
+   },
+   {
+    "en": "My uncle is a fireman.",
+    "zh": "我叔叔是消防員。"
+   }
+  ]
+ },
+ "firewoman": {
+  "meaning": "消防員（女）",
+  "phon": "/ˈfaɪərwʊmən/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The firewoman saved the cat.",
+    "zh": "這位女消防員救了貓。"
+   },
+   {
+    "en": "A firewoman helped the old man out of the house.",
+    "zh": "一位女消防員幫助老先生離開房子。"
+   },
+   {
+    "en": "She wants to be a firewoman.",
+    "zh": "她想當女消防員。"
+   }
+  ]
+ },
+ "forwards": {
+  "meaning": "向前地",
+  "phon": "/ˈfɔːrwərdz/",
+  "pos": "adv.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "Please move forwards to the front.",
+    "zh": "請向前移動到前面。"
+   },
+   {
+    "en": "She walked forwards slowly.",
+    "zh": "她慢慢地向前走。"
+   },
+   {
+    "en": "He looked forwards, not back.",
+    "zh": "他向前看，不回頭。"
+   }
+  ]
+ },
+ "gymnasium": {
+  "meaning": "體育館",
+  "phon": "/dʒɪmˈneɪziəm/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "We play ball in the gymnasium.",
+    "zh": "我們在體育館打球。"
+   },
+   {
+    "en": "The gymnasium is big and clean.",
+    "zh": "體育館又大又乾淨。"
+   },
+   {
+    "en": "Students meet in the gymnasium on Friday.",
+    "zh": "學生們星期五在體育館集合。"
+   }
+  ]
+ },
+ "gym": {
+  "meaning": "體育館；健身房（口語簡稱）",
+  "phon": "/dʒɪm/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "I go to the gym three times a week.",
+    "zh": "我每週去健身房三次。"
+   },
+   {
+    "en": "The gym is near my house.",
+    "zh": "健身房在我家附近。"
+   },
+   {
+    "en": "She works out at the gym every morning.",
+    "zh": "她每天早上在健身房運動。"
+   }
+  ]
+ },
+ "hamburger": {
+  "meaning": "漢堡",
+  "phon": "/ˈhæmbɜːrɡər/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "A hamburger has beef in it.",
+    "zh": "漢堡裡有牛肉。"
+   },
+   {
+    "en": "I would like a hamburger, please.",
+    "zh": "我想要一個漢堡，謝謝。"
+   },
+   {
+    "en": "He ate two hamburgers for lunch.",
+    "zh": "他午餐吃了兩個漢堡。"
+   }
+  ]
+ },
+ "burger": {
+  "meaning": "漢堡（口語簡稱）",
+  "phon": "/ˈbɜːrɡər/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "I ate a burger for lunch.",
+    "zh": "我午餐吃了一個漢堡。"
+   },
+   {
+    "en": "This burger is very good.",
+    "zh": "這個漢堡很好吃。"
+   },
+   {
+    "en": "Let's buy a burger on the way home.",
+    "zh": "我們回家路上買個漢堡吧。"
+   }
+  ]
+ },
+ "hero": {
+  "meaning": "英雄；男主角",
+  "phon": "/ˈhɪroʊ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "He is a hero in the story.",
+    "zh": "他是故事裡的英雄。"
+   },
+   {
+    "en": "The hero saved the village.",
+    "zh": "英雄救了這個村子。"
+   },
+   {
+    "en": "Every child wants to be a hero.",
+    "zh": "每個孩子都想當英雄。"
+   }
+  ]
+ },
+ "heroine": {
+  "meaning": "女英雄；女主角",
+  "phon": "/ˈheroʊɪn/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The heroine is very brave.",
+    "zh": "這位女主角非常勇敢。"
+   },
+   {
+    "en": "She is the heroine of the film.",
+    "zh": "她是這部電影的女主角。"
+   },
+   {
+    "en": "The heroine helped her friends.",
+    "zh": "女英雄幫助了她的朋友。"
+   }
+  ]
+ },
+ "host": {
+  "meaning": "主人；主持人（男）",
+  "phon": "/hoʊst/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "He is the host of the show.",
+    "zh": "他是這個節目的主持人。"
+   },
+   {
+    "en": "Our host gave us good food.",
+    "zh": "主人給了我們好吃的食物。"
+   },
+   {
+    "en": "The host welcomed all the guests.",
+    "zh": "主人歡迎所有的客人。"
+   }
+  ]
+ },
+ "hostess": {
+  "meaning": "女主人；女主持人",
+  "phon": "/ˈhoʊstəs/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The hostess welcomed us at the door.",
+    "zh": "女主人站在門口歡迎我們。"
+   },
+   {
+    "en": "She is the hostess of the party.",
+    "zh": "她是這場派對的女主人。"
+   },
+   {
+    "en": "The hostess showed us to our seats.",
+    "zh": "女主人帶我們到座位上。"
+   }
+  ]
+ },
+ "internet": {
+  "meaning": "網際網路",
+  "phon": "/ˈɪntərnet/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "We can find a lot of news on the internet.",
+    "zh": "我們可以在網路上找到很多新聞。"
+   },
+   {
+    "en": "The internet helps us study English.",
+    "zh": "網路幫助我們學英文。"
+   },
+   {
+    "en": "Many students use the internet every day.",
+    "zh": "許多學生每天都用網路。"
+   }
+  ]
+ },
+ "policeman": {
+  "meaning": "警察（男）",
+  "phon": "/pəˈliːsmən/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "A policeman helped the lost child.",
+    "zh": "一位警察幫助了迷路的孩子。"
+   },
+   {
+    "en": "The policeman is standing at the corner.",
+    "zh": "警察站在街角。"
+   },
+   {
+    "en": "Ask a policeman if you need help.",
+    "zh": "需要幫忙就問警察。"
+   }
+  ]
+ },
+ "cop": {
+  "meaning": "警察（口語）",
+  "phon": "/kɑːp/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "A cop stopped the car on the road.",
+    "zh": "一位警察在路上攔下了車子。"
+   },
+   {
+    "en": "The cop asked to see my ticket.",
+    "zh": "警察要看我的票。"
+   },
+   {
+    "en": "A cop is coming this way.",
+    "zh": "一位警察正朝這邊走來。"
+   }
+  ]
+ },
+ "prince": {
+  "meaning": "王子",
+  "phon": "/prɪns/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The prince lives in a castle.",
+    "zh": "王子住在城堡裡。"
+   },
+   {
+    "en": "The prince is kind and brave.",
+    "zh": "王子善良又勇敢。"
+   },
+   {
+    "en": "In the story, the prince saves the girl.",
+    "zh": "在故事裡，王子救了女孩。"
+   }
+  ]
+ },
+ "princess": {
+  "meaning": "公主",
+  "phon": "/prɪnˈses/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The princess wore a beautiful dress.",
+    "zh": "公主穿了一件漂亮的洋裝。"
+   },
+   {
+    "en": "She wants to be a princess.",
+    "zh": "她想當公主。"
+   },
+   {
+    "en": "The princess lives in a big castle.",
+    "zh": "公主住在一座大城堡裡。"
+   }
+  ]
+ },
+ "railroad": {
+  "meaning": "鐵路（美式）",
+  "phon": "/ˈreɪlroʊd/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The railroad goes through the town.",
+    "zh": "鐵路穿過這個小鎮。"
+   },
+   {
+    "en": "We can see the railroad from the window.",
+    "zh": "我們可以從窗戶看到鐵路。"
+   },
+   {
+    "en": "The railroad was built many years ago.",
+    "zh": "這條鐵路是很多年前建的。"
+   }
+  ]
+ },
+ "railway": {
+  "meaning": "鐵路（英式）",
+  "phon": "/ˈreɪlweɪ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "We took the railway to the city.",
+    "zh": "我們搭火車去城市。"
+   },
+   {
+    "en": "The railway station is near the school.",
+    "zh": "火車站離學校很近。"
+   },
+   {
+    "en": "He works for the railway.",
+    "zh": "他在鐵路公司工作。"
+   }
+  ]
+ },
+ "refrigerator": {
+  "meaning": "冰箱",
+  "phon": "/rɪˈfrɪdʒəreɪtər/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "Put the milk in the refrigerator.",
+    "zh": "把牛奶放進冰箱。"
+   },
+   {
+    "en": "The refrigerator is white and big.",
+    "zh": "冰箱是白色、很大的。"
+   },
+   {
+    "en": "There is some fruit in the refrigerator.",
+    "zh": "冰箱裡有一些水果。"
+   }
+  ]
+ },
+ "fridge": {
+  "meaning": "冰箱（口語簡稱）",
+  "phon": "/frɪdʒ/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "There is no food in the fridge.",
+    "zh": "冰箱裡沒有食物了。"
+   },
+   {
+    "en": "Please put the cake in the fridge.",
+    "zh": "請把蛋糕放進冰箱。"
+   },
+   {
+    "en": "The fridge is empty now.",
+    "zh": "冰箱現在是空的。"
+   }
+  ]
+ },
+ "toward": {
+  "meaning": "朝；向",
+  "phon": "/təˈwɔːrd/",
+  "pos": "prep.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "He walked toward the door.",
+    "zh": "他朝門口走去。"
+   },
+   {
+    "en": "She ran toward her mother.",
+    "zh": "她朝媽媽跑去。"
+   },
+   {
+    "en": "The ship sailed toward the island.",
+    "zh": "船朝小島駛去。"
+   }
+  ]
+ },
+ "towards": {
+  "meaning": "朝；向",
+  "phon": "/təˈwɔːrdz/",
+  "pos": "prep.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "She looked towards the sea.",
+    "zh": "她朝大海望去。"
+   },
+   {
+    "en": "He moved towards the window.",
+    "zh": "他朝窗戶走去。"
+   },
+   {
+    "en": "The road goes towards the mountains.",
+    "zh": "這條路通向群山。"
+   }
+  ]
+ },
+ "waiter": {
+  "meaning": "服務生（男）",
+  "phon": "/ˈweɪtər/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The waiter brought us water.",
+    "zh": "服務生給我們送來了水。"
+   },
+   {
+    "en": "Please call the waiter.",
+    "zh": "請叫服務生來。"
+   },
+   {
+    "en": "The waiter is very kind.",
+    "zh": "這位服務生非常親切。"
+   }
+  ]
+ },
+ "waitress": {
+  "meaning": "服務生（女）",
+  "phon": "/ˈweɪtrəs/",
+  "pos": "n.",
+  "level": 2,
+  "ex": [
+   {
+    "en": "The waitress took our order.",
+    "zh": "女服務生記下了我們的點餐。"
+   },
+   {
+    "en": "She works as a waitress in the restaurant.",
+    "zh": "她在餐廳當女服務生。"
+   },
+   {
+    "en": "The waitress smiled at us.",
+    "zh": "女服務生對我們微笑。"
+   }
+  ]
+ },
+ "adviser": {
+  "meaning": "顧問；指導老師",
+  "phon": "/ædˈvaɪzər/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "Ask your adviser for help.",
+    "zh": "向你的指導老師求助。"
+   },
+   {
+    "en": "The adviser gave us good advice.",
+    "zh": "顧問給了我們很好的建議。"
+   },
+   {
+    "en": "She is an adviser at the school.",
+    "zh": "她是學校的顧問。"
+   }
+  ]
+ },
+ "advisor": {
+  "meaning": "顧問；指導老師",
+  "phon": "/ædˈvaɪzər/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "He is my advisor at school.",
+    "zh": "他是我在學校的指導老師。"
+   },
+   {
+    "en": "The advisor will help you plan your study.",
+    "zh": "顧問會幫你規劃學習。"
+   },
+   {
+    "en": "Ask an advisor before you choose the class.",
+    "zh": "選課之前先問問顧問。"
+   }
+  ]
+ },
+ "automobile": {
+  "meaning": "汽車",
+  "phon": "/ˈɔːtəmoʊbiːl/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "The automobile is parked outside.",
+    "zh": "汽車停在外面。"
+   },
+   {
+    "en": "My father drives an automobile to work.",
+    "zh": "我爸爸開汽車上班。"
+   },
+   {
+    "en": "The automobile is fast and clean.",
+    "zh": "這輛汽車又快又乾淨。"
+   }
+  ]
+ },
+ "auto": {
+  "meaning": "汽車（口語簡稱）",
+  "phon": "/ˈɔːtoʊ/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "My father bought a new auto.",
+    "zh": "我爸爸買了一輛新汽車。"
+   },
+   {
+    "en": "He drives his auto to school.",
+    "zh": "他開汽車去上學。"
+   },
+   {
+    "en": "The auto is red and fast.",
+    "zh": "這輛汽車是紅色的，很快。"
+   }
+  ]
+ },
+ "disk": {
+  "meaning": "磁碟；光碟（美式拼法）",
+  "phon": "/dɪsk/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "Please save the file on a disk.",
+    "zh": "請把檔案存在磁碟上。"
+   },
+   {
+    "en": "The disk has a lot of songs on it.",
+    "zh": "這張光碟上有很多歌。"
+   },
+   {
+    "en": "He put the disk into the computer.",
+    "zh": "他把光碟放進電腦。"
+   }
+  ]
+ },
+ "disc": {
+  "meaning": "光碟；唱片（英式拼法）",
+  "phon": "/dɪsk/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "He bought a music disc.",
+    "zh": "他買了一張音樂光碟。"
+   },
+   {
+    "en": "This disc has ten songs.",
+    "zh": "這張光碟有十首歌。"
+   },
+   {
+    "en": "Please put the disc in the player.",
+    "zh": "請把光碟放進播放器。"
+   }
+  ]
+ },
+ "gasoline": {
+  "meaning": "汽油",
+  "phon": "/ˈɡæsəliːn/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "Gasoline is a kind of fuel.",
+    "zh": "汽油是一種燃料。"
+   },
+   {
+    "en": "The car needs gasoline to run.",
+    "zh": "汽車需要汽油才能跑。"
+   },
+   {
+    "en": "Gasoline is expensive these days.",
+    "zh": "汽油最近很貴。"
+   }
+  ]
+ },
+ "gas": {
+  "meaning": "汽油（口語簡稱）",
+  "phon": "/ɡæs/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "The car needs more gas.",
+    "zh": "汽車需要更多汽油。"
+   },
+   {
+    "en": "We stopped to get gas on the way.",
+    "zh": "我們在路上停下來加油。"
+   },
+   {
+    "en": "The gas tank is almost empty.",
+    "zh": "油箱幾乎空了。"
+   }
+  ]
+ },
+ "microphone": {
+  "meaning": "麥克風",
+  "phon": "/ˈmaɪkrəfoʊn/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "The singer held a microphone.",
+    "zh": "歌手拿著麥克風。"
+   },
+   {
+    "en": "Please speak into the microphone.",
+    "zh": "請對著麥克風說話。"
+   },
+   {
+    "en": "The microphone is on the table.",
+    "zh": "麥克風在桌子上。"
+   }
+  ]
+ },
+ "mike": {
+  "meaning": "麥克風（口語簡稱）",
+  "phon": "/maɪk/",
+  "pos": "n.",
+  "level": 3,
+  "ex": [
+   {
+    "en": "Please speak into the mike.",
+    "zh": "請對著麥克風說話。"
+   },
+   {
+    "en": "He took the mike and started to sing.",
+    "zh": "他拿起麥克風開始唱歌。"
+   },
+   {
+    "en": "The mike is not working now.",
+    "zh": "麥克風現在不能用了。"
+   }
+  ]
+ },
+ "bridegroom": {
+  "meaning": "新郎",
+  "phon": "/ˈbraɪdɡruːm/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "The bridegroom waited at the church.",
+    "zh": "新郎在教堂等候。"
+   },
+   {
+    "en": "The bridegroom wore a black suit.",
+    "zh": "新郎穿了一套黑色西裝。"
+   },
+   {
+    "en": "Everyone smiled at the bridegroom.",
+    "zh": "大家都對新郎微笑。"
+   }
+  ]
+ },
+ "groom": {
+  "meaning": "新郎（簡稱）",
+  "phon": "/ɡruːm/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "The groom wore a black suit.",
+    "zh": "新郎穿了一套黑色西裝。"
+   },
+   {
+    "en": "The groom and the bride danced together.",
+    "zh": "新郎和新娘一起跳舞。"
+   },
+   {
+    "en": "He is a happy groom today.",
+    "zh": "他今天是一位快樂的新郎。"
+   }
+  ]
+ },
+ "laboratory": {
+  "meaning": "實驗室",
+  "phon": "/ˈlæbrətɔːri/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "We study in the laboratory.",
+    "zh": "我們在實驗室學習。"
+   },
+   {
+    "en": "The laboratory is on the third floor.",
+    "zh": "實驗室在三樓。"
+   },
+   {
+    "en": "Scientists work in the laboratory every day.",
+    "zh": "科學家每天在實驗室工作。"
+   }
+  ]
+ },
+ "lab": {
+  "meaning": "實驗室（口語簡稱）",
+  "phon": "/læb/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "The lab is on the second floor.",
+    "zh": "實驗室在二樓。"
+   },
+   {
+    "en": "We did an experiment in the lab today.",
+    "zh": "我們今天在實驗室做實驗。"
+   },
+   {
+    "en": "The lab has many new machines.",
+    "zh": "實驗室有許多新機器。"
+   }
+  ]
+ },
+ "witch": {
+  "meaning": "女巫",
+  "phon": "/wɪtʃ/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "The witch has a black cat.",
+    "zh": "女巫有一隻黑貓。"
+   },
+   {
+    "en": "In the story, the witch lives in the forest.",
+    "zh": "在故事裡，女巫住在森林裡。"
+   },
+   {
+    "en": "The little witch can fly on a broom.",
+    "zh": "小女巫會騎掃帚飛。"
+   }
+  ]
+ },
+ "wizard": {
+  "meaning": "男巫；魔法師",
+  "phon": "/ˈwɪzərd/",
+  "pos": "n.",
+  "level": 4,
+  "ex": [
+   {
+    "en": "The wizard can do magic.",
+    "zh": "魔法師會變魔術。"
+   },
+   {
+    "en": "The old wizard has a long beard.",
+    "zh": "老魔法師留著長鬍子。"
+   },
+   {
+    "en": "In the book, the wizard helps the boy.",
+    "zh": "在書裡，魔法師幫助這個男孩。"
+   }
+  ]
+ },
+ "criterion": {
+  "meaning": "標準（單數）",
+  "phon": "/kraɪˈtɪəriən/",
+  "pos": "n.",
+  "level": 5,
+  "ex": [
+   {
+    "en": "The main criterion for the prize is hard work.",
+    "zh": "得獎的主要標準是努力。"
+   },
+   {
+    "en": "One criterion for the job is good English.",
+    "zh": "這份工作的一個標準是英文要好。"
+   },
+   {
+    "en": "The first criterion is age.",
+    "zh": "第一個標準是年齡。"
+   }
+  ]
+ },
+ "criteria": {
+  "meaning": "標準（複數）",
+  "phon": "/kraɪˈtɪəriə/",
+  "pos": "n.",
+  "level": 5,
+  "ex": [
+   {
+    "en": "What are the criteria for the test?",
+    "zh": "這次考試的標準是什麼？"
+   },
+   {
+    "en": "The criteria for the job are clear.",
+    "zh": "這份工作的標準很清楚。"
+   },
+   {
+    "en": "We must follow the criteria in the book.",
+    "zh": "我們必須遵守書中的標準。"
+   }
+  ]
+ },
+ "amid": {
+  "meaning": "在……之中",
+  "phon": "/əˈmɪd/",
+  "pos": "prep.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She stayed calm amid the noise.",
+    "zh": "她在吵鬧聲中保持冷靜。"
+   },
+   {
+    "en": "The house stands amid the trees.",
+    "zh": "房子座落在樹木之中。"
+   },
+   {
+    "en": "He smiled amid his friends.",
+    "zh": "他在朋友之中微笑著。"
+   }
+  ]
+ },
+ "amidst": {
+  "meaning": "在……之中",
+  "phon": "/əˈmɪdst/",
+  "pos": "prep.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "He stood amidst his friends.",
+    "zh": "他站在朋友之中。"
+   },
+   {
+    "en": "The old house stands amidst the hills.",
+    "zh": "老房子座落在群山之中。"
+   },
+   {
+    "en": "She sat amidst the flowers.",
+    "zh": "她坐在花叢之中。"
+   }
+  ]
+ },
+ "blond": {
+  "meaning": "金髮的（男）",
+  "phon": "/blɑːnd/",
+  "pos": "n./adj.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "He has blond hair.",
+    "zh": "他有一頭金髮。"
+   },
+   {
+    "en": "The blond boy is my classmate.",
+    "zh": "那個金髮男孩是我的同學。"
+   },
+   {
+    "en": "He is tall and blond.",
+    "zh": "他又高又有一頭金髮。"
+   }
+  ]
+ },
+ "blonde": {
+  "meaning": "金髮的（女）",
+  "phon": "/blɑːnd/",
+  "pos": "n./adj.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She has blonde hair.",
+    "zh": "她有一頭金髮。"
+   },
+   {
+    "en": "The blonde girl is my friend.",
+    "zh": "那個金髮女孩是我的朋友。"
+   },
+   {
+    "en": "She is tall and blonde.",
+    "zh": "她又高又有一頭金髮。"
+   }
+  ]
+ },
+ "brassiere": {
+  "meaning": "胸罩",
+  "phon": "/brəˈzɪər/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "A brassiere is a kind of underwear for women.",
+    "zh": "胸罩是一種女性內衣。"
+   },
+   {
+    "en": "She bought a brassiere at the shop.",
+    "zh": "她在店裡買了一件胸罩。"
+   },
+   {
+    "en": "The brassiere is white and soft.",
+    "zh": "這件胸罩是白色、柔軟的。"
+   }
+  ]
+ },
+ "bra": {
+  "meaning": "胸罩（口語簡稱）",
+  "phon": "/brɑː/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She bought a new bra at the shop.",
+    "zh": "她在店裡買了一件新胸罩。"
+   },
+   {
+    "en": "This bra is very soft.",
+    "zh": "這件胸罩非常柔軟。"
+   },
+   {
+    "en": "Her bra is pink.",
+    "zh": "她的胸罩是粉紅色的。"
+   }
+  ]
+ },
+ "dormitory": {
+  "meaning": "宿舍",
+  "phon": "/ˈdɔːrmətɔːri/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She lives in a dormitory at school.",
+    "zh": "她住在學校的宿舍裡。"
+   },
+   {
+    "en": "The dormitory is big and clean.",
+    "zh": "宿舍又大又乾淨。"
+   },
+   {
+    "en": "Many students live in the dormitory.",
+    "zh": "許多學生住在宿舍裡。"
+   }
+  ]
+ },
+ "dorm": {
+  "meaning": "宿舍（口語簡稱）",
+  "phon": "/dɔːrm/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "His dorm is small but clean.",
+    "zh": "他的宿舍很小，但是很乾淨。"
+   },
+   {
+    "en": "She shares a dorm with two friends.",
+    "zh": "她和兩位朋友共住一間宿舍。"
+   },
+   {
+    "en": "My dorm is near the library.",
+    "zh": "我的宿舍在圖書館附近。"
+   }
+  ]
+ },
+ "eyelash": {
+  "meaning": "睫毛",
+  "phon": "/ˈaɪlæʃ/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "Her eyelash is very long.",
+    "zh": "她的睫毛非常長。"
+   },
+   {
+    "en": "She has long eyelashes.",
+    "zh": "她的睫毛很長。"
+   },
+   {
+    "en": "An eyelash fell into her eye.",
+    "zh": "一根睫毛掉進她的眼睛。"
+   }
+  ]
+ },
+ "lash": {
+  "meaning": "睫毛（簡稱）",
+  "phon": "/læʃ/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She has long lashes.",
+    "zh": "她的睫毛很長。"
+   },
+   {
+    "en": "Her lashes are black and thick.",
+    "zh": "她的睫毛又黑又濃。"
+   },
+   {
+    "en": "He has one long lash on his eye.",
+    "zh": "他眼睛上有一根長睫毛。"
+   }
+  ]
+ },
+ "outwards": {
+  "meaning": "向外地",
+  "phon": "/ˈaʊtwərdz/",
+  "pos": "adv.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "The door opens outwards.",
+    "zh": "這扇門向外開。"
+   },
+   {
+    "en": "Please push the door outwards.",
+    "zh": "請把門向外推。"
+   },
+   {
+    "en": "The window opens outwards in summer.",
+    "zh": "窗戶在夏天向外開。"
+   }
+  ]
+ },
+ "seagull": {
+  "meaning": "海鷗",
+  "phon": "/ˈsiːɡʌl/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "Seagulls live near the sea.",
+    "zh": "海鷗住在海邊。"
+   },
+   {
+    "en": "A seagull flew over the boat.",
+    "zh": "一隻海鷗飛過小船。"
+   },
+   {
+    "en": "We can see many seagulls at the beach.",
+    "zh": "我們在海邊可以看到很多海鷗。"
+   }
+  ]
+ },
+ "gull": {
+  "meaning": "海鷗（簡稱）",
+  "phon": "/ɡʌl/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "A gull flew over the sea.",
+    "zh": "一隻海鷗飛過大海。"
+   },
+   {
+    "en": "The gull is white and gray.",
+    "zh": "這隻海鷗是白色和灰色的。"
+   },
+   {
+    "en": "Gulls cry loudly near the beach.",
+    "zh": "海鷗在海邊大聲叫。"
+   }
+  ]
+ },
+ "upwards": {
+  "meaning": "向上地",
+  "phon": "/ˈʌpwərdz/",
+  "pos": "adv.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "Prices are going upwards this year.",
+    "zh": "今年物價正在上漲。"
+   },
+   {
+    "en": "He looked upwards at the sky.",
+    "zh": "他抬頭望向天空。"
+   },
+   {
+    "en": "The road goes upwards to the hill.",
+    "zh": "這條路向上通往山丘。"
+   }
+  ]
+ },
+ "veterinarian": {
+  "meaning": "獸醫",
+  "phon": "/ˌvetərɪˈneəriən/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "The veterinarian helped the sick dog.",
+    "zh": "獸醫幫助了生病的狗。"
+   },
+   {
+    "en": "She wants to be a veterinarian.",
+    "zh": "她想當獸醫。"
+   },
+   {
+    "en": "The veterinarian works at the animal hospital.",
+    "zh": "獸醫在動物醫院工作。"
+   }
+  ]
+ },
+ "vet": {
+  "meaning": "獸醫（口語簡稱）",
+  "phon": "/vet/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "We took our cat to the vet.",
+    "zh": "我們帶貓去看獸醫。"
+   },
+   {
+    "en": "The vet said the dog is fine.",
+    "zh": "獸醫說狗沒事。"
+   },
+   {
+    "en": "Our vet is very kind.",
+    "zh": "我們的獸醫非常親切。"
+   }
+  ]
+ },
+ "whiskey": {
+  "meaning": "威士忌（美式拼法）",
+  "phon": "/ˈwɪski/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "Whiskey is a kind of strong drink.",
+    "zh": "威士忌是一種烈酒。"
+   },
+   {
+    "en": "He ordered a glass of whiskey.",
+    "zh": "他點了一杯威士忌。"
+   },
+   {
+    "en": "This whiskey comes from America.",
+    "zh": "這瓶威士忌來自美國。"
+   }
+  ]
+ },
+ "whisky": {
+  "meaning": "威士忌（蘇格蘭拼法）",
+  "phon": "/ˈwɪski/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "Scotch whisky comes from Scotland.",
+    "zh": "蘇格蘭威士忌來自蘇格蘭。"
+   },
+   {
+    "en": "He likes to drink whisky.",
+    "zh": "他喜歡喝威士忌。"
+   },
+   {
+    "en": "This whisky is very old.",
+    "zh": "這瓶威士忌年份很久。"
+   }
+  ]
+ },
+ "widow": {
+  "meaning": "寡婦",
+  "phon": "/ˈwɪdoʊ/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "She is a widow with two children.",
+    "zh": "她是一位有兩個孩子的寡婦。"
+   },
+   {
+    "en": "The widow lives alone in the house.",
+    "zh": "寡婦一個人住在房子裡。"
+   },
+   {
+    "en": "A kind widow helped the poor boy.",
+    "zh": "一位善良的寡婦幫助了貧窮的男孩。"
+   }
+  ]
+ },
+ "widower": {
+  "meaning": "鰥夫",
+  "phon": "/ˈwɪdoʊər/",
+  "pos": "n.",
+  "level": 6,
+  "ex": [
+   {
+    "en": "He is a widower and lives alone.",
+    "zh": "他是一位鰥夫，一個人住。"
+   },
+   {
+    "en": "The old widower has a small garden.",
+    "zh": "老鰥夫有一個小花園。"
+   },
+   {
+    "en": "A widower is a man whose wife has died.",
+    "zh": "鰥夫是指妻子去世的男人。"
+   }
+  ]
+ }
+}

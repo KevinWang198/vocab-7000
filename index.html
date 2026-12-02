@@ -59,6 +59,9 @@
   .pron { font-size: 14px; }
   .pron a { color: #1a73e8; }
   .levelbtn { flex: 1; min-width: 40px; padding: 8px 4px; font-size: 15px; }
+  .list-word { cursor: pointer; color: #1a73e8; }
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+  .modal-overlay .card { width: 100%; max-width: 600px; margin-bottom: 0; max-height: 90vh; overflow: auto; }
   .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
   .pager button { width: auto; }
 </style>
@@ -158,6 +161,7 @@
       <input id="searchInput" placeholder="搜尋單字（英文）">
       <div id="statusChips" style="margin-bottom:8px"></div>
       <p class="hint" id="listCount"></p>
+      <p class="hint" style="margin-top:0">點一個字會彈出單字卡，在卡片裡可以加入字庫。</p>
       <table id="wordTable"></table>
       <div class="pager">
         <button id="prevPageBtn" class="small secondary">上一頁</button>
@@ -190,6 +194,35 @@
       <p class="hint">每次小考都有一筆紀錄，可以重複考，每次都留得下來。點一筆看錯了哪些字。</p>
       <div id="weekSummary" style="margin-bottom:12px"></div>
       <div id="attemptList"></div>
+    </div>
+
+    <!-- 總表點字彈出的單字卡（裡面才有加入字庫選單） -->
+    <div id="wordModal" class="modal-overlay hidden">
+      <div class="card flash" id="modalCard">
+        <div style="text-align:right"><button id="modalCloseBtn" class="small secondary" style="width:auto">✕ 關閉</button></div>
+        <div class="word" id="mWord"></div>
+        <div class="pos" id="mPos"></div>
+        <div class="phon" id="mPhon"></div>
+        <div id="mAnswer" class="hidden">
+          <div class="meaning" id="mMeaning"></div>
+          <div class="ex" id="mExEn"></div>
+          <div class="ex" id="mExZh"></div>
+          <div class="pron" style="margin-top:10px">
+            <button id="mSpeakBtn" class="small secondary">🔊 念給我聽</button>
+            <a id="mCambridgeLink" href="#" target="_blank" rel="noopener">劍橋真人發音 ↗</a>
+          </div>
+        </div>
+        <p class="hint" id="mHint">點一下卡片看中文意思和例句</p>
+        <div style="margin-top:12px;text-align:left">
+          <label for="modalGroupSelect" style="font-size:14px;color:#555">加入字庫：</label>
+          <div class="row" style="margin-top:6px">
+            <select id="modalGroupSelect" style="flex:1;margin-bottom:0"></select>
+            <button id="modalAddToGroupBtn" class="small" style="width:auto">加入</button>
+          </div>
+          <p class="hint" id="modalAddGroupMsg" style="margin:6px 0 0"></p>
+        </div>
+        <p class="hint" id="mCount"></p>
+      </div>
     </div>
   </div>
 </div>
@@ -515,27 +548,84 @@ $("speakBtn").onclick = (e) => {
   catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w), "_blank"); }
 };
 
-// 單字卡加入字庫
-function refreshAddGroupSelect() {
-  const sel = $("addGroupSelect");
+// 單字卡加入字庫（單字卡和總表彈出卡片共用同一套）
+function populateGroupSelect(sel) {
   sel.innerHTML = "";
   const ids = Object.keys(groups);
   if (!ids.length) { const o = document.createElement("option"); o.value = ""; o.textContent = "還沒有字庫，先到「字庫」新增"; sel.appendChild(o); return; }
   ids.forEach(id => { const o = document.createElement("option"); o.value = id; o.textContent = groups[id].name; sel.appendChild(o); });
 }
+function refreshAddGroupSelect() { populateGroupSelect($("addGroupSelect")); }
+async function addWordToGroup(w, gid) {
+  if (!gid || !w) return null;
+  const g = groups[gid];
+  if (!g) return null;
+  if (g.words.includes(w)) return { already: true, name: g.name };
+  g.words.push(w);
+  try { await setDoc(doc(db, "users", uid, "groups", gid), g); } catch (e) {}
+  renderGroups();
+  return { already: false, name: g.name };
+}
 $("addToGroupBtn").onclick = async () => {
   const gid = $("addGroupSelect").value;
   const w = sessionWords[cardIdx];
   if (!gid || !w) return;
-  const g = groups[gid];
-  if (!g.words.includes(w)) {
-    g.words.push(w);
-    try { await setDoc(doc(db, "users", uid, "groups", gid), g); } catch (e) {}
-    $("addGroupMsg").textContent = "已把「" + w + "」加入「" + g.name + "」。";
+  const r = await addWordToGroup(w, gid);
+  if (!r) return;
+  $("addGroupMsg").textContent = r.already ? "「" + w + "」已經在「" + r.name + "」裡了。" : "已把「" + w + "」加入「" + r.name + "」。";
+};
+
+// ---------- 總表點字 → 彈出單字卡（裡面才有加入字庫選單） ----------
+let modalWord = null;
+function openWordModal(w, pos) {
+  modalWord = w;
+  const e = enriched[w];
+  $("mWord").textContent = w;
+  $("mPos").textContent = (e && e.pos) || pos || "";
+  $("mPhon").textContent = (e && e.phon) || "";
+  if (e) {
+    $("mMeaning").textContent = e.meaning;
+    const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
+    $("mExEn").textContent = ex.en;
+    $("mExZh").textContent = ex.zh;
   } else {
-    $("addGroupMsg").textContent = "「" + w + "」已經在「" + g.name + "」裡了。";
+    $("mMeaning").textContent = "— 尚未補齊中文意思與例句 —";
+    $("mExEn").textContent = "";
+    $("mExZh").textContent = "";
   }
-  renderGroups();
+  $("mCambridgeLink").href = "https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w);
+  $("mAnswer").classList.add("hidden");
+  $("mHint").textContent = "點一下卡片看中文意思和例句";
+  const st = statusOf(w);
+  $("mCount").textContent = STATUS_LABEL[st] + (isDifficult(w) ? " · 困難字" : "") + (isWrongList(w) ? " · 錯題" : "");
+  // 跟單字卡一樣：第一次看到這個字，記下學習日（只是學過，不是已背；已背只能靠小考）
+  const p = progress[w] || (progress[w] = defaultProgress());
+  if (!p.firstSeen) { p.firstSeen = todayStr(); saveProgress(w); }
+  $("modalAddGroupMsg").textContent = "";
+  populateGroupSelect($("modalGroupSelect"));
+  $("wordModal").classList.remove("hidden");
+}
+function closeWordModal() {
+  $("wordModal").classList.add("hidden");
+  modalWord = null;
+  if (!$("listView").classList.contains("hidden")) renderList(); // 關掉後刷新總表狀態徽章
+}
+$("modalCloseBtn").onclick = (e) => { e.stopPropagation(); closeWordModal(); };
+$("wordModal").onclick = (e) => { if (e.target === $("wordModal")) closeWordModal(); };
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("wordModal").classList.contains("hidden")) closeWordModal(); });
+$("modalCard").onclick = (e) => { if (e.target.tagName === "BUTTON" || e.target.tagName === "SELECT" || e.target.tagName === "A") return; $("mAnswer").classList.toggle("hidden"); };
+$("mSpeakBtn").onclick = (e) => {
+  e.stopPropagation();
+  if (!modalWord) return;
+  try { const u = new SpeechSynthesisUtterance(modalWord); u.lang = "en-US"; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(modalWord), "_blank"); }
+};
+$("modalAddToGroupBtn").onclick = async () => {
+  const gid = $("modalGroupSelect").value;
+  if (!gid || !modalWord) return;
+  const r = await addWordToGroup(modalWord, gid);
+  if (!r) return;
+  $("modalAddGroupMsg").textContent = r.already ? "「" + modalWord + "」已經在「" + r.name + "」裡了。" : "已把「" + modalWord + "」加入「" + r.name + "」。";
 };
 
 // ---------- 小考 ----------
@@ -719,7 +809,8 @@ async function renderList() {
     const badges = "<span class='badge " + st + "'>" + STATUS_LABEL[st] + "</span>" +
       (isDifficult(e.word) ? " <span class='badge tag'>困難字</span>" : "") +
       (isWrongList(e.word) ? " <span class='badge tag'>錯題</span>" : "");
-    tr.innerHTML = "<td><b>" + e.word + "</b> <span style='color:#666'>" + e.pos + "</span><br><span style='color:#555'>" + (en ? en.meaning : "— 尚未補齊中文意思與例句 —") + "</span></td><td style='text-align:right'>" + badges + "</td>";
+    tr.innerHTML = "<td><b class='list-word'>" + e.word + "</b> <span style='color:#666'>" + e.pos + "</span><br><span style='color:#555'>" + (en ? en.meaning : "— 尚未補齊中文意思與例句 —") + "</span></td><td style='text-align:right'>" + badges + "</td>";
+    tr.querySelector(".list-word").onclick = () => openWordModal(e.word, e.pos);
     t.appendChild(tr);
   });
   $("listCount").textContent = "Level " + listLevel + "：共 " + words.length + " 字，符合篩選 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）";
@@ -741,6 +832,7 @@ async function renderGroups() {
     list.appendChild(div);
   });
   refreshAddGroupSelect();
+  populateGroupSelect($("modalGroupSelect"));
 }
 $("createGroupBtn").onclick = async () => {
   const name = $("newGroupName").value.trim();

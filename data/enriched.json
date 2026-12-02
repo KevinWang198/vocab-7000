@@ -2438,5 +2438,1205 @@
 "phon": "/ˈentrəns/",
 "pos": "n.",
 "level": 2
+},
+"game": {
+"meaning": "遊戲；比賽",
+"phon": "/ɡeɪm/",
+"ex": [
+{
+"en": "Let us play a game after lunch.",
+"zh": "午餐後我們來玩個遊戲吧。"
+},
+{
+"en": "The soccer game starts at three o'clock.",
+"zh": "足球比賽三點開始。"
+},
+{
+"en": "She likes to play word games with her friends.",
+"zh": "她喜歡和朋友玩文字遊戲。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"garden": {
+"meaning": "花園",
+"phon": "/ˈɡɑːrdn/",
+"ex": [
+{
+"en": "There are many flowers in the garden.",
+"zh": "花園裡有很多花。"
+},
+{
+"en": "My mother grows vegetables in her garden.",
+"zh": "我媽媽在花園裡種蔬菜。"
+},
+{
+"en": "We had lunch in the garden yesterday.",
+"zh": "我們昨天在花園裡吃午餐。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"gate": {
+"meaning": "大門；門",
+"phon": "/ɡeɪt/",
+"ex": [
+{
+"en": "Please close the gate when you leave.",
+"zh": "離開時請關上大門。"
+},
+{
+"en": "The school gate opens at seven in the morning.",
+"zh": "學校大門早上七點開。"
+},
+{
+"en": "He waited for his friend at the gate.",
+"zh": "他在門口等他的朋友。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"gather": {
+"meaning": "聚集；收集",
+"phon": "/ˈɡæðər/",
+"ex": [
+{
+"en": "The students gathered in the hall for the meeting.",
+"zh": "學生們聚集在大廳開會。"
+},
+{
+"en": "We gather flowers in the garden every spring.",
+"zh": "每年春天我們都在花園裡採花。"
+},
+{
+"en": "Please gather your books and come here.",
+"zh": "請把書收好，到這裡來。"
+}
+],
+"pos": "v.",
+"level": 2
+},
+"gentle": {
+"meaning": "溫和的；輕柔的",
+"phon": "/ˈdʒentl/",
+"ex": [
+{
+"en": "She has a gentle voice and a kind smile.",
+"zh": "她聲音溫柔，笑容親切。"
+},
+{
+"en": "The gentle wind blew through the trees.",
+"zh": "微風輕輕吹過樹梢。"
+},
+{
+"en": "Please be gentle with the little baby.",
+"zh": "對小寶寶請輕一點。"
+}
+],
+"pos": "adj.",
+"level": 2
+},
+"get": {
+"meaning": "得到；到達；變得",
+"phon": "/ɡet/",
+"ex": [
+{
+"en": "I got a new bike on my birthday.",
+"zh": "生日時我得到一輛新腳踏車。"
+},
+{
+"en": "What time do you get home every day?",
+"zh": "你每天幾點到家？"
+},
+{
+"en": "It is getting dark. Let us go home.",
+"zh": "天漸漸黑了，我們回家吧。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"gift": {
+"meaning": "禮物",
+"phon": "/ɡɪft/",
+"ex": [
+{
+"en": "She gave me a birthday gift yesterday.",
+"zh": "她昨天送我一份生日禮物。"
+},
+{
+"en": "This book is a gift from my teacher.",
+"zh": "這本書是我老師送的禮物。"
+},
+{
+"en": "What gift do you want for Christmas?",
+"zh": "聖誕節你想要什麼禮物？"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"girl": {
+"meaning": "女孩",
+"phon": "/ɡɜːrl/",
+"ex": [
+{
+"en": "The little girl is playing with her doll.",
+"zh": "小女孩正在玩她的洋娃娃。"
+},
+{
+"en": "She is the tallest girl in our class.",
+"zh": "她是我們班最高的女生。"
+},
+{
+"en": "The girl in red is my best friend.",
+"zh": "穿紅衣服的女孩是我最好的朋友。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"give": {
+"meaning": "給；給予",
+"phon": "/ɡɪv/",
+"ex": [
+{
+"en": "Please give this book to your teacher.",
+"zh": "請把這本書交給你的老師。"
+},
+{
+"en": "She gave me a beautiful card.",
+"zh": "她給了我一張漂亮的卡片。"
+},
+{
+"en": "Give me a minute to think about it.",
+"zh": "給我一分鐘想一想。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"glad": {
+"meaning": "高興的",
+"phon": "/ɡlæd/",
+"ex": [
+{
+"en": "I am glad to see you again.",
+"zh": "很高興再次見到你。"
+},
+{
+"en": "She was glad to hear the good news.",
+"zh": "聽到好消息她很高興。"
+},
+{
+"en": "We are glad that you can come to the party.",
+"zh": "很高興你能來參加派對。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"glass": {
+"meaning": "玻璃；杯子；眼鏡",
+"phon": "/ɡlæs/",
+"ex": [
+{
+"en": "Please give me a glass of water.",
+"zh": "請給我一杯水。"
+},
+{
+"en": "The window is made of glass.",
+"zh": "窗戶是用玻璃做的。"
+},
+{
+"en": "My grandfather wears glasses to read.",
+"zh": "我爺爺戴眼鏡看書。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"go": {
+"meaning": "去；走",
+"phon": "/ɡoʊ/",
+"ex": [
+{
+"en": "Let us go to the park this afternoon.",
+"zh": "今天下午我們去公園吧。"
+},
+{
+"en": "She goes to school by bus every day.",
+"zh": "她每天搭公車去上學。"
+},
+{
+"en": "It is time to go home now.",
+"zh": "現在是回家的時間了。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"goal": {
+"meaning": "目標；球門",
+"phon": "/ɡoʊl/",
+"ex": [
+{
+"en": "My goal is to learn 100 new words this month.",
+"zh": "我的目標是這個月學 100 個新單字。"
+},
+{
+"en": "He scored a goal in the last minute.",
+"zh": "他在最後一分鐘踢進一球。"
+},
+{
+"en": "Set a small goal and work hard every day.",
+"zh": "定一個小目標，每天努力。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"goat": {
+"meaning": "山羊",
+"phon": "/ɡoʊt/",
+"ex": [
+{
+"en": "The goat is eating grass on the hill.",
+"zh": "山羊正在山丘上吃草。"
+},
+{
+"en": "We saw a baby goat at the farm.",
+"zh": "我們在農場看到一隻小山羊。"
+},
+{
+"en": "A goat has two horns on its head.",
+"zh": "山羊頭上有兩隻角。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"gold": {
+"meaning": "金；金色的",
+"phon": "/ɡoʊld/",
+"ex": [
+{
+"en": "Gold is a very expensive metal.",
+"zh": "黃金是非常昂貴的金屬。"
+},
+{
+"en": "She won a gold medal in the race.",
+"zh": "她在比賽中贏得一面金牌。"
+},
+{
+"en": "The sun turned the clouds gold in the evening.",
+"zh": "傍晚時分，太陽把雲染成了金色。"
+}
+],
+"pos": "n./adj.",
+"level": 2
+},
+"good": {
+"meaning": "好的；善良的",
+"phon": "/ɡʊd/",
+"ex": [
+{
+"en": "She is a good student and a good friend.",
+"zh": "她是好學生，也是好朋友。"
+},
+{
+"en": "This is a good book. You should read it.",
+"zh": "這是一本好書，你應該讀讀看。"
+},
+{
+"en": "It is good to help people in need.",
+"zh": "幫助有需要的人是好事。"
+}
+],
+"pos": "adj./adv./n.",
+"level": 1
+},
+"goodbye": {
+"meaning": "再見",
+"phon": "/ˌɡʊdˈbaɪ/",
+"ex": [
+{
+"en": "She said goodbye to her friends at the gate.",
+"zh": "她在門口和朋友們說再見。"
+},
+{
+"en": "Goodbye! See you tomorrow.",
+"zh": "再見！明天見。"
+},
+{
+"en": "It is hard to say goodbye to a good friend.",
+"zh": "和好朋友說再見很難。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"grade": {
+"meaning": "年級；成績；分數",
+"phon": "/ɡreɪd/",
+"ex": [
+{
+"en": "What grade are you in this year?",
+"zh": "你今年幾年級？"
+},
+{
+"en": "She got a good grade in English.",
+"zh": "她英文成績很好。"
+},
+{
+"en": "The teacher will grade our homework tomorrow.",
+"zh": "老師明天會批改我們的作業。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"grandfather": {
+"meaning": "祖父；爺爺",
+"phon": "/ˈɡrændfɑːðər/",
+"ex": [
+{
+"en": "My grandfather is seventy years old.",
+"zh": "我爺爺七十歲了。"
+},
+{
+"en": "Grandfather tells us stories every night.",
+"zh": "爺爺每天晚上都給我們講故事。"
+},
+{
+"en": "We visit our grandfather on weekends.",
+"zh": "週末我們會去探望爺爺。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"grandmother": {
+"meaning": "祖母；奶奶",
+"phon": "/ˈɡrændmʌðər/",
+"ex": [
+{
+"en": "My grandmother makes delicious dumplings.",
+"zh": "我奶奶做的水餃很好吃。"
+},
+{
+"en": "Grandmother is resting in her room.",
+"zh": "奶奶正在房間裡休息。"
+},
+{
+"en": "We gave flowers to our grandmother on her birthday.",
+"zh": "奶奶生日時我們送她花。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"grape": {
+"meaning": "葡萄",
+"phon": "/ɡreɪp/",
+"ex": [
+{
+"en": "I like to eat grapes in the summer.",
+"zh": "我喜歡夏天吃葡萄。"
+},
+{
+"en": "The grapes in this box are sweet and fresh.",
+"zh": "這盒葡萄又甜又新鮮。"
+},
+{
+"en": "She bought a bunch of grapes at the market.",
+"zh": "她在市場買了一串葡萄。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"grass": {
+"meaning": "草；草地",
+"phon": "/ɡræs/",
+"ex": [
+{
+"en": "The cows eat grass in the field.",
+"zh": "牛群在田野裡吃草。"
+},
+{
+"en": "Please do not walk on the grass.",
+"zh": "請不要踩草地。"
+},
+{
+"en": "The grass is green after the rain.",
+"zh": "雨後草地一片翠綠。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"great": {
+"meaning": "偉大的；很好的",
+"phon": "/ɡreɪt/",
+"ex": [
+{
+"en": "She is a great teacher. All students love her.",
+"zh": "她是一位偉大的老師，所有學生都喜歡她。"
+},
+{
+"en": "We had a great time at the beach.",
+"zh": "我們在海邊度過了很棒的時光。"
+},
+{
+"en": "The Great Wall is famous all over the world.",
+"zh": "長城聞名全世界。"
+}
+],
+"pos": "adj./n.",
+"level": 1
+},
+"green": {
+"meaning": "綠色的",
+"phon": "/ɡriːn/",
+"ex": [
+{
+"en": "The leaves are green in spring.",
+"zh": "春天的樹葉是綠色的。"
+},
+{
+"en": "My favorite color is green.",
+"zh": "我最喜歡的顏色是綠色。"
+},
+{
+"en": "The light turned green, so we crossed the road.",
+"zh": "綠燈亮了，所以我們過馬路。"
+}
+],
+"pos": "adj./n./v.",
+"level": 1
+},
+"ground": {
+"meaning": "地面；土地",
+"phon": "/ɡraʊnd/",
+"ex": [
+{
+"en": "Do not sit on the cold ground.",
+"zh": "不要坐在冰冷的地面上。"
+},
+{
+"en": "The ball fell to the ground.",
+"zh": "球掉到了地上。"
+},
+{
+"en": "There is a big playground on the ground floor.",
+"zh": "一樓有一個大操場。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"group": {
+"meaning": "小組；團體",
+"phon": "/ɡruːp/",
+"ex": [
+{
+"en": "We work in a group of four students.",
+"zh": "我們四個學生一組一起做事。"
+},
+{
+"en": "The teacher put us into groups for the game.",
+"zh": "老師把我們分組玩遊戲。"
+},
+{
+"en": "A group of birds flew over the school.",
+"zh": "一群鳥飛過學校上空。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"grow": {
+"meaning": "生長；長大；種植",
+"phon": "/ɡroʊ/",
+"ex": [
+{
+"en": "Plants grow fast in spring.",
+"zh": "植物在春天長得很快。"
+},
+{
+"en": "Children grow taller every year.",
+"zh": "孩子每年都長高。"
+},
+{
+"en": "Farmers grow rice in the fields.",
+"zh": "農夫在田裡種稻。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"guess": {
+"meaning": "猜；猜測",
+"phon": "/ɡes/",
+"ex": [
+{
+"en": "Can you guess what is in the box?",
+"zh": "你能猜出盒子裡是什麼嗎？"
+},
+{
+"en": "I guess it will rain tomorrow.",
+"zh": "我猜明天會下雨。"
+},
+{
+"en": "Do not guess the answer; think carefully.",
+"zh": "不要猜答案，要仔細想。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"guest": {
+"meaning": "客人",
+"phon": "/ɡest/",
+"ex": [
+{
+"en": "We have a guest for dinner tonight.",
+"zh": "今晚我們有一位客人來吃晚飯。"
+},
+{
+"en": "Please make the guests feel at home.",
+"zh": "請讓客人們感到自在。"
+},
+{
+"en": "The hotel welcomes guests from all over the world.",
+"zh": "這家旅館歡迎來自世界各地的客人。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"guide": {
+"meaning": "嚮導；指導；指南",
+"phon": "/ɡaɪd/",
+"ex": [
+{
+"en": "The guide took us around the museum.",
+"zh": "嚮導帶我們參觀博物館。"
+},
+{
+"en": "Please guide me to the nearest station.",
+"zh": "請帶我到最近的車站。"
+},
+{
+"en": "This book is a good guide for learning English.",
+"zh": "這本書是學英文的好指南。"
+}
+],
+"pos": "n./v.",
+"level": 2
+},
+"hair": {
+"meaning": "頭髮",
+"phon": "/her/",
+"ex": [
+{
+"en": "She has long black hair.",
+"zh": "她有一頭烏黑的長髮。"
+},
+{
+"en": "Please wash your hair before bed.",
+"zh": "睡前請洗頭。"
+},
+{
+"en": "The baby has very little hair.",
+"zh": "嬰兒的頭髮非常少。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"half": {
+"meaning": "一半",
+"phon": "/hæf/",
+"ex": [
+{
+"en": "I ate half of the cake.",
+"zh": "我吃了一半的蛋糕。"
+},
+{
+"en": "Half of the students in our class are girls.",
+"zh": "我們班一半的學生是女生。"
+},
+{
+"en": "Please cut the apple in half.",
+"zh": "請把蘋果切成兩半。"
+}
+],
+"pos": "n./adv./adj.",
+"level": 1
+},
+"hall": {
+"meaning": "大廳；走廊",
+"phon": "/hɔːl/",
+"ex": [
+{
+"en": "The meeting is in the school hall.",
+"zh": "會議在學校的大禮堂舉行。"
+},
+{
+"en": "Please walk quietly in the hall.",
+"zh": "請安靜地走過走廊。"
+},
+{
+"en": "The concert hall is full of people tonight.",
+"zh": "今晚音樂廳坐滿了人。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"hand": {
+"meaning": "手",
+"phon": "/hænd/",
+"ex": [
+{
+"en": "Please wash your hands before lunch.",
+"zh": "午餐前請洗手。"
+},
+{
+"en": "She raised her hand to answer the question.",
+"zh": "她舉手回答問題。"
+},
+{
+"en": "He held the map in his hand.",
+"zh": "他手裡拿著地圖。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"happy": {
+"meaning": "快樂的；高興的",
+"phon": "/ˈhæpi/",
+"ex": [
+{
+"en": "I am happy to see you today.",
+"zh": "今天見到你我很高興。"
+},
+{
+"en": "The happy children sang songs in the park.",
+"zh": "快樂的孩子們在公園裡唱歌。"
+},
+{
+"en": "A happy family eats dinner together.",
+"zh": "幸福的家庭一起吃晚飯。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"hard": {
+"meaning": "困難的；努力的；硬的",
+"phon": "/hɑːrd/",
+"ex": [
+{
+"en": "This math problem is too hard for me.",
+"zh": "這道數學題對我來說太難了。"
+},
+{
+"en": "She studies hard every day.",
+"zh": "她每天都很努力讀書。"
+},
+{
+"en": "The rock is very hard.",
+"zh": "這塊石頭非常硬。"
+}
+],
+"pos": "adj./adv.",
+"level": 1
+},
+"hat": {
+"meaning": "帽子",
+"phon": "/hæt/",
+"ex": [
+{
+"en": "He wears a hat on sunny days.",
+"zh": "晴天時他戴著帽子。"
+},
+{
+"en": "Her hat is red and beautiful.",
+"zh": "她的帽子是紅色的，很漂亮。"
+},
+{
+"en": "Please take off your hat in the classroom.",
+"zh": "進教室請脫下帽子。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"have": {
+"meaning": "有；吃；必須",
+"phon": "/hæv/",
+"ex": [
+{
+"en": "I have two brothers and one sister.",
+"zh": "我有兩個哥哥和一個妹妹。"
+},
+{
+"en": "We have lunch at twelve o'clock.",
+"zh": "我們十二點吃午餐。"
+},
+{
+"en": "You have to finish your homework first.",
+"zh": "你必須先完成作業。"
+}
+],
+"pos": "aux./v.",
+"level": 1
+},
+"head": {
+"meaning": "頭；首領",
+"phon": "/hed/",
+"ex": [
+{
+"en": "He nodded his head and smiled.",
+"zh": "他點了點頭，微笑著。"
+},
+{
+"en": "Please nod your head if you agree.",
+"zh": "如果你同意，請點頭。"
+},
+{
+"en": "He is the head of our school.",
+"zh": "他是我們學校的校長。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"health": {
+"meaning": "健康",
+"phon": "/helθ/",
+"ex": [
+{
+"en": "Good health is more important than money.",
+"zh": "健康比金錢更重要。"
+},
+{
+"en": "Eating vegetables is good for your health.",
+"zh": "吃蔬菜對健康有益。"
+},
+{
+"en": "The doctor asked about my health.",
+"zh": "醫生問了我的健康狀況。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"healthy": {
+"meaning": "健康的",
+"phon": "/ˈhelθi/",
+"ex": [
+{
+"en": "She eats healthy food every day.",
+"zh": "她每天都吃健康的食物。"
+},
+{
+"en": "Running helps you stay healthy.",
+"zh": "跑步幫助你保持健康。"
+},
+{
+"en": "A healthy body needs enough sleep.",
+"zh": "健康的身體需要充足的睡眠。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"hear": {
+"meaning": "聽見",
+"phon": "/hɪr/",
+"ex": [
+{
+"en": "Can you hear the music from next door?",
+"zh": "你聽得到隔壁的音樂嗎？"
+},
+{
+"en": "I heard a strange sound last night.",
+"zh": "我昨晚聽到一個奇怪的聲音。"
+},
+{
+"en": "Please listen carefully and you will hear it.",
+"zh": "請仔細聽，你就會聽到。"
+}
+],
+"pos": "v.",
+"level": 1
+},
+"heart": {
+"meaning": "心；心臟",
+"phon": "/hɑːrt/",
+"ex": [
+{
+"en": "My heart beats fast when I run.",
+"zh": "跑步時我的心跳得很快。"
+},
+{
+"en": "She has a kind heart and helps everyone.",
+"zh": "她心地善良，幫助每個人。"
+},
+{
+"en": "The doctor checked his heart carefully.",
+"zh": "醫生仔細檢查了他的心臟。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"heat": {
+"meaning": "熱；加熱",
+"phon": "/hiːt/",
+"ex": [
+{
+"en": "The heat in summer is hard to bear.",
+"zh": "夏天的炎熱很難忍受。"
+},
+{
+"en": "Please heat the milk before you drink it.",
+"zh": "喝牛奶前請先加熱。"
+},
+{
+"en": "The sun gives us light and heat.",
+"zh": "太陽給我們光和熱。"
+}
+],
+"pos": "n./v.",
+"level": 1
+},
+"heavy": {
+"meaning": "重的",
+"phon": "/ˈhevi/",
+"ex": [
+{
+"en": "This bag is too heavy for me to carry.",
+"zh": "這個包包太重了，我提不動。"
+},
+{
+"en": "It rained heavily last night.",
+"zh": "昨晚雨下得很大。"
+},
+{
+"en": "The heavy box fell to the floor.",
+"zh": "沉重的箱子掉到了地上。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"hello": {
+"meaning": "你好；喂",
+"phon": "/həˈloʊ/",
+"ex": [
+{
+"en": "Hello! How are you today?",
+"zh": "你好！你今天好嗎？"
+},
+{
+"en": "She said hello to her teacher in the morning.",
+"zh": "她早上向老師問好。"
+},
+{
+"en": "Hello, may I speak to Mr. Wang?",
+"zh": "喂，請問可以找王先生嗎？"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"help": {
+"meaning": "幫助",
+"phon": "/help/",
+"ex": [
+{
+"en": "Can you help me with my homework?",
+"zh": "你能幫我做功課嗎？"
+},
+{
+"en": "Thank you for your help.",
+"zh": "謝謝你的幫助。"
+},
+{
+"en": "Please help the old man cross the road.",
+"zh": "請幫助老人過馬路。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"here": {
+"meaning": "這裡",
+"phon": "/hɪr/",
+"ex": [
+{
+"en": "Please come here and look at this.",
+"zh": "請到這裡來看看這個。"
+},
+{
+"en": "Here is your book. Take it.",
+"zh": "這是你的書，拿去吧。"
+},
+{
+"en": "Is Mr. Lin here today?",
+"zh": "林先生今天在這裡嗎？"
+}
+],
+"pos": "adv./n.",
+"level": 1
+},
+"high": {
+"meaning": "高的",
+"phon": "/haɪ/",
+"ex": [
+{
+"en": "The mountain is very high.",
+"zh": "這座山非常高。"
+},
+{
+"en": "The price of the ticket is too high.",
+"zh": "票價太高了。"
+},
+{
+"en": "She jumped high to catch the ball.",
+"zh": "她跳得很高去接球。"
+}
+],
+"pos": "adj./adv./n.",
+"level": 1
+},
+"hill": {
+"meaning": "小山；山丘",
+"phon": "/hɪl/",
+"ex": [
+{
+"en": "We climbed a small hill near our house.",
+"zh": "我們爬了家附近的一座小山丘。"
+},
+{
+"en": "There is a house on the hill.",
+"zh": "山丘上有一棟房子。"
+},
+{
+"en": "The children rolled down the hill happily.",
+"zh": "孩子們開心地從山丘上滾下來。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"history": {
+"meaning": "歷史",
+"phon": "/ˈhɪstri/",
+"ex": [
+{
+"en": "History is my favorite subject at school.",
+"zh": "歷史是我在學校最喜歡的科目。"
+},
+{
+"en": "Taipei has a long history of over 300 years.",
+"zh": "台北有超過 300 年的悠久歷史。"
+},
+{
+"en": "She likes to read books about history.",
+"zh": "她喜歡讀歷史書。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"hit": {
+"meaning": "打；撞；擊中",
+"phon": "/hɪt/",
+"ex": [
+{
+"en": "He hit the ball with a bat.",
+"zh": "他用球棒打了那顆球。"
+},
+{
+"en": "The car hit a tree on the road.",
+"zh": "汽車在路上撞上了一棵樹。"
+},
+{
+"en": "Please do not hit your little brother.",
+"zh": "請不要打你弟弟。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"hobby": {
+"meaning": "嗜好；興趣",
+"phon": "/ˈhɑːbi/",
+"ex": [
+{
+"en": "Reading is my favorite hobby.",
+"zh": "閱讀是我最喜歡的嗜好。"
+},
+{
+"en": "What is your hobby in your free time?",
+"zh": "你空閒時有什麼嗜好？"
+},
+{
+"en": "Her hobby is collecting stamps.",
+"zh": "她的嗜好是收集郵票。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"hold": {
+"meaning": "握住；舉行；拿著",
+"phon": "/hoʊld/",
+"ex": [
+{
+"en": "Please hold my hand when we cross the road.",
+"zh": "過馬路時請牽著我的手。"
+},
+{
+"en": "The school will hold a sports day next month.",
+"zh": "學校下個月將舉辦運動會。"
+},
+{
+"en": "She held the baby in her arms.",
+"zh": "她把嬰兒抱在懷裡。"
+}
+],
+"pos": "v./n.",
+"level": 1
+},
+"hole": {
+"meaning": "洞；孔",
+"phon": "/hoʊl/",
+"ex": [
+{
+"en": "There is a hole in my sock.",
+"zh": "我的襪子上有一個洞。"
+},
+{
+"en": "The dog dug a hole in the garden.",
+"zh": "狗在花園裡挖了一個洞。"
+},
+{
+"en": "Be careful not to fall into the hole.",
+"zh": "小心不要掉進洞裡。"
+}
+],
+"pos": "n.",
+"level": 2
+},
+"holiday": {
+"meaning": "假期；假日",
+"phon": "/ˈhɑːlədeɪ/",
+"ex": [
+{
+"en": "We will go to the beach on our holiday.",
+"zh": "假期我們要去海邊。"
+},
+{
+"en": "Happy holidays! Enjoy your time off.",
+"zh": "假期愉快！好好享受你的假期。"
+},
+{
+"en": "Next Monday is a holiday, so there is no school.",
+"zh": "下星期一是假日，所以不用上學。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"home": {
+"meaning": "家；家裡",
+"phon": "/hoʊm/",
+"ex": [
+{
+"en": "I go home at five every day.",
+"zh": "我每天五點回家。"
+},
+{
+"en": "There is no place like home.",
+"zh": "沒有地方像家一樣好。"
+},
+{
+"en": "She stayed at home because she was sick.",
+"zh": "她因為生病待在家裡。"
+}
+],
+"pos": "n./adv./v./adj.",
+"level": 1
+},
+"homework": {
+"meaning": "家庭作業",
+"phon": "/ˈhoʊmwɜːrk/",
+"ex": [
+{
+"en": "Please finish your homework before dinner.",
+"zh": "請在晚餐前完成你的作業。"
+},
+{
+"en": "Our teacher gave us a lot of homework today.",
+"zh": "老師今天給了我們很多作業。"
+},
+{
+"en": "Doing homework helps me learn better.",
+"zh": "做作業幫助我學得更好。"
+}
+],
+"pos": "n.",
+"level": 1
+},
+"honest": {
+"meaning": "誠實的",
+"phon": "/ˈɑːnɪst/",
+"ex": [
+{
+"en": "An honest person always tells the truth.",
+"zh": "誠實的人總是說實話。"
+},
+{
+"en": "Please be honest with me about what happened.",
+"zh": "請誠實告訴我發生了什麼事。"
+},
+{
+"en": "She is an honest student and never cheats.",
+"zh": "她是誠實的學生，從不作弊。"
+}
+],
+"pos": "adj.",
+"level": 1
+},
+"guitar": {
+"meaning": "吉他",
+"phon": "/ɡɪˈtɑːr/",
+"ex": [
+{
+"en": "He plays the guitar very well.",
+"zh": "他吉他彈得很好。"
+},
+{
+"en": "She is learning to play the guitar.",
+"zh": "她正在學彈吉他。"
+},
+{
+"en": "My brother has a red guitar.",
+"zh": "我哥哥有一把紅色的吉他。"
+}
+],
+"pos": "n.",
+"level": 1
 }
 }

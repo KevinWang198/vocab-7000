@@ -62,6 +62,9 @@
   .levelbtn { flex: 1; min-width: 40px; padding: 8px 4px; font-size: 15px; }
   .list-word { cursor: pointer; color: #1a73e8; }
   .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+  /* BUGFIX 2026-12-02：.hidden 在 .modal-overlay 之前定義，同權重下後面的 display:flex 蓋掉 display:none，
+     導致加上 hidden 也關不掉（而且一進頁面就是空白彈窗）。此規則權重更高，確保 hidden 一定隱藏。 */
+  .modal-overlay.hidden { display: none; }
   .modal-overlay .card { width: 100%; max-width: 600px; margin-bottom: 0; max-height: 90vh; overflow: auto; }
   .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
   .pager button { width: auto; }
@@ -587,6 +590,7 @@ $("addToGroupBtn").onclick = async () => {
 // ---------- 7000單字表點字 → 彈出單字卡（裡面才有加入字庫選單） ----------
 let modalWord = null;
 function openWordModal(w, pos) {
+  if (!w) return; // 沒有字就不開，避免彈出空白卡片
   modalWord = w;
   const e = enriched[w];
   $("mWord").textContent = w;
@@ -612,12 +616,15 @@ function openWordModal(w, pos) {
   if (!p.firstSeen) { p.firstSeen = todayStr(); saveProgress(w); }
   $("modalAddGroupMsg").textContent = "";
   populateGroupSelect($("modalGroupSelect"));
+  $("wordModal").style.display = ""; // 清掉關閉時寫的 inline display:none
   $("wordModal").classList.remove("hidden");
 }
 function closeWordModal() {
+  // 雙重保障：除了加 hidden，也寫 inline display:none，就算 CSS 又被蓋掉也一定關得掉
   $("wordModal").classList.add("hidden");
+  $("wordModal").style.display = "none";
   modalWord = null;
-  if (!$("listView").classList.contains("hidden")) renderList(); // 關掉後刷新7000單字表狀態徽章
+  try { if (!$("listView").classList.contains("hidden")) renderList(); } catch (e) {} // 關掉後刷新7000單字表狀態徽章；刷新失敗也不能影響關閉
 }
 $("modalCloseBtn").onclick = (e) => { e.stopPropagation(); closeWordModal(); };
 $("wordModal").onclick = (e) => { if (e.target === $("wordModal")) closeWordModal(); };

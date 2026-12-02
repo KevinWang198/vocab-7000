@@ -251,9 +251,48 @@ const STATUS_LABEL = { unlearned: "未背", learning: "學習中", reviewing: "�
 // ---------- 同步指示 ----------
 function setSync(text, ok) { $("syncLabel").textContent = text; $("syncLabel").classList.toggle("ok", !!ok); }
 
-// ---------- 進度模型（SM-2 簡化版 + FSRS 欄位預留） ----------
-// progress/{word}: {firstSeen, correctDays[], wrong, consec, stability, difficulty, nextReview, lastQuiz, difficult, wrongList, wrongListCorrect}
-function defaultProgress() { return { firstSeen: null, correctDays: [], wrong: 0, consec: 0, stability: 0, difficulty: 0.3, nextReview: null, lastQuiz: null, difficult: false, wrongList: false, wrongListCorrect: 0 }; }
+// ---------- 排程：FSRS 簡化版（目標保留率 0.90） ----------
+// FSRS-4.5 預設權重子集：w0=0.4（答錯後穩定度）、w2=2.4（首次答對穩定度）、
+// w5=0.94、w6=0.86（難度更新）、w8=1.49、w9=0.14、w10=0.94（穩定度更新）。
+// 難度 D 為 1–10（舊版 0–1 會自動轉換）；穩定度 S 以天為單位。
+// 可提取率 R(t) = 1 / (1 + t / (9S))；目標保留率 0.9 時，下次間隔天數 = S。
+const FSRS = { target: 0.9, w0: 0.4, w2: 2.4, w5: 0.94, w6: 0.86, w8: 1.49, w9: 0.14, w10: 0.94 };
+function fsrsDifficulty(p) { // 舊 0–1 轉 1–10；預設 5
+  if (p.difficulty == null) return 5;
+  if (p.difficulty <= 1) return Math.min(10, Math.max(1, p.difficulty * 10));
+  return Math.min(10, Math.max(1, p.difficulty));
+}
+function fsrsNext(p, correct) {
+  const today = todayStr();
+  const D = fsrsDifficulty(p);
+  const S = p.stability || 0;
+  const last = p.lastQuiz || p.firstSeen || today;
+  const elapsed = Math.max(0, daysBetween(last, today));
+  const R = S > 0 ? 1 / (1 + elapsed / (9 * S)) : 0;
+  if (correct) {
+    const grade = 3; // 小考只有對／錯，對 = Good
+    let D2 = D - FSRS.w6 * (grade - 3);
+    const D0 = p.fsrsD0 || (4.93 - (grade - 3) * FSRS.w5);
+    D2 = FSRS.w5 * D0 + (1 - FSRS.w5) * D2;
+    D2 = Math.min(10, Math.max(1, D2));
+    let S2;
+    if (S <= 0) S2 = FSRS.w2;
+    else S2 = S * (1 + Math.exp(FSRS.w8) * (11 - D2) * Math.pow(S, -FSRS.w9) * (Math.exp((1 - R) * FSRS.w10) - 1));
+    S2 = Math.min(365, Math.max(1, S2));
+    return { stability: Math.round(S2 * 10) / 10, difficulty: Math.round(D2 * 100) / 100, fsrsD0: p.fsrsD0 || D0, interval: Math.max(1, Math.round(S2)) };
+  } else {
+    const grade = 1; // Again
+    let D2 = D - FSRS.w6 * (grade - 3);
+    const D0 = p.fsrsD0 || 4.93;
+    D2 = FSRS.w5 * D0 + (1 - FSRS.w5) * D2;
+    D2 = Math.min(10, Math.max(1, D2));
+    return { stability: FSRS.w0, difficulty: Math.round(D2 * 100) / 100, fsrsD0: p.fsrsD0 || D0, interval: 1 };
+  }
+}
+
+// ---------- 進度模型 ----------
+// progress/{word}: {firstSeen, correctDays[], wrong, consec, stability, difficulty, nextReview, lastQuiz, difficult, wrongList, wrongListCorrect, fsrsD0}
+function defaultProgress() { return { firstSeen: null, correctDays: [], wrong: 0, consec: 0, stability: 0, difficulty: 5, nextReview: null, lastQuiz: null, difficult: false, wrongList: false, wrongListCorrect: 0, fsrsD0: null }; }
 function statusOf(w) {
   const p = progress[w];
   if (!p || !p.firstSeen) return "unlearned";
@@ -286,26 +325,23 @@ async function loadAllProgress() {
     setSync("同步失敗，用本機備份", false);
   }
 }
-// 答題後更新進度：correct=true/false；SM-2 簡化間隔 1/3/7/14/30 天
+// 答題後更新進度：correct=true/false；用 FSRS 簡化版算下次複習日
 function applyAnswer(word, correct) {
   const p = progress[word] || (progress[word] = defaultProgress());
   const today = todayStr();
+  const fsrs = fsrsNext(p, correct);
+  p.stability = fsrs.stability;
+  p.difficulty = fsrs.difficulty;
+  p.fsrsD0 = fsrs.fsrsD0;
+  p.nextReview = addDays(today, fsrs.interval);
   p.lastQuiz = today;
   if (correct) {
     if (!p.correctDays.includes(today)) p.correctDays.push(today);
     p.consec = (p.consec || 0) + 1;
-    const intervals = [1, 3, 7, 14, 30];
-    const iv = intervals[Math.min(p.consec - 1, intervals.length - 1)];
-    p.stability = iv;
-    p.difficulty = Math.max(0.1, (p.difficulty || 0.3) - 0.05);
-    p.nextReview = addDays(today, iv);
     if (p.wrongList) { p.wrongListCorrect = (p.wrongListCorrect || 0) + 1; if (p.wrongListCorrect >= 2) { p.wrongList = false; p.wrongListCorrect = 0; } }
   } else {
     p.wrong = (p.wrong || 0) + 1;
     p.consec = 0;
-    p.stability = 0;
-    p.difficulty = Math.min(0.9, (p.difficulty || 0.3) + 0.1);
-    p.nextReview = addDays(today, 1);
     p.wrongList = true; p.wrongListCorrect = 0;
     if (p.wrong >= 3) p.difficult = true;
   }
@@ -779,14 +815,27 @@ function renderRecords() {
     };
     box.appendChild(div);
   });
-  // 本週摘要
+  // 家長週報（一分鐘讀完）：本週新學、複習量、正確率、不熟字前 10 名、預計完成日
   const now = new Date();
   const weekAgo = Date.now() - 7 * 86400000;
   const week = attempts.filter(a => a.ts >= weekAgo);
   const totalQ = week.reduce((s, a) => s + a.total, 0);
   const totalC = week.reduce((s, a) => s + a.score, 0);
-  const newLearned = Object.values(progress).filter(p => p.firstSeen && daysBetween(p.firstSeen, todayStr()) <= 7).length;
-  $("weekSummary").innerHTML = "<div class='card' style='margin:0;background:#f8fafd'><b>本週摘要</b><br>小考 " + week.length + " 次，共 " + totalQ + " 題，答對率 " + (totalQ ? Math.round(totalC / totalQ * 100) + "%" : "—") + "；本週新學 " + newLearned + " 字；目前已背 " + Object.keys(progress).filter(w => statusOf(w) === "learned").length + " 字、困難字 " + Object.keys(progress).filter(w => isDifficult(w)).length + " 字、錯題 " + Object.keys(progress).filter(w => isWrongList(w)).length + " 字。</div>";
+  const newLearned = Object.keys(progress).filter(w => progress[w].firstSeen && daysBetween(progress[w].firstSeen, todayStr()) <= 7).length;
+  const learnedCount = Object.keys(progress).filter(w => statusOf(w) === "learned").length;
+  const topWrong = Object.keys(progress).filter(w => (progress[w].wrong || 0) > 0)
+    .sort((a, b) => (progress[b].wrong || 0) - (progress[a].wrong || 0)).slice(0, 10);
+  const perDay = Math.max(1, newLearned / 7);
+  const remaining = 5930 - learnedCount;
+  const finishDate = new Date(now.getTime() + Math.ceil(remaining / perDay) * 86400000)
+    .toLocaleDateString("zh-TW", { timeZone: "Asia/Taipei" });
+  const dueCount = Object.keys(progress).filter(w => { const p = progress[w]; return p.nextReview && p.nextReview <= todayStr() && statusOf(w) !== "learned"; }).length;
+  $("weekSummary").innerHTML = "<div class='card' style='margin:0;background:#f8fafd'><b>家長週報</b><br>" +
+    "本週小考 " + week.length + " 次，共 " + totalQ + " 題，答對率 " + (totalQ ? Math.round(totalC / totalQ * 100) + "%" : "—") +
+    "；本週新學 " + newLearned + " 字；目前已背 " + learnedCount + " 字、困難字 " + Object.keys(progress).filter(w => isDifficult(w)).length +
+    " 字、錯題 " + Object.keys(progress).filter(w => isWrongList(w)).length + " 字、今天到期要複習 " + dueCount + " 字。" +
+    "<br>不熟字前 10 名：" + (topWrong.length ? topWrong.map(w => w + "（錯 " + progress[w].wrong + " 次）").join("、") : "目前沒有") +
+    "<br>照本週速度（每天約 " + Math.round(perDay * 10) / 10 + " 個新字），7000 字預計 " + finishDate + " 前後完成。</div>";
 }
 </script>
 </body>

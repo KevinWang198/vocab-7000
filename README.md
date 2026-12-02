@@ -12,14 +12,15 @@
   約 70 字因 PDF 換行切斷（如 agree(ment)、achieve(ment)、acknowledge）未擷取到，待後續補。
 - 級別以 108年版為準：例如 abandon、absorb 是 Level 4（5 字測試版舊稱 Level 3 是 91年版分法，已更正）。
 
-## 已補齊中文意思、音標、3 句例句的字（Stage 0，60 字）
+## 已補齊中文意思、音標、3 句例句的字（Stage 0，122 字，2026-12-02）
 
 - 5 字測試版原字：abandon、ability、abroad、absent、absorb
 - Level 1（30 字）：able、above、across、act、action、add、afraid、afternoon、age、air、airport、allow、almost、always、angry、animal、another、answer、appear、apple、area、arm、around、arrive、ask、attack、away、baby、back、bad
 - Level 2（10 字）：absence、accept、accident、active、activity、address、admit、adult、advice、advance
 - Level 3（10 字）：aboard、accurate、admire、adventure、advantage、advanced、advise、afford、aim、alarm
 - Level 4（5 字）：absolute、abstract、accent、access、academic
-- 其餘 5,870 字目前只有字＋詞性，總表看得到，小考還不能考；例句與中文意思分批補齊。
+- 第二批（62 字，2026-12-02）：each、early、earth、east、easy、eat、egg、either、elephant、else、email、end、enough、enter、evening、every、everything、example、excellent、except、excited、excuse、exercise、expect、expensive、eye、face、fact、factory、fail、fair、fall、family、famous、far、farm、farmer、fast、fat、father、favorite、fear、feel、few、field、fight、fill、final、find、fine、finger、ear、envelope、earn、ease、edge、elder、empty、enemy、energy、engine、entrance
+- 其餘 5,808 字目前只有字＋詞性，總表看得到，小考還不能考；例句與中文意思分批補齊。
 
 ## 已完成階段（2026-12-02）
 

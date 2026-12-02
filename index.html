@@ -224,6 +224,10 @@ function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 function clozeSentence(en, word) {
   const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?\\b", "i");
   if (re.test(en)) return en.replace(re, "______");
+  if (word.endsWith("y")) { // activity -> activities 之類的不規則變化
+    const re2 = new RegExp("\\b" + escapeRe(word.slice(0, -1)) + "ies\\b", "i");
+    if (re2.test(en)) return en.replace(re2, "______");
+  }
   return en.replace(new RegExp(escapeRe(word), "i"), "______");
 }
 

@@ -36,6 +36,7 @@
   .badge.learned { background: #d9f2dd; }
   .badge.unfamiliar { background: #fbe3e1; }
   .badge.tag { background: #f3e8ff; }
+  .badge.practice { background: #fff3cd; color: #7a5b00; border: 1px solid #e6c200; }
   .sync { font-size: 13px; color: #666; text-align: right; }
   .sync.ok { color: #188038; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
@@ -94,13 +95,13 @@
       <div class="field"><label for="quizCount">每次考幾題</label>
         <select id="quizCount"></select>
       </div>
-      <p class="hint" style="margin:0">正式版：單字卡只顯示可小考的字（已有中文意思和例句的字）；總表可以看到全部 7000 字，字庫會一批一批補齊。</p>
+      <p class="hint" style="margin:0">正式版：單字卡只顯示可小考的字（已有中文意思和例句的字）；7000單字表可以看到全部 7000 字，字庫會一批一批補齊。</p>
     </div>
 
     <div class="tabs">
       <button id="tabCard" class="active">單字卡</button>
       <button id="tabQuiz">小考</button>
-      <button id="tabList">單字表</button>
+      <button id="tabList">7000單字表</button>
       <button id="tabGroup">字庫</button>
       <button id="tabRecord">紀錄</button>
     </div>
@@ -139,24 +140,31 @@
     <div id="quizView" class="card hidden">
       <div id="quizSetup">
         <h3 style="margin-top:0">考哪些字？</h3>
-        <p class="hint">不勾就是考全部可考的字。勾字庫或標籤可以多選，會混著考。</p>
+        <p class="hint">不勾就是考全部可考的字。勾字庫、標籤或級別可以多選，會混著考；級別是 7000 字表的難度（Level 1–6）。</p>
         <div id="quizSourceChips"></div>
         <p class="hint" id="quizPoolHint"></p>
         <button id="startQuizBtn">開始小考</button>
         <p class="hint" style="margin-top:10px">防短期記憶：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。</p>
+        <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
+          <h3 style="margin-top:0">今天學的字 · 練習考 <span class="badge practice">短期記憶</span></h3>
+          <p class="hint">今天剛學的字可以先練習考：克漏字、4 選 1，出題方式跟正式小考一樣。但成績會標註「短期記憶」，不會算進未背／學習中／複習中／已背狀態、不會改複習排程、不會進錯題或困難字。正式小考還是要隔天才考今天的字。</p>
+          <p class="hint" id="practicePoolHint"></p>
+          <button id="startPracticeBtn" class="secondary">開始練習考（短期記憶）</button>
+        </div>
       </div>
       <div id="quizBox" class="hidden"></div>
       <div id="quizResult" class="hidden">
         <h3>小考完成</h3>
         <p id="quizScore"></p>
         <div id="quizWrongList"></div>
-        <p class="hint">答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。</p>
+        <p class="hint" id="quizResultHint">答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。</p>
         <button id="retryBtn" class="secondary">再考一次</button>
       </div>
     </div>
 
-    <!-- 單字表 -->
+    <!-- 7000單字表 -->
     <div id="listView" class="card hidden">
+      <h3 style="margin-top:0">7000單字表</h3>
       <div class="row" id="levelBtns" style="margin-bottom:10px"></div>
       <input id="searchInput" placeholder="搜尋單字（英文）">
       <div id="statusChips" style="margin-bottom:8px"></div>
@@ -196,7 +204,7 @@
       <div id="attemptList"></div>
     </div>
 
-    <!-- 總表點字彈出的單字卡（裡面才有加入字庫選單） -->
+    <!-- 7000單字表點字彈出的單字卡（裡面才有加入字庫選單） -->
     <div id="wordModal" class="modal-overlay hidden">
       <div class="card flash" id="modalCard">
         <div style="text-align:right"><button id="modalCloseBtn" class="small secondary" style="width:auto">✕ 關閉</button></div>
@@ -287,7 +295,8 @@ let wordsPerSession = 10, quizCount = 10;
 let sessionWords = [];
 let cardIdx = 0;
 let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
-let selectedGroups = new Set(), selectedTags = new Set();
+let quizKind = "formal"; // "formal" 正式小考（計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
+let selectedGroups = new Set(), selectedTags = new Set(), selectedLevels = new Set(); // 選級別：空 = 全部級別
 let listLevel = 1, listFilter = "all", listSearch = "", listPage = 0;
 const PAGE_SIZE = 50;
 const STATUS_LABEL = { unlearned: "未背", learning: "學習中", reviewing: "複習中", learned: "已背" };
@@ -548,7 +557,7 @@ $("speakBtn").onclick = (e) => {
   catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w), "_blank"); }
 };
 
-// 單字卡加入字庫（單字卡和總表彈出卡片共用同一套）
+// 單字卡加入字庫（單字卡和7000單字表彈出卡片共用同一套）
 function populateGroupSelect(sel) {
   sel.innerHTML = "";
   const ids = Object.keys(groups);
@@ -575,7 +584,7 @@ $("addToGroupBtn").onclick = async () => {
   $("addGroupMsg").textContent = r.already ? "「" + w + "」已經在「" + r.name + "」裡了。" : "已把「" + w + "」加入「" + r.name + "」。";
 };
 
-// ---------- 總表點字 → 彈出單字卡（裡面才有加入字庫選單） ----------
+// ---------- 7000單字表點字 → 彈出單字卡（裡面才有加入字庫選單） ----------
 let modalWord = null;
 function openWordModal(w, pos) {
   modalWord = w;
@@ -608,7 +617,7 @@ function openWordModal(w, pos) {
 function closeWordModal() {
   $("wordModal").classList.add("hidden");
   modalWord = null;
-  if (!$("listView").classList.contains("hidden")) renderList(); // 關掉後刷新總表狀態徽章
+  if (!$("listView").classList.contains("hidden")) renderList(); // 關掉後刷新7000單字表狀態徽章
 }
 $("modalCloseBtn").onclick = (e) => { e.stopPropagation(); closeWordModal(); };
 $("wordModal").onclick = (e) => { if (e.target === $("wordModal")) closeWordModal(); };
@@ -640,6 +649,9 @@ function eligibleWords() {
     if (selectedTags.has("wrongList")) Object.keys(enriched).forEach(w => { if (isWrongList(w)) set.add(w); });
     pool = [...set];
   }
+  // 級別篩選（7000 字表難度 Level 1–6，多選）：有勾才篩，沒勾就是全部級別；
+  // 與群組／標籤是「交集」，且同樣受防短期記憶規則約束（見下方今天學的、今天考過的排除）。
+  if (selectedLevels.size) pool = pool.filter(w => selectedLevels.has(enriched[w].level));
   const today = todayStr();
   return pool.filter(w => {
     const p = progress[w];
@@ -648,7 +660,42 @@ function eligibleWords() {
     return true;
   });
 }
+// 克漏字出題（正式小考和練習考共用：每題隨機抽 3 句例句之一，干擾選項優先同詞性）
+function makeQuestions(picked) {
+  return picked.map(w => {
+    const e = enriched[w];
+    const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
+    const pos = primaryPos(e.pos);
+    const samePos = shuffle(Object.keys(enriched).filter(x => x !== w && primaryPos(enriched[x].pos) === pos && enriched[x].pos));
+    let distract = samePos.slice(0, 3);
+    if (distract.length < 3) {
+      const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
+      distract = distract.concat(others.slice(0, 3 - distract.length));
+    }
+    return { word: w, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([w, ...distract]) };
+  });
+}
+// 今天學的字（firstSeen = 今天）：只能練習考，不能進正式小考
+function practicePool() {
+  const today = todayStr();
+  return Object.keys(enriched).filter(w => { const p = progress[w]; return p && p.firstSeen === today; });
+}
+function buildPracticeQuiz() {
+  const pool = practicePool();
+  if (!pool.length) return;
+  quizKind = "practice";
+  const n = Math.min(quizCount, pool.length);
+  const picked = shuffle(pool).slice(0, n); // 練習只考今天學的字，每字一題
+  quizQuestions = makeQuestions(picked);
+  quizIdx = 0; quizScore = 0; quizItems = [];
+  quizSources = ["練習 · 短期記憶（今天學的字）"];
+  $("quizSetup").classList.add("hidden");
+  $("quizResult").classList.add("hidden");
+  $("quizBox").classList.remove("hidden");
+  renderQuiz();
+}
 function buildQuiz() {
+  quizKind = "formal";
   const pool = eligibleWords();
   const today = todayStr();
   const news = [], reviews = [], spots = [];
@@ -669,20 +716,10 @@ function buildQuiz() {
   const rest = shuffle(pool.filter(w => !picked.includes(w)));
   while (picked.length < n && rest.length) picked.push(rest.shift());
   picked = shuffle(picked);
-  quizQuestions = picked.map(w => {
-    const e = enriched[w];
-    const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
-    const pos = primaryPos(e.pos);
-    const samePos = shuffle(Object.keys(enriched).filter(x => x !== w && primaryPos(enriched[x].pos) === pos && enriched[x].pos));
-    let distract = samePos.slice(0, 3);
-    if (distract.length < 3) {
-      const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
-      distract = distract.concat(others.slice(0, 3 - distract.length));
-    }
-    return { word: w, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([w, ...distract]) };
-  });
+  quizQuestions = makeQuestions(picked);
   quizIdx = 0; quizScore = 0; quizItems = [];
-  quizSources = [...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || "")) .concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")));
+  quizSources = [...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || "")) .concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
+    .concat(selectedLevels.size ? ["級別：Level " + [...selectedLevels].sort((a, b) => a - b).join("、Level ")] : []);
   $("quizSetup").classList.add("hidden");
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
@@ -694,7 +731,8 @@ function renderQuiz() {
   const box = $("quizBox");
   box.innerHTML = "";
   const title = document.createElement("p");
-  title.innerHTML = "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
+  const practiceTag = quizKind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> <span class='hint'>成績不計入狀態與複習排程</span><br>" : "";
+  title.innerHTML = practiceTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
   box.appendChild(title);
   const opts = document.createElement("div");
   opts.className = "opts";
@@ -717,7 +755,10 @@ async function answerQuiz(btn, correct) {
   if (!correct) btn.classList.add("wrong");
   if (correct) quizScore++;
   quizItems.push({ word: q.word, correct, sentence: q.sentence });
-  await applyAnswer(q.word, correct);
+  // 關鍵：練習考刻意不呼叫 applyAnswer()，所以不會改 correctDays、consec、
+  // stability、difficulty、nextReview、lastQuiz、wrong、wrongList、difficult，
+  // 也就不會影響狀態轉換。正式小考才呼叫。
+  if (quizKind === "formal") await applyAnswer(q.word, correct);
   const next = document.createElement("button");
   next.textContent = quizIdx + 1 < quizQuestions.length ? "下一題" : "看結果";
   next.onclick = async () => {
@@ -728,24 +769,36 @@ async function answerQuiz(btn, correct) {
   $("quizBox").appendChild(next);
 }
 async function finishQuiz() {
-  const rec = { date: todayStr(), ts: Date.now(), score: quizScore, total: quizQuestions.length, items: quizItems, sources: quizSources };
+  // 練習考也留紀錄，但 kind="practice"、來源標「練習 · 短期記憶」，家長查閱時分得出來；
+  // 正式小考 kind="formal"。舊紀錄沒有 kind 欄位，視同正式小考。
+  const rec = { date: todayStr(), ts: Date.now(), score: quizScore, total: quizQuestions.length, items: quizItems, sources: quizSources, kind: quizKind };
   try {
     const ref = await addDoc(collection(db, "users", uid, "quizHistory"), rec);
     attempts.unshift(Object.assign({ id: ref.id }, rec));
   } catch (e) {}
   $("quizBox").classList.add("hidden");
   $("quizResult").classList.remove("hidden");
-  $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+  if (quizKind === "practice") {
+    $("quizScore").textContent = "練習 · 短期記憶 — 答對 " + quizScore + " / " + quizQuestions.length + " 題（不計入狀態）";
+    $("quizResultHint").textContent = "這是練習考，成績只標註短期記憶，不會算進未背／學習中／複習中／已背狀態，也不會改複習排程或進錯題清單。這次練習已存進紀錄，家長可以在「紀錄」查看。";
+  } else {
+    $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+    $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。";
+  }
   const wrongs = quizItems.filter(i => !i.correct);
   $("quizWrongList").innerHTML = wrongs.length
     ? "<p>錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span></p>"
     : "<p>全部答對！</p>";
-  buildSession();
+  if (quizKind === "formal") buildSession(); // 練習考不重排學習單字
   renderRecords();
 }
 $("startQuizBtn").onclick = () => {
   if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
   buildQuiz();
+};
+$("startPracticeBtn").onclick = () => {
+  if (!practicePool().length) { $("practicePoolHint").textContent = "今天還沒有剛學的字，先去單字卡看新字。"; return; }
+  buildPracticeQuiz();
 };
 $("retryBtn").onclick = () => { $("quizResult").classList.add("hidden"); $("quizSetup").classList.remove("hidden"); };
 function buildQuizSources() {
@@ -761,11 +814,21 @@ function buildQuizSources() {
   Object.keys(groups).forEach(gid => mk("📁 " + groups[gid].name, gid, selectedGroups));
   mk("🏷 困難字", "difficult", selectedTags);
   mk("🏷 錯題", "wrongList", selectedTags);
+  const lvlLabel = document.createElement("div");
+  lvlLabel.className = "hint";
+  lvlLabel.style.margin = "6px 0 4px";
+  lvlLabel.textContent = "難度（7000 字表級別，可多選；不勾 = 全部級別）：";
+  box.appendChild(lvlLabel);
+  for (let lv = 1; lv <= 6; lv++) mk("Level " + lv, lv, selectedLevels);
   const pool = eligibleWords();
-  $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個（已排除今天學過、今天考過的字）。";
+  const lvlText = selectedLevels.size ? "（已選 Level " + [...selectedLevels].sort((a, b) => a - b).join("、") + "）" : "";
+  $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個" + lvlText + "（已排除今天學過、今天考過的字）。";
+  const pp = practicePool();
+  $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
+  $("startPracticeBtn").disabled = !pp.length;
 }
 
-// ---------- 單字表 ----------
+// ---------- 7000單字表 ----------
 function buildListUI() {
   const lb = $("levelBtns");
   lb.innerHTML = "";
@@ -904,7 +967,8 @@ function renderRecords() {
     const div = document.createElement("div");
     div.className = "attempt";
     const wrongs = (a.items || []).filter(i => !i.correct);
-    div.innerHTML = "<b>" + a.date + "</b> · " + a.score + " / " + a.total + " 題" +
+    const kindBadge = a.kind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> " : "<span class='badge'>正式小考</span> ";
+    div.innerHTML = kindBadge + "<b>" + a.date + "</b> · " + a.score + " / " + a.total + " 題" +
       (a.sources && a.sources.length ? " · " + a.sources.join("、") : "") +
       "<br><span class='meta'>" + (wrongs.length ? "錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span>" : "全部答對") + "</span>";
     div.onclick = () => {
@@ -922,8 +986,12 @@ function renderRecords() {
   const now = new Date();
   const weekAgo = Date.now() - 7 * 86400000;
   const week = attempts.filter(a => a.ts >= weekAgo);
-  const totalQ = week.reduce((s, a) => s + a.total, 0);
-  const totalC = week.reduce((s, a) => s + a.score, 0);
+  // 週報的正式小考統計排除練習考（練習是短期記憶，不計入正式成績與狀態）；
+  // 練習次數另外單獨列出，家長看得到但不會混進答對率。
+  const weekFormal = week.filter(a => a.kind !== "practice");
+  const practiceWeek = week.filter(a => a.kind === "practice").length;
+  const totalQ = weekFormal.reduce((s, a) => s + a.total, 0);
+  const totalC = weekFormal.reduce((s, a) => s + a.score, 0);
   const newLearned = Object.keys(progress).filter(w => progress[w].firstSeen && daysBetween(progress[w].firstSeen, todayStr()) <= 7).length;
   const learnedCount = Object.keys(progress).filter(w => statusOf(w) === "learned").length;
   const topWrong = Object.keys(progress).filter(w => (progress[w].wrong || 0) > 0)
@@ -934,7 +1002,7 @@ function renderRecords() {
     .toLocaleDateString("zh-TW", { timeZone: "Asia/Taipei" });
   const dueCount = Object.keys(progress).filter(w => { const p = progress[w]; return p.nextReview && p.nextReview <= todayStr() && statusOf(w) !== "learned"; }).length;
   $("weekSummary").innerHTML = "<div class='card' style='margin:0;background:#f8fafd'><b>家長週報</b><br>" +
-    "本週小考 " + week.length + " 次，共 " + totalQ + " 題，答對率 " + (totalQ ? Math.round(totalC / totalQ * 100) + "%" : "—") +
+    "本週正式小考 " + weekFormal.length + " 次，共 " + totalQ + " 題，答對率 " + (totalQ ? Math.round(totalC / totalQ * 100) + "%" : "—") + "；本週練習考（短期記憶）" + practiceWeek + " 次" +
     "；本週新學 " + newLearned + " 字；目前已背 " + learnedCount + " 字、困難字 " + Object.keys(progress).filter(w => isDifficult(w)).length +
     " 字、錯題 " + Object.keys(progress).filter(w => isWrongList(w)).length + " 字、今天到期要複習 " + dueCount + " 字。" +
     "<br>不熟字前 10 名：" + (topWrong.length ? topWrong.map(w => w + "（錯 " + progress[w].wrong + " 次）").join("、") : "目前沒有") +

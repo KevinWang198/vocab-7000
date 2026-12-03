@@ -396,6 +396,33 @@ function clozeSentence(en, word) {
   }
   return en; // 沒有可挖空的詞形時原句回傳（建檔時驗證已排除此情況）
 }
+// 句子裡實際出現的詞形（例如 savings、scales、headphones）：答案選單要顯示這個形，不是原形
+function surfaceForm(en, word) {
+  const re = new RegExp("\\b" + escapeRe(word) + "(s|es|ed|ing|d)?(?![A-Za-z])", "i");
+  let m = en.match(re);
+  if (m) return m[0];
+  for (const form of (IRREG[word] || [])) {
+    m = en.match(new RegExp("\\b" + escapeRe(form) + "\\b", "i"));
+    if (m) return m[0];
+  }
+  const last = word[word.length - 1];
+  if (/[bcdfgklmnprstz]/.test(last)) {
+    m = en.match(new RegExp("\\b" + escapeRe(word + last) + "(ed|ing)\\b", "i"));
+    if (m) return m[0];
+  }
+  if (word.endsWith("y")) {
+    m = en.match(new RegExp("\\b" + escapeRe(word.slice(0, -1)) + "ies\\b", "i"));
+    if (m) return m[0];
+  }
+  return word;
+}
+// 簡單複數形（只用在干擾選項：答案是複數時，干擾選項也加 s，才不會一眼看出答案）
+function pluralize(w) {
+  if (!w || w.includes(" ") || w.endsWith("s")) return w;
+  if (/[sxz]$/.test(w) || /(ch|sh)$/.test(w)) return w + "es";
+  if (/[^aeiou]y$/.test(w)) return w.slice(0, -1) + "ies";
+  return w + "s";
+}
 
 // ---------- 狀態 ----------
 let uid = null;
@@ -793,7 +820,10 @@ function makeQuestions(picked) {
       const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
       distract = distract.concat(others.slice(0, 3 - distract.length));
     }
-    return { word: w, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([w, ...distract]) };
+    // 答案選單顯示句子裡實際的詞形：該加 s 就加 s（例如 savings、headphones）
+    const ans = surfaceForm(ex.en, w);
+    if (ans !== w && ans.endsWith("s")) distract = distract.map(d => pluralize(d));
+    return { word: w, answer: ans, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([ans, ...distract]) };
   });
 }
 // 今天學的字（firstSeen = 今天）：只能練習考，不能進正式小考
@@ -863,7 +893,7 @@ function renderQuiz() {
   q.options.forEach(opt => {
     const b = document.createElement("button");
     b.textContent = opt;
-    b.onclick = () => answerQuiz(b, opt === q.word);
+    b.onclick = () => answerQuiz(b, opt === (q.answer || q.word));
     opts.appendChild(b);
   });
   box.appendChild(opts);
@@ -874,7 +904,7 @@ async function answerQuiz(btn, correct) {
   const q = quizQuestions[quizIdx];
   document.querySelectorAll("#quizBox .opts button").forEach(b => {
     b.disabled = true;
-    if (b.textContent === q.word) b.classList.add("correct");
+    if (b.textContent === (q.answer || q.word)) b.classList.add("correct");
   });
   if (!correct) btn.classList.add("wrong");
   if (correct) quizScore++;

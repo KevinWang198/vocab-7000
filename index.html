@@ -980,7 +980,14 @@ function buildListUI() {
 }
 async function renderList() {
   buildListUI();
-  const words = await loadLevel(listLevel);
+  // 搜尋時要跨全部級別找（例如 triumph 是 Level 4，在 Level 1 頁面打 triu 本來會找不到）
+  let words;
+  if (listSearch) {
+    words = [];
+    for (let lv = 1; lv <= 6; lv++) words.push(...(await loadLevel(lv)));
+  } else {
+    words = await loadLevel(listLevel);
+  }
   let rows = words;
   if (listSearch) rows = rows.filter(e => e.word.includes(listSearch));
   if (listFilter !== "all") {
@@ -1003,7 +1010,7 @@ async function renderList() {
     tr.querySelector(".list-word").onclick = () => openWordModal(e.word, e.pos);
     t.appendChild(tr);
   });
-  $("listCount").textContent = "Level " + listLevel + "：共 " + words.length + " 字，符合篩選 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）";
+  $("listCount").textContent = listSearch ? "搜尋「" + listSearch + "」：全部級別共符合 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）" : "Level " + listLevel + "：共 " + words.length + " 字，符合篩選 " + rows.length + " 字（第 " + (listPage + 1) + " / " + totalPages + " 頁）";
   $("pageLabel").textContent = (listPage + 1) + " / " + totalPages;
   updateAzBar();
 }

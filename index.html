@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>英文單字正式版 · 7000字</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <style>
   * { box-sizing: border-box; }
   body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #f6f7f9; color: #222; }
@@ -286,6 +287,17 @@
       <div class="row">
         <input id="newGroupName" placeholder="新增群組名稱，例如：期中考" style="flex:1;margin-bottom:0">
         <button id="createGroupBtn" class="small" style="width:auto">新增</button>
+      </div>
+      <div style="margin-top:12px;padding:12px;border:1px dashed #bbb;border-radius:10px">
+        <b>上傳檔案建立／加入字庫</b>
+        <p class="hint" style="margin:4px 0 8px">支援 .txt、.md、.csv（每行一個單字或片語）和 .docx（Word 文件，每行一個單字）。選一個現有字庫，或填新字庫名稱。</p>
+        <input type="file" id="groupFileInput" accept=".txt,.md,.csv,.docx" style="width:100%;margin-bottom:8px">
+        <div class="row">
+          <select id="groupFileTarget" style="flex:1;margin-bottom:0"></select>
+          <input id="groupFileNewName" placeholder="或填新字庫名稱" style="flex:1;margin-bottom:0">
+        </div>
+        <button id="groupFileUploadBtn" class="small" style="margin-top:8px">上傳並加入字庫</button>
+        <p class="hint" id="groupFileMsg" style="margin:6px 0 0"></p>
       </div>
       <div id="groupList" style="margin-top:12px"></div>
       <div id="groupDetail" class="hidden" style="margin-top:12px">
@@ -1101,6 +1113,7 @@ async function renderGroups() {
   });
   refreshAddGroupSelect();
   populateGroupSelect($("modalGroupSelect"));
+  populateGroupFileTarget();
 }
 $("createGroupBtn").onclick = async () => {
   const name = $("newGroupName").value.trim();
@@ -1112,6 +1125,68 @@ $("createGroupBtn").onclick = async () => {
   $("newGroupName").value = "";
   renderGroups();
   buildQuizSources();
+};
+// ---------- 上傳檔案建立／加入字庫 ----------
+function populateGroupFileTarget() {
+  const sel = $("groupFileTarget");
+  const cur = sel.value;
+  sel.innerHTML = "";
+  const o0 = document.createElement("option"); o0.value = ""; o0.textContent = "選一個現有字庫…"; sel.appendChild(o0);
+  Object.keys(groups).forEach(id => { const o = document.createElement("option"); o.value = id; o.textContent = groups[id].name + "（" + (groups[id].words || []).length + " 字）"; sel.appendChild(o); });
+  if (cur && groups[cur]) sel.value = cur;
+  else if (openGroupId && groups[openGroupId]) sel.value = openGroupId;
+}
+function cleanUploadWord(s) {
+  let w = (s || "").trim().toLowerCase().replace(/^\d+[\.\)、\s]+/, "").replace(/^[-•·\s]+/, "").replace(/\s+/g, " ").trim();
+  if (!w || w.length > 40 || !/[a-z]/.test(w) || /[\u4e00-\u9fff]/.test(w)) return "";
+  if (!/^[a-z][a-z'’\-\s]*[a-z]$/.test(w) && !/^[a-z]$/.test(w)) return "";
+  return w.replace("’", "'");
+}
+async function parseUploadFile(file) {
+  const name = (file.name || "").toLowerCase();
+  let text = "";
+  if (name.endsWith(".docx")) {
+    if (typeof JSZip === "undefined") throw new Error("讀取 Word 檔的元件還沒載入，請確認網路後再試一次。");
+    const zip = await JSZip.loadAsync(file);
+    const xml = await zip.file("word/document.xml").async("string");
+    text = xml.replace(/<\/w:p>/g, "\n").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'");
+  } else {
+    text = await file.text();
+  }
+  const seen = new Set(), out = [];
+  text.split(/[\r\n,;；、]+/).forEach(part => { const w = cleanUploadWord(part); if (w && !seen.has(w)) { seen.add(w); out.push(w); } });
+  return out;
+}
+$("groupFileUploadBtn").onclick = async () => {
+  const msg = $("groupFileMsg");
+  const file = $("groupFileInput").files[0];
+  if (!file) { msg.textContent = "請先選一個 .txt 或 .docx 檔案。"; return; }
+  const newName = $("groupFileNewName").value.trim();
+  let gid = $("groupFileTarget").value;
+  if (!newName && !gid) { msg.textContent = "請選一個現有字庫，或填一個新字庫名稱。"; return; }
+  msg.textContent = "讀取檔案中…";
+  let words;
+  try { words = await parseUploadFile(file); } catch (e) { msg.textContent = "讀檔失敗：" + e.message; return; }
+  if (!words.length) { msg.textContent = "檔案裡沒有讀到英文單字，請確認每行一個單字或片語。"; return; }
+  try {
+    if (newName) {
+      const ref = await addDoc(collection(db, "users", uid, "groups"), { name: newName, words: [] });
+      groups[ref.id] = { name: newName, words: [] };
+      gid = ref.id;
+    }
+    const g = groups[gid];
+    const before = (g.words || []).length;
+    const added = words.filter(w => !(g.words || []).includes(w));
+    g.words = [...(g.words || []), ...added];
+    await setDoc(doc(db, "users", uid, "groups", gid), g);
+    const notEnriched = added.filter(w => !enriched[w]);
+    msg.textContent = "已加入「" + g.name + "」：" + added.length + " 個新字（原本 " + before + " 字，現在 " + g.words.length + " 字）" + (notEnriched.length ? "；其中 " + notEnriched.length + " 個還沒補中文意思和例句，進字庫看得到、暫時還不能小考，告訴我就幫你補。" : "，全部都可以小考。");
+    $("groupFileInput").value = "";
+    $("groupFileNewName").value = "";
+    renderGroups();
+    buildQuizSources();
+    if (openGroupId === gid) openGroup(gid);
+  } catch (e) { msg.textContent = "寫入失敗，請確認已登入後再試一次。"; }
 };
 let openGroupId = null;
 function openGroup(id) {

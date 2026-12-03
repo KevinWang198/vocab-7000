@@ -989,7 +989,7 @@ async function renderList() {
     words = await loadLevel(listLevel);
   }
   let rows = words;
-  if (listSearch) rows = rows.filter(e => e.word.includes(listSearch));
+  if (listSearch) rows = rows.filter(e => e.word.toLowerCase().startsWith(listSearch));
   if (listFilter !== "all") {
     rows = rows.filter(e => listFilter === "difficult" ? isDifficult(e.word) : listFilter === "wrongList" ? isWrongList(e.word) : statusOf(e.word) === listFilter);
   }

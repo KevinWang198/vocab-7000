@@ -1122,11 +1122,12 @@ function renderGroupWords() {
   (g.words || []).forEach(w => {
     const en = enriched[w];
     const div = document.createElement("div");
-    div.style.cssText = "display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee";
+    div.style.cssText = "display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee;cursor:pointer";
     div.innerHTML = "<span><b>" + w + "</b> <span style='color:#666'>" + (en ? en.meaning : "") + "</span> <span class='badge " + statusOf(w) + "'>" + STATUS_LABEL[statusOf(w)] + "</span></span>";
+    div.onclick = () => openWordModal(w, en ? en.pos : "");
     const b = document.createElement("button");
     b.className = "small secondary"; b.textContent = "移除";
-    b.onclick = async () => { g.words = g.words.filter(x => x !== w); await setDoc(doc(db, "users", uid, "groups", openGroupId), g); openGroup(openGroupId); };
+    b.onclick = async (e) => { e.stopPropagation(); g.words = g.words.filter(x => x !== w); await setDoc(doc(db, "users", uid, "groups", openGroupId), g); openGroup(openGroupId); };
     div.appendChild(b);
     box.appendChild(div);
   });

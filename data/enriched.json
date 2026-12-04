@@ -174582,11 +174582,23 @@
  "imprison": {
   "meaning": "監禁；囚禁",
   "phon": "/ɪmˈprɪz.ən/",
-  "ex": [],
+  "ex": [
+   {
+    "en": "He was imprisoned for ten years for his crime.",
+    "zh": "他因犯罪被監禁十年。"
+   },
+   {
+    "en": "The police imprisoned the thief after the trial.",
+    "zh": "警察在審判後將小偷關進監獄。"
+   },
+   {
+    "en": "She felt imprisoned in her own house because of the heavy snow.",
+    "zh": "因為大雪無法出門，她覺得自己被困在家裡。"
+   }
+  ],
   "pos": "v.",
   "level": 3,
-  "src": "tomaru",
-  "note": "Tomaru example uses imprisonment, not imprison, so no cloze-passing sentence yet"
+  "src": "tomaru"
  },
  "imprisonment": {
   "meaning": "監禁；囚禁",

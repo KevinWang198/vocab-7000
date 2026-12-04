@@ -27059,6 +27059,16 @@
    {
     "en": "Mrs. Lin lives next door to us.",
     "zh": "林太太住在我們隔壁。"
+   },
+   {
+    "en": "Mrs. Lin teaches English at our school.",
+    "zh": "林太太在我們學校教英文。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I spoke to Mrs. Brown after the meeting.",
+    "zh": "會後我和布朗夫人談了話。",
+    "src": "tomaru"
    }
   ],
   "pos": "n.",
@@ -37594,6 +37604,16 @@
    {
     "en": "Ms. Chen is our new teacher.",
     "zh": "陳女士是我們的新老師。"
+   },
+   {
+    "en": "Ms. Lee is the manager of this department.",
+    "zh": "李女士是這個部門的經理。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please contact Ms. Smith for more information.",
+    "zh": "如需更多資訊，請聯絡史密斯女士。",
+    "src": "tomaru"
    }
   ],
   "pos": "n.",
@@ -50904,6 +50924,16 @@
    {
     "en": "She buys a new T-shirt for the trip.",
     "zh": "她為旅行買了一件新 T 恤。"
+   },
+   {
+    "en": "I bought a new T-shirt at the mall yesterday.",
+    "zh": "我昨天在購物中心買了一件新的T恤。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She wore a white T-shirt with blue jeans.",
+    "zh": "她穿著一件白色T恤和藍色牛仔褲。",
+    "src": "tomaru"
    }
   ],
   "pos": "n.",
@@ -161364,6 +161394,11 @@
    {
     "en": "Celsius is used in Taiwan for heat.",
     "zh": "台灣用攝氏表示溫度。"
+   },
+   {
+    "en": "The temperature dropped to 5 degrees Celsius overnight.",
+    "zh": "一夜之間，溫度降至攝氏五度。",
+    "src": "tomaru"
    }
   ],
   "pos": "adj.",
@@ -162994,6 +163029,11 @@
    {
     "en": "Fahrenheit is used in the US for heat.",
     "zh": "美國用華氏表示溫度。"
+   },
+   {
+    "en": "The temperature reached 90 degrees Fahrenheit.",
+    "zh": "溫度達到了華氏九十度。",
+    "src": "tomaru"
    }
   ],
   "pos": "adj.",
@@ -169366,6 +169406,16 @@
    {
     "en": "The shop opens at 8 a.m. on Sundays.",
     "zh": "這家店星期日上午八點開門。"
+   },
+   {
+    "en": "The meeting is at 9 a.m.",
+    "zh": "會議在上午九點。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I wake up at 6 a.m. every day.",
+    "zh": "我每天早上六點起床。",
+    "src": "tomaru"
    }
   ]
  },
@@ -169851,6 +169901,16 @@
    {
     "en": "Mr. Brown is our English teacher.",
     "zh": "布朗先生是我們的英文老師。"
+   },
+   {
+    "en": "Mr. Chen will meet us at the station.",
+    "zh": "陳先生會在車站和我們見面。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please give this letter to Mr. Wang.",
+    "zh": "請把這封信交給王先生。",
+    "src": "tomaru"
    }
   ]
  },
@@ -170041,6 +170101,16 @@
    {
     "en": "The movie starts at 7 p.m.",
     "zh": "電影在晚上七點開始。"
+   },
+   {
+    "en": "The train arrives at 7 p.m.",
+    "zh": "火車在晚上七點抵達。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She works from 9 a.m. to 5 p.m.",
+    "zh": "她從早上九點工作到下午五點。",
+    "src": "tomaru"
    }
   ]
  },
@@ -170231,6 +170301,16 @@
    {
     "en": "The TV is in the living room.",
     "zh": "電視在客廳裡。"
+   },
+   {
+    "en": "I watch TV every evening.",
+    "zh": "我每天晚上看電視。",
+    "src": "tomaru"
+   },
+   {
+    "en": "What's on TV tonight?",
+    "zh": "今晚電視有什麼節目？",
+    "src": "tomaru"
    }
   ]
  },
@@ -170396,6 +170476,16 @@
    {
     "en": "A coke is cold and sweet.",
     "zh": "可樂冰冰甜甜的。"
+   },
+   {
+    "en": "Would you like a glass of Coke with your meal?",
+    "zh": "你的餐點要配一杯可口可樂嗎？",
+    "src": "tomaru"
+   },
+   {
+    "en": "He ordered a Coke and a burger.",
+    "zh": "他點了一杯可口可樂和一個漢堡。",
+    "src": "tomaru"
    }
   ]
  },
@@ -170856,6 +170946,16 @@
    {
     "en": "Many students use the internet every day.",
     "zh": "許多學生每天都用網路。"
+   },
+   {
+    "en": "You can find the information on the internet.",
+    "zh": "你可以在網際網路上找到這些資訊。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The internet connection is down.",
+    "zh": "網際網路連線中斷了。",
+    "src": "tomaru"
    }
   ]
  },
@@ -172653,5 +172753,5180 @@
     "src": "tomaru"
    }
   ]
+ },
+ "accomplish": {
+  "meaning": "完成；達成；做到",
+  "phon": "/əˈkɑːmplɪʃ/",
+  "ex": [
+   {
+    "en": "It's a challenging task, but I'm determined to accomplish it.",
+    "zh": "這是一項艱鉅的任務，但我決心要完成它。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "accomplishment": {
+  "meaning": "成就；功績；完成",
+  "phon": "/əˈkʌmplɪʃmənt/",
+  "ex": [
+   {
+    "en": "Graduating from university was a significant accomplishment for her.",
+    "zh": "從大學畢業對她來說是一項重大的成就。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "achieve": {
+  "meaning": "實現；達成",
+  "phon": "/əˈtʃiːv/",
+  "ex": [
+   {
+    "en": "She worked hard to achieve her goal.",
+    "zh": "她努力工作以達成她的目標。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He achieved success through dedication.",
+    "zh": "他透過奉獻實現了成功。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "achievement": {
+  "meaning": "成就；成績",
+  "phon": "/əˈtʃiːv.mənt/",
+  "ex": [
+   {
+    "en": "Winning the award was a great achievement.",
+    "zh": "贏得這個獎項是一項偉大的成就。",
+    "src": "tomaru"
+   },
+   {
+    "en": "His academic achievements are impressive.",
+    "zh": "他的學術成就令人印象深刻。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "acknowledge": {
+  "meaning": "承認；確認收到；表示感謝",
+  "phon": "/əkˈnɑːlɪdʒ/",
+  "ex": [
+   {
+    "en": "He acknowledged his mistake.",
+    "zh": "他承認了他的錯誤。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She acknowledged receiving the package.",
+    "zh": "她確認收到了包裹。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "acknowledgement": {
+  "meaning": "承認；確認收到；致謝",
+  "phon": "/əkˈnɑːlɪdʒmənt/",
+  "ex": [
+   {
+    "en": "She gave a nod of acknowledgement.",
+    "zh": "她點頭表示確認。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He received an acknowledgement letter.",
+    "zh": "他收到了一封確認信。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "administer": {
+  "meaning": "管理；執行；施用（藥物）",
+  "phon": "/ədˈmɪnɪstər/",
+  "ex": [
+   {
+    "en": "The principal will administer the exam next week.",
+    "zh": "校長將在下週管理這場考試。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She administers the daily operations of the office.",
+    "zh": "她管理辦公室的日常運作。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "administrate": {
+  "meaning": "管理；執行",
+  "phon": "/ədˈmɪnɪstreɪt/",
+  "ex": [
+   {
+    "en": "The committee was formed to administrate the new scholarship program.",
+    "zh": "該委員會是為了管理新的獎學金計劃而成立的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She was hired to administrate the company's overseas operations.",
+    "zh": "她被聘來管理公司的海外業務。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 5,
+  "src": "tomaru"
+ },
+ "ad": {
+  "meaning": "廣告",
+  "phon": "/æd/",
+  "ex": [
+   {
+    "en": "I saw an interesting ad for a new car.",
+    "zh": "我看到一則關於新車的有趣廣告。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The company spent a lot of money on a TV ad.",
+    "zh": "這家公司在一支電視廣告上花了很多錢。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "adjust": {
+  "meaning": "調整；調節；適應",
+  "phon": "/əˈdʒʌst/",
+  "ex": [
+   {
+    "en": "The scientist had to adjust the settings on the microscope.",
+    "zh": "科學家必須調整顯微鏡的設置。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "adjustment": {
+  "meaning": "調整；調節；適應",
+  "phon": "/əˈdʒʌstmənt/",
+  "ex": [
+   {
+    "en": "The small adjustment to the thermostat made the room more comfortable.",
+    "zh": "對恆溫器進行的小幅調整使房間更加舒適。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "advertisement": {
+  "meaning": "廣告",
+  "phon": "/ˌædvərˈtaɪzmənt/",
+  "ex": [
+   {
+    "en": "I saw an advertisement for a new car.",
+    "zh": "我看到一則新車的廣告。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The advertisement attracted many customers.",
+    "zh": "這則廣告吸引了許多顧客。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "amaze": {
+  "meaning": "使驚奇；使驚歎",
+  "phon": "/əˈmeɪz/",
+  "ex": [
+   {
+    "en": "The magician's tricks amazed the audience.",
+    "zh": "魔術師的把戲讓觀眾驚歎不已。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "advertise": {
+  "meaning": "登廣告；宣傳",
+  "phon": "/ˈædvərtaɪz/",
+  "ex": [
+   {
+    "en": "The company advertises its products online.",
+    "zh": "這家公司在網路上宣傳其產品。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We need to advertise the job opening.",
+    "zh": "我們需要為這個職缺刊登廣告。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "afterward": {
+  "meaning": "之後；後來",
+  "phon": "/ˈæftərwərd/",
+  "ex": [
+   {
+    "en": "We had a meeting and afterward went to lunch.",
+    "zh": "我們開了會，之後去吃了午餐。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The report was submitted shortly afterward.",
+    "zh": "那份報告不久之後就提交了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "afterwards": {
+  "meaning": "之後；後來",
+  "phon": "/ˈɑːftəwərdz/",
+  "ex": [
+   {
+    "en": "We had dinner, and afterwards we went to the cinema.",
+    "zh": "我們吃完晚餐，之後就去看電影了。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He finished his work and went home afterwards.",
+    "zh": "他做完工作後，隨後就回家了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "agree": {
+  "meaning": "同意；達成協議；相符",
+  "phon": "/əˈɡriː/",
+  "ex": [
+   {
+    "en": "They agreed to meet at the cafe.",
+    "zh": "他們同意在咖啡廳見面。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We finally agreed on a price.",
+    "zh": "我們終於就價格達成協議。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "agreement": {
+  "meaning": "協議；同意",
+  "phon": "/əˈɡriːmənt/",
+  "ex": [
+   {
+    "en": "They signed a formal agreement.",
+    "zh": "他們簽署了一份正式協議。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We are in agreement with the plan.",
+    "zh": "我們同意這個計畫。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "amazement": {
+  "meaning": "驚奇；詫異",
+  "phon": "/əˈmeɪzmənt/",
+  "ex": [
+   {
+    "en": "She looked at the gift with utter amazement.",
+    "zh": "她帶著極度的驚奇看著禮物。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "amusement": {
+  "meaning": "娛樂；樂趣；消遣",
+  "phon": "/əˈmjuːzmənt/",
+  "ex": [
+   {
+    "en": "The amusement park was crowded with families.",
+    "zh": "遊樂園裡擠滿了家庭。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He watched the children's amusement with great satisfaction.",
+    "zh": "他滿意地看著孩子們的歡樂。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "announce": {
+  "meaning": "宣佈；聲明；預示",
+  "phon": "/əˈnaʊns/",
+  "ex": [
+   {
+    "en": "The company will announce its quarterly earnings next week.",
+    "zh": "該公司將於下週宣佈其季度收益。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "amuse": {
+  "meaning": "使歡樂；逗樂",
+  "phon": "/əˈmjuːz/",
+  "ex": [
+   {
+    "en": "The clown amused the children with his tricks.",
+    "zh": "小丑用他的把戲逗樂了孩子們。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I was amused by his funny story.",
+    "zh": "我被他的有趣故事逗樂了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "announcement": {
+  "meaning": "宣布；公告；通知",
+  "phon": "/əˈnaʊnsmənt/",
+  "ex": [
+   {
+    "en": "We received an announcement about the new policy.",
+    "zh": "我們收到了一項關於新政策的公告。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "anyplace": {
+  "meaning": "任何地方",
+  "phon": "/ˈɛniˌpleɪs/",
+  "ex": [
+   {
+    "en": "You can find a good restaurant anyplace in this city.",
+    "zh": "在這座城市裡，你可以在任何地方找到一家好餐廳。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "appoint": {
+  "meaning": "任命；委派；指定",
+  "phon": "/əˈpɔɪnt/",
+  "ex": [
+   {
+    "en": "The committee decided to appoint a new director.",
+    "zh": "委員會決定任命一位新主任。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "anywhere": {
+  "meaning": "任何地方",
+  "phon": "/ˈɛniˌwɛr/",
+  "ex": [
+   {
+    "en": "I can't find my keys anywhere.",
+    "zh": "我到處都找不到我的鑰匙。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Is there anywhere we can sit?",
+    "zh": "有哪裡可以坐嗎？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "appointment": {
+  "meaning": "約定；預約；任命",
+  "phon": "/əˈpɔɪntmənt/",
+  "ex": [
+   {
+    "en": "I have an appointment with the dentist at 3 PM.",
+    "zh": "我下午三點有一個牙醫預約。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "argue": {
+  "meaning": "爭吵；爭論；主張",
+  "phon": "/ˈɑːrɡjuː/",
+  "ex": [
+   {
+    "en": "They often argue about politics.",
+    "zh": "他們經常就政治問題爭論。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "argument": {
+  "meaning": "爭論；爭辯；論點；理由",
+  "phon": "/ˈɑːrɡjumənt/",
+  "ex": [
+   {
+    "en": "The main argument against the proposal is its high cost.",
+    "zh": "反對該提案的主要論點是其成本高昂。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "april": {
+  "meaning": "四月",
+  "phon": "/ˈeɪprəl/",
+  "ex": [
+   {
+    "en": "Our school's sports day is held every April.",
+    "zh": "我們學校的運動會每年四月舉行。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My grandmother's birthday is in April.",
+    "zh": "我奶奶的生日在四月。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "arrange": {
+  "meaning": "安排；籌備；整理；協商",
+  "phon": "/əˈreɪndʒ/",
+  "ex": [
+   {
+    "en": "We need to arrange a meeting for next week.",
+    "zh": "我們需要安排下週的會議。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "arrangement": {
+  "meaning": "安排；佈置；協定；準備",
+  "phon": "/əˈreɪndʒmənt/",
+  "ex": [
+   {
+    "en": "The seating arrangement was carefully planned.",
+    "zh": "座位安排經過了仔細規劃。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "astonishment": {
+  "meaning": "驚奇；驚駭；詫異",
+  "phon": "/əˈstɑːnɪʃmənt/",
+  "ex": [
+   {
+    "en": "To his astonishment, the magician made the elephant disappear.",
+    "zh": "令他驚訝的是，魔術師讓大象消失了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "attachment": {
+  "meaning": "附件；連接物；依戀；愛慕",
+  "phon": "/əˈtætʃmənt/",
+  "ex": [
+   {
+    "en": "You will find the invoice as an attachment to this email.",
+    "zh": "您將在本封電子郵件的附件中找到發票。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "attain": {
+  "meaning": "達到；獲得；實現",
+  "phon": "/əˈteɪn/",
+  "ex": [
+   {
+    "en": "Through hard work and dedication, she was able to attain her goals.",
+    "zh": "通過努力工作和奉獻，她得以實現她的目標。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "assess": {
+  "meaning": "評估；評價",
+  "phon": "/əˈses/",
+  "ex": [
+   {
+    "en": "The teacher will assess the students' performance.",
+    "zh": "老師會評估學生的表現。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We need to assess the damage after the storm.",
+    "zh": "我們需要在暴風雨後評估損失。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "assessment": {
+  "meaning": "評估；評定",
+  "phon": "/əˈsesmənt/",
+  "ex": [
+   {
+    "en": "The assessment of the project took two weeks.",
+    "zh": "該專案的評估花了兩週時間。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Students must complete a self-assessment at the end of the course.",
+    "zh": "學生必須在課程結束時完成自我評估。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "assign": {
+  "meaning": "分配；指派；指定",
+  "phon": "/əˈsaɪn/",
+  "ex": [
+   {
+    "en": "The teacher will assign homework every Friday.",
+    "zh": "老師每週五會指派作業。",
+    "src": "tomaru"
+   },
+   {
+    "en": "They assigned a new task to the team.",
+    "zh": "他們分配了一項新任務給團隊。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "assignment": {
+  "meaning": "作業；任務；分配",
+  "phon": "/əˈsaɪnmənt/",
+  "ex": [
+   {
+    "en": "The assignment is due next Monday.",
+    "zh": "這項作業下週一截止。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She finished her history assignment early.",
+    "zh": "她提早完成了歷史作業。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "astonish": {
+  "meaning": "使驚奇；使驚訝",
+  "phon": "/əˈstɑːnɪʃ/",
+  "ex": [
+   {
+    "en": "The magician's trick astonished the audience.",
+    "zh": "魔術師的把戲使觀眾大為驚奇。",
+    "src": "tomaru"
+   },
+   {
+    "en": "It astonished me to learn that he had quit his job.",
+    "zh": "得知他辭職了，這讓我感到很驚訝。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "attach": {
+  "meaning": "附上；連接；依附",
+  "phon": "/əˈtætʃ/",
+  "ex": [
+   {
+    "en": "Please attach the file to the email.",
+    "zh": "請將檔案附在電子郵件中。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He attached a note to the document.",
+    "zh": "他在文件上附了一張便條。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "contentment": {
+  "meaning": "滿足；滿意",
+  "phon": "/kənˈtentmənt/",
+  "ex": [
+   {
+    "en": "She found contentment in her simple life.",
+    "zh": "她在簡樸的生活中找到了滿足。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "develop": {
+  "meaning": "發展；開發；培養；罹患",
+  "phon": "/dɪˈvɛləp/",
+  "ex": [
+   {
+    "en": "The company plans to develop new software.",
+    "zh": "該公司計劃開發新軟件。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "attainment": {
+  "meaning": "成就；達成；獲得",
+  "phon": "/əˈteɪnmənt/",
+  "ex": [
+   {
+    "en": "The attainment of a college degree is a significant milestone.",
+    "zh": "獲得大學學位是一個重要的里程碑。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Her academic attainments are impressive.",
+    "zh": "她的學術成就令人印象深刻。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "development": {
+  "meaning": "發展；開發；進展；發育",
+  "phon": "/dɪˈvɛləpmənt/",
+  "ex": [
+   {
+    "en": "Economic development is crucial for the country.",
+    "zh": "經濟發展對該國至關重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "august": {
+  "meaning": "八月",
+  "phon": "/ˈɔɡəst/",
+  "ex": [
+   {
+    "en": "Summer vacation usually ends in late August.",
+    "zh": "暑假通常在八月底結束。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We went camping by the river last August.",
+    "zh": "去年八月我們去河邊露營。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "autumn": {
+  "meaning": "秋天；秋季",
+  "phon": "/ˈɔtəm/",
+  "ex": [
+   {
+    "en": "The leaves on campus turn red and yellow in autumn.",
+    "zh": "秋天時校園裡的樹葉會變紅變黃。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Autumn is the best season for hiking in Taiwan.",
+    "zh": "秋天是在台灣爬山最好的季節。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "backwards": {
+  "meaning": "向後地；倒退地",
+  "phon": "/ˈbækwərdz/",
+  "ex": [
+   {
+    "en": "The car drove backwards out of the parking space.",
+    "zh": "汽車倒著駛出停車位。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "billionth": {
+  "meaning": "第十億；十億分之一",
+  "phon": "/ˈbɪljənθ/",
+  "ex": [
+   {
+    "en": "The video got its billionth view last night, and fans celebrated online.",
+    "zh": "這支影片昨晚達到第十億次觀看，粉絲在網路上慶祝。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A nanosecond is one billionth of a second.",
+    "zh": "一奈秒是十億分之一秒。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "calm": {
+  "meaning": "冷靜的；平靜的；使平靜",
+  "phon": "/kɑːm/",
+  "ex": [
+   {
+    "en": "She took a deep breath to calm herself down.",
+    "zh": "她深吸一口氣讓自己冷靜下來。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The teacher tried to calm the excited students.",
+    "zh": "老師試圖讓興奮的學生們平靜下來。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj./v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "capitalism": {
+  "meaning": "資本主義",
+  "phon": "/ˈkæp.ɪ.təl.ɪ.zəm/",
+  "ex": [
+   {
+    "en": "Capitalism is an economic system based on private ownership.",
+    "zh": "資本主義是一種基於私有財產的經濟體系。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Critics argue that capitalism leads to inequality.",
+    "zh": "批評者認為資本主義導致不平等。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 5,
+  "src": "tomaru"
+ },
+ "chairperson": {
+  "meaning": "主席；議長",
+  "phon": "/ˈʧɛrˌpɜːrsən/",
+  "ex": [
+   {
+    "en": "The chairperson called the meeting to order.",
+    "zh": "主席宣布會議開始。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please address your questions to the chairperson.",
+    "zh": "請將您的問題向主席提出。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "chairman": {
+  "meaning": "主席；董事長",
+  "phon": "/ˈtʃɛərmən/",
+  "ex": [
+   {
+    "en": "The chairman will give a speech at the conference.",
+    "zh": "主席將在大會上發表演說。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He was elected chairman of the board.",
+    "zh": "他被選為董事會主席。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "chopsticks": {
+  "meaning": "筷子",
+  "phon": "/ˈtʃɑːpstɪks/",
+  "ex": [
+   {
+    "en": "We use chopsticks to eat noodles.",
+    "zh": "我們用筷子吃麵。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She picked up the sushi with chopsticks.",
+    "zh": "她用筷子夾起壽司。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "chopstick": {
+  "meaning": "筷子（單根）",
+  "phon": "/ˈtʃɑːpstɪk/",
+  "ex": [
+   {
+    "en": "I dropped a chopstick on the floor.",
+    "zh": "我把一根筷子掉到地板上了。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Can you hand me that chopstick?",
+    "zh": "你可以把那根筷子遞給我嗎？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "comics": {
+  "meaning": "漫畫；連環漫畫",
+  "phon": "/ˈkɑːmɪks/",
+  "ex": [
+   {
+    "en": "I like to read comics in my free time.",
+    "zh": "我喜歡在空閒時間看漫畫。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He collects old superhero comics.",
+    "zh": "他收集舊的超級英雄漫畫。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "comic": {
+  "meaning": "漫畫；喜劇的；滑稽的",
+  "phon": "/ˈkɑːmɪk/",
+  "ex": [
+   {
+    "en": "The comedian told a series of comic anecdotes.",
+    "zh": "這位喜劇演員講了一系列滑稽的軼事。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n./adj.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "congratulations": {
+  "meaning": "恭喜；祝賀",
+  "phon": "/kənˌɡrætʃʊˈleɪʃənz/",
+  "ex": [
+   {
+    "en": "Congratulations on your new job!",
+    "zh": "恭喜你找到新工作！",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please send her my congratulations.",
+    "zh": "請代我向她致上祝賀。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "expr.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "congratulation": {
+  "meaning": "祝賀；恭喜（常用複數）",
+  "phon": "/kənˌɡrætʃəˈleɪʃən/",
+  "ex": [
+   {
+    "en": "Congratulations on your new job!",
+    "zh": "恭喜你找到新工作！",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please accept my congratulations.",
+    "zh": "請接受我的祝賀。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "congressman": {
+  "meaning": "國會議員",
+  "phon": "/ˈkɑːŋɡrəsmən/",
+  "ex": [
+   {
+    "en": "The congressman voted against the new tax bill.",
+    "zh": "該國會議員投票反對新稅法案。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our company met with a congressman to discuss industry regulations.",
+    "zh": "我們公司與一位國會議員會面，討論行業法規。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "disagree": {
+  "meaning": "不同意；意見不合",
+  "phon": "/ˌdɪs.əˈɡriː/",
+  "ex": [
+   {
+    "en": "The two scientists disagree on the interpretation of the data.",
+    "zh": "兩位科學家對於數據的解讀意見不合。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "disagreement": {
+  "meaning": "意見不合；分歧；爭執",
+  "phon": "/ˌdɪsəˈɡriːmənt/",
+  "ex": [
+   {
+    "en": "There was a brief disagreement over the best course of action.",
+    "zh": "對於最佳行動方案，出現了短暫的意見不合。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "december": {
+  "meaning": "十二月",
+  "phon": "/dɪˈsɛmbɚ/",
+  "ex": [
+   {
+    "en": "Our class decorated a Christmas tree in December.",
+    "zh": "我們班在十二月布置了聖誕樹。",
+    "src": "tomaru"
+   },
+   {
+    "en": "It gets quite cold in northern Taiwan in December.",
+    "zh": "十二月台灣北部會變得相當冷。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "disappoint": {
+  "meaning": "使失望；辜負（期望）",
+  "phon": "/ˌdɪs.əˈpɔɪnt/",
+  "ex": [
+   {
+    "en": "The team's performance failed to disappoint their loyal fans.",
+    "zh": "這支隊伍的表現沒有讓他們忠實的粉絲失望。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "disappointment": {
+  "meaning": "失望；掃興；令人失望的人或事",
+  "phon": "/ˌdɪsəˈpɔɪntmənt/",
+  "ex": [
+   {
+    "en": "Despite the initial excitement, the project ended in disappointment.",
+    "zh": "儘管最初很興奮，這個項目最終還是令人失望。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "embarrass": {
+  "meaning": "使尷尬；使難堪",
+  "phon": "/ɪmˈbærəs/",
+  "ex": [
+   {
+    "en": "His public apology did not seem to embarrass the celebrity.",
+    "zh": "他的公開道歉似乎沒有讓這位名人感到尷尬。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "embarrassment": {
+  "meaning": "尷尬；難堪；羞愧",
+  "phon": "/ɪmˈbærəsmənt/",
+  "ex": [
+   {
+    "en": "He felt a deep sense of embarrassment when he forgot her name.",
+    "zh": "當他忘記她的名字時，他感到深深的尷尬。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "employment": {
+  "meaning": "就業；僱用；工作",
+  "phon": "/ɪmˈplɔɪmənt/",
+  "ex": [
+   {
+    "en": "The company offers full-time employment opportunities.",
+    "zh": "該公司提供全職就業機會。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "endorse": {
+  "meaning": "認可；贊同；背書；代言",
+  "phon": "/ɪnˈdɔːrs/",
+  "ex": [
+   {
+    "en": "The committee decided to endorse the new proposal after careful review.",
+    "zh": "委員會在仔細審查後決定贊同這項新提案。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "endorsement": {
+  "meaning": "支持；背書；代言",
+  "phon": "/ɪnˈdɔːrsmənt/",
+  "ex": [
+   {
+    "en": "The project received the manager's endorsement.",
+    "zh": "該項目獲得了經理的認可。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The new bike lane received strong endorsement from local residents.",
+    "zh": "新的自行車道獲得當地居民的大力支持。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enforce": {
+  "meaning": "執行；實施；強制",
+  "phon": "/ɪnˈfɔrs/",
+  "ex": [
+   {
+    "en": "The government must enforce the new regulations to protect the environment.",
+    "zh": "政府必須強制運行新規定以保護環境。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "discouragement": {
+  "meaning": "氣餒；沮喪；勸阻",
+  "phon": "/dɪsˈkɜːrɪdʒmənt/",
+  "ex": [
+   {
+    "en": "Despite repeated discouragement, she continued her research.",
+    "zh": "儘管屢遭勸阻，她仍繼續她的研究。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The teacher's constant discouragement affected the student's confidence.",
+    "zh": "老師持續的沮喪影響了學生的自信心。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enforcement": {
+  "meaning": "執行；實施；強制",
+  "phon": "/ɪnˈfɔːrs mənt/",
+  "ex": [
+   {
+    "en": "The strict enforcement of traffic laws has reduced accidents.",
+    "zh": "嚴格運行交通法規減少了事故。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "downwards": {
+  "meaning": "向下",
+  "phon": "/ˈdaʊnwərdz/",
+  "ex": [
+   {
+    "en": "The price of the stock is moving downwards.",
+    "zh": "股票價格正在向下移動。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He looked downwards at the ground.",
+    "zh": "他向下看著地面。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "earrings": {
+  "meaning": "耳環",
+  "phon": "/ˈɪrɪŋz/",
+  "ex": [
+   {
+    "en": "She wore beautiful gold earrings to the party.",
+    "zh": "她戴著漂亮的金耳環去參加派對。",
+    "src": "tomaru"
+   },
+   {
+    "en": "These earrings are a gift from my grandmother.",
+    "zh": "這對耳環是我祖母送的禮物。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "earring": {
+  "meaning": "耳環",
+  "phon": "/ˈɪrɪŋ/",
+  "ex": [
+   {
+    "en": "She lost one earring and couldn't find it.",
+    "zh": "她弄丟了一隻耳環，找不到。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He bought a single earring for his pierced ear.",
+    "zh": "他為他穿洞的耳朵買了一隻耳環。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eight": {
+  "meaning": "八；八個",
+  "phon": "/eɪt/",
+  "ex": [
+   {
+    "en": "Our school day has eight class periods.",
+    "zh": "我們學校一天有八節課。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I have to be at school by eight every morning.",
+    "zh": "我每天早上八點前要到學校。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eighteen": {
+  "meaning": "十八",
+  "phon": "/ˌeɪˈtin/",
+  "ex": [
+   {
+    "en": "In Taiwan, you can get a driver's license at eighteen.",
+    "zh": "在台灣，十八歲就可以考汽車駕照。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My sister turned eighteen last month.",
+    "zh": "我姊姊上個月滿十八歲。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eighteenth": {
+  "meaning": "第十八",
+  "phon": "/ˌeɪˈtinθ/",
+  "ex": [
+   {
+    "en": "My cousin is having a big party for her eighteenth birthday.",
+    "zh": "我表姊要為十八歲生日辦一場大派對。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The story is set in eighteenth-century England.",
+    "zh": "這個故事的背景在十八世紀的英國。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eighth": {
+  "meaning": "第八；八分之一",
+  "phon": "/eɪtθ/",
+  "ex": [
+   {
+    "en": "Our classroom is on the eighth floor.",
+    "zh": "我們教室在八樓。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He finished eighth in the school marathon.",
+    "zh": "他在學校馬拉松跑了第八名。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eightieth": {
+  "meaning": "第八十",
+  "phon": "/ˈeɪtiəθ/",
+  "ex": [
+   {
+    "en": "My grandfather celebrated his eightieth birthday last weekend.",
+    "zh": "我爺爺上週末慶祝八十歲生日。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our school will celebrate its eightieth anniversary next year.",
+    "zh": "我們學校明年將慶祝創校八十週年。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eighty": {
+  "meaning": "八十",
+  "phon": "/ˈeɪti/",
+  "ex": [
+   {
+    "en": "My grandmother is eighty years old but still rides a bike.",
+    "zh": "我奶奶八十歲了，還是會騎腳踏車。",
+    "src": "tomaru"
+   },
+   {
+    "en": "About eighty students joined the beach cleanup.",
+    "zh": "大約八十名學生參加了淨灘活動。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eleven": {
+  "meaning": "十一",
+  "phon": "/ɪˈlɛvən/",
+  "ex": [
+   {
+    "en": "My little brother is eleven years old.",
+    "zh": "我弟弟十一歲。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I usually go to bed at eleven on school nights.",
+    "zh": "隔天要上學的晚上，我通常十一點睡覺。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "eleventh": {
+  "meaning": "第十一",
+  "phon": "/ɪˈlɛvənθ/",
+  "ex": [
+   {
+    "en": "My brother is in the eleventh grade this year.",
+    "zh": "我哥哥今年讀高二（十一年級）。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She lives on the eleventh floor of that building.",
+    "zh": "她住在那棟大樓的十一樓。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "engage": {
+  "meaning": "參與；從事；吸引；聘僱",
+  "phon": "/ɪnˈɡeɪdʒ/",
+  "ex": [
+   {
+    "en": "The company is looking for ways to engage its customers.",
+    "zh": "該公司正在尋找吸引客戶的方法。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "engagement": {
+  "meaning": "訂婚；參與；約定；交戰",
+  "phon": "/ɪnˈɡeɪdʒmənt/",
+  "ex": [
+   {
+    "en": "Their engagement was announced last week.",
+    "zh": "他們的訂婚消息上週公佈了。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The professor encouraged student engagement in class discussions.",
+    "zh": "教授鼓勵學生參與課堂討論。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enhance": {
+  "meaning": "提高；加強；增進",
+  "phon": "/ɪnˈhæns/",
+  "ex": [
+   {
+    "en": "The new software will enhance the performance of the computer.",
+    "zh": "這款新軟件將能提升電腦的性能。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "employ": {
+  "meaning": "雇用；使用",
+  "phon": "/ɪmˈplɔɪ/",
+  "ex": [
+   {
+    "en": "The company decided to employ more staff for the new project.",
+    "zh": "公司決定為新專案雇用更多員工。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We should employ a different strategy to solve this problem.",
+    "zh": "我們應該使用不同的策略來解決這個問題。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enhancement": {
+  "meaning": "增強；提高；改善",
+  "phon": "/ɪnˈhænsmənt/",
+  "ex": [
+   {
+    "en": "The software update includes several performance enhancements.",
+    "zh": "該軟件更新包含多項性能增強。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enjoy": {
+  "meaning": "享受；喜愛；欣賞；享有",
+  "phon": "/ɪnˈdʒɔɪ/",
+  "ex": [
+   {
+    "en": "Students can enjoy a wide range of extracurricular activities.",
+    "zh": "學生們可以享受各種課外活動。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "enjoyment": {
+  "meaning": "享受；樂趣；欣賞",
+  "phon": "/ɪnˈdʒɔɪmənt/",
+  "ex": [
+   {
+    "en": "Reading a good book is a source of great enjoyment for her.",
+    "zh": "閱讀一本好書是她獲得巨大樂趣的來源。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "enlarge": {
+  "meaning": "擴大；放大",
+  "phon": "/ɪnˈlɑːrdʒ/",
+  "ex": [
+   {
+    "en": "The photographer decided to enlarge the portrait for the client.",
+    "zh": "攝影師決定為客戶放大這幅肖像照。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "enlargement": {
+  "meaning": "擴大；放大；增大",
+  "phon": "/ɪnˈlɑːrdʒmənt/",
+  "ex": [
+   {
+    "en": "The enlargement of the photograph revealed new details.",
+    "zh": "照片的放大揭示了新的細節。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The company plans the enlargement of its production facilities.",
+    "zh": "公司計劃擴大其生產設施。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enlighten": {
+  "meaning": "啟迪；教導；開導",
+  "phon": "/ɪnˈlaɪtn/",
+  "ex": [
+   {
+    "en": "The professor's lecture aimed to enlighten students about the complexities of the subject.",
+    "zh": "教授的講座旨在啟迪學生了解該主題的複雜性。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enlightenment": {
+  "meaning": "啟發；啟蒙；啟蒙運動；（佛教）開悟",
+  "phon": "/ɪnˈlaɪ.tən.mənt/",
+  "ex": [
+   {
+    "en": "The Renaissance period marked a significant era of cultural and intellectual enlightenment in Europe.",
+    "zh": "文藝復興時期標誌著歐洲文化和知識的重大啟蒙時代。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enrich": {
+  "meaning": "使豐富；充實；使富裕；使肥沃",
+  "phon": "/ɪnˈrɪtʃ/",
+  "ex": [
+   {
+    "en": "The program aims to enrich the lives of disadvantaged children.",
+    "zh": "該計劃旨在充實弱勢兒童的生活。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enrichment": {
+  "meaning": "豐富；充實；提升",
+  "phon": "/ɪnˈrɪtʃmənt/",
+  "ex": [
+   {
+    "en": "The museum offers educational programs for the cultural enrichment of visitors.",
+    "zh": "博物館提供教育課程，以豐富參觀者的文化體驗。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enroll": {
+  "meaning": "登記；註冊；招收",
+  "phon": "/ɪnˈroʊl/",
+  "ex": [
+   {
+    "en": "Students can enroll in the new course starting next semester.",
+    "zh": "學生可以在下學期開始時註冊新課程。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "enrollment": {
+  "meaning": "註冊；入學；註冊人數",
+  "phon": "/ɪnˈroʊlmənt/",
+  "ex": [
+   {
+    "en": "The university announced a record enrollment for the upcoming academic year.",
+    "zh": "大學宣佈本學年註冊人數創紀錄。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "entertain": {
+  "meaning": "娛樂；款待；招待；考慮（想法）",
+  "phon": "/ˌɛntərˈteɪn/",
+  "ex": [
+   {
+    "en": "The university often hosts events to entertain students and faculty.",
+    "zh": "大學經常舉辦活動來娛樂學生和教職員工。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "entertainment": {
+  "meaning": "娛樂；款待；娛樂活動；表演",
+  "phon": "/ˌɛntərˈteɪnmənt/",
+  "ex": [
+   {
+    "en": "The festival offers a variety of entertainment options.",
+    "zh": "這個節日提供了各種娛樂選擇。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "equip": {
+  "meaning": "裝備；配備",
+  "phon": "/ɪˈkwɪp/",
+  "ex": [
+   {
+    "en": "The rescue team was equipped with the latest technology.",
+    "zh": "救援隊配備了最新技術。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "equipment": {
+  "meaning": "設備；器材；裝備",
+  "phon": "/ɪˈkwɪpmənt/",
+  "ex": [
+   {
+    "en": "The laboratory is equipped with the latest scientific equipment.",
+    "zh": "實驗室配備了最新的科學設備。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "establishment": {
+  "meaning": "機構；企業；創建；設立",
+  "phon": "/ɪˈstæblɪʃmənt/",
+  "ex": [
+   {
+    "en": "The new research establishment aims to foster collaboration between universities and industry.",
+    "zh": "這個新的研究機構旨在促進大學與產業之間的合作。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "excite": {
+  "meaning": "使興奮；使激動；刺激",
+  "phon": "/ɪkˈsaɪt/",
+  "ex": [
+   {
+    "en": "The news of the victory excited the fans.",
+    "zh": "勝利的消息讓粉絲們興奮不已。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "excitement": {
+  "meaning": "興奮；激動；刺激",
+  "phon": "/ɪkˈsaɪtmənt/",
+  "ex": [
+   {
+    "en": "There was great excitement in the air.",
+    "zh": "空氣中瀰漫著興奮的氣氛。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "fulfill": {
+  "meaning": "履行；滿足；完成；實現",
+  "phon": "/fʊlˈfɪl/",
+  "ex": [
+   {
+    "en": "The company aims to fulfill the customer's needs.",
+    "zh": "該公司旨在滿足客戶的需求。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "fulfillment": {
+  "meaning": "實現；履行；成就感；滿足",
+  "phon": "/fʊlˈfɪlmənt/",
+  "ex": [
+   {
+    "en": "The warehouse handles order fulfillment for the entire region.",
+    "zh": "該倉庫負責整個區域的訂單履行。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Job fulfillment often comes from meaningful work.",
+    "zh": "工作成就感通常來自於有意義的工作。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "hippo": {
+  "meaning": "河馬",
+  "phon": "/ˈhɪpoʊ/",
+  "ex": [
+   {
+    "en": "A hippo can stay under water for several minutes.",
+    "zh": "河馬可以在水下待好幾分鐘。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The children saw a hippo at the zoo.",
+    "zh": "孩子們在動物園看到一隻河馬。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "humankind": {
+  "meaning": "人類",
+  "phon": "/ˌhjuːmənˈkaɪnd/",
+  "ex": [
+   {
+    "en": "Climate change is a serious challenge for humankind.",
+    "zh": "氣候變遷是人類面臨的嚴重挑戰。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The discovery was important for all humankind.",
+    "zh": "這項發現對全人類都很重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "imprison": {
+  "meaning": "監禁；囚禁",
+  "phon": "/ɪmˈprɪz.ən/",
+  "ex": [],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru",
+  "note": "Tomaru example uses imprisonment, not imprison, so no cloze-passing sentence yet"
+ },
+ "imprisonment": {
+  "meaning": "監禁；囚禁",
+  "phon": "/ɪmˈprɪzənmənt/",
+  "ex": [
+   {
+    "en": "The sentence included a long period of imprisonment.",
+    "zh": "判決包括長期的監禁。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "improve": {
+  "meaning": "改進；改善；提高",
+  "phon": "/ɪmˈpruːv/",
+  "ex": [
+   {
+    "en": "We need to improve the efficiency of our production process.",
+    "zh": "我們需要提高生產流程的效率。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "improvement": {
+  "meaning": "改進；改善；進步",
+  "phon": "/ɪmˈpruːvmənt/",
+  "ex": [
+   {
+    "en": "There has been a significant improvement in the patient's condition.",
+    "zh": "病人的情況有了顯著的改善。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "invest": {
+  "meaning": "投資；投入",
+  "phon": "/ɪnˈvɛst/",
+  "ex": [
+   {
+    "en": "The company decided to invest more in research and development.",
+    "zh": "公司決定增加對研發的投資。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "investment": {
+  "meaning": "投資；投資額；投資項目",
+  "phon": "/ɪnˈvɛstmənt/",
+  "ex": [
+   {
+    "en": "Real estate is often considered a safe investment.",
+    "zh": "房地產常被認為是穩健的投資。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "involve": {
+  "meaning": "包含；涉及；使參與",
+  "phon": "/ɪnˈvɑːlv/",
+  "ex": [
+   {
+    "en": "The project will involve a lot of research and data analysis.",
+    "zh": "這個項目將涉及大量的研究和數據分析。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "involvement": {
+  "meaning": "參與；投入；牽連",
+  "phon": "/ɪnˈvɑːlvmənt/",
+  "ex": [
+   {
+    "en": "Her involvement in the community project was highly appreciated.",
+    "zh": "她對社區項目的參與深受讚賞。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "judgement": {
+  "meaning": "判斷；判決；意見",
+  "phon": "/ˈdʒʌdʒmənt/",
+  "ex": [
+   {
+    "en": "It's difficult to make a sound judgement without all the facts.",
+    "zh": "在沒有掌握所有事實的情況下，很難做出明智的判斷。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "management": {
+  "meaning": "管理；經營；管理層",
+  "phon": "/ˈmænɪdʒmənt/",
+  "ex": [
+   {
+    "en": "Effective management is crucial for the success of any organization.",
+    "zh": "有效的管理對於任何組織的成功都至關重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "measure": {
+  "meaning": "測量；衡量；措施；標準",
+  "phon": "/ˈmeʒ.ər/",
+  "ex": [
+   {
+    "en": "Scientists are trying to measure the depth of the ocean.",
+    "zh": "科學家們正試圖測量海洋的深度。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v./n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "measurement": {
+  "meaning": "測量；測量值；尺寸",
+  "phon": "/ˈmeʒ.ər.mənt/",
+  "ex": [
+   {
+    "en": "The precise measurement of the sample is crucial for the experiment.",
+    "zh": "樣品的精確測量對實驗至關重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "move": {
+  "meaning": "移動；搬家；感動；行動",
+  "phon": "/muːv/",
+  "ex": [
+   {
+    "en": "Can you move this box for me?",
+    "zh": "你能幫我移動這個箱子嗎？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v./n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "movement": {
+  "meaning": "移動；動作；（社會）運動；樂章",
+  "phon": "/ˈmuːvmənt/",
+  "ex": [
+   {
+    "en": "The sudden movement caught his eye.",
+    "zh": "那個突然的移動引起了他的注意。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "establish": {
+  "meaning": "建立；設立",
+  "phon": "/ɪˈstæblɪʃ/",
+  "ex": [
+   {
+    "en": "The company was established in 1995.",
+    "zh": "這家公司成立於1995年。",
+    "src": "tomaru"
+   },
+   {
+    "en": "They plan to establish a new school in the area.",
+    "zh": "他們計劃在該地區建立一所新學校。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "ethics": {
+  "meaning": "倫理；道德規範",
+  "phon": "/ˈɛθɪks/",
+  "ex": [
+   {
+    "en": "The company has a strict code of ethics.",
+    "zh": "這家公司有嚴格的道德規範。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Business ethics are important for long-term success.",
+    "zh": "商業道德對長期成功很重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "ethic": {
+  "meaning": "道德準則；倫理；道德觀",
+  "phon": "/ˈɛθɪk/",
+  "ex": [
+   {
+    "en": "The company has a strong work ethic.",
+    "zh": "這家公司有著強烈的職業道德。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "everyone": {
+  "meaning": "每個人",
+  "phon": "/ˈɛv.ri.wʌn/",
+  "ex": [
+   {
+    "en": "Everyone in the office received a bonus this year.",
+    "zh": "辦公室裡的每個人今年都收到了獎金。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Everyone in my family enjoys watching baseball games together.",
+    "zh": "我家每個人都喜歡一起看棒球比賽。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "everybody": {
+  "meaning": "每個人；大家",
+  "phon": "/ˈɛvribɑːdi/",
+  "ex": [
+   {
+    "en": "Everybody in the office received a bonus this year.",
+    "zh": "辦公室裡的每個人今年都收到了獎金。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Everybody in my family gathers for dinner on New Year's Eve.",
+    "zh": "除夕夜我們全家每個人都會聚在一起吃團圓飯。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "nourish": {
+  "meaning": "滋養；養育；培養；懷有",
+  "phon": "/ˈnɜːrɪʃ/",
+  "ex": [
+   {
+    "en": "A balanced diet is essential to nourish the body.",
+    "zh": "均衡的飲食對滋養身體至關重要。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "february": {
+  "meaning": "二月",
+  "phon": "/ˈfɛbjuˌɛri/",
+  "ex": [
+   {
+    "en": "Winter vacation in Taiwan usually ends in February.",
+    "zh": "台灣的寒假通常在二月結束。",
+    "src": "tomaru"
+   },
+   {
+    "en": "February is the shortest month of the year.",
+    "zh": "二月是一年中最短的月份。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fifteen": {
+  "meaning": "十五",
+  "phon": "/ˌfɪfˈtin/",
+  "ex": [
+   {
+    "en": "The school bus will arrive in fifteen minutes.",
+    "zh": "校車十五分鐘後會到。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Fifteen students signed up for the speech contest.",
+    "zh": "有十五名學生報名演講比賽。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fifteenth": {
+  "meaning": "第十五",
+  "phon": "/ˌfɪfˈtinθ/",
+  "ex": [
+   {
+    "en": "The Lantern Festival falls on the fifteenth day of the first lunar month.",
+    "zh": "元宵節在農曆正月十五。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My best friend's fifteenth birthday is next Friday.",
+    "zh": "我最好的朋友下週五過十五歲生日。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fifth": {
+  "meaning": "第五；五分之一",
+  "phon": "/fɪfθ/",
+  "ex": [
+   {
+    "en": "Our team came in fifth in the relay race.",
+    "zh": "我們隊在大隊接力得到第五名。",
+    "src": "tomaru"
+   },
+   {
+    "en": "About one fifth of the students walk to school.",
+    "zh": "大約五分之一的學生走路上學。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fiftieth": {
+  "meaning": "第五十",
+  "phon": "/ˈfɪftiəθ/",
+  "ex": [
+   {
+    "en": "We celebrated my grandparents' fiftieth wedding anniversary.",
+    "zh": "我們慶祝了爺爺奶奶的結婚五十週年。",
+    "src": "tomaru"
+   },
+   {
+    "en": "This is the fiftieth time I've asked you to clean your room!",
+    "zh": "這是我第五十次叫你整理房間了！",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fifty": {
+  "meaning": "五十",
+  "phon": "/ˈfɪfti/",
+  "ex": [
+   {
+    "en": "This cup of bubble tea costs fifty dollars.",
+    "zh": "這杯珍珠奶茶五十元。",
+    "src": "tomaru"
+   },
+   {
+    "en": "There are fifty students in the school orchestra.",
+    "zh": "學校管弦樂團有五十名學生。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "five": {
+  "meaning": "五；五個",
+  "phon": "/faɪv/",
+  "ex": [
+   {
+    "en": "It takes five minutes to walk to the MRT station.",
+    "zh": "走到捷運站要五分鐘。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I have five classes on Wednesday.",
+    "zh": "我星期三有五節課。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fortieth": {
+  "meaning": "第四十",
+  "phon": "/ˈfɔrtiəθ/",
+  "ex": [
+   {
+    "en": "My father had a surprise party for his fortieth birthday.",
+    "zh": "我爸爸四十歲生日時有一場驚喜派對。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The school band played at the town's fortieth anniversary celebration.",
+    "zh": "學校樂隊在鎮上的四十週年慶祝會上演奏。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "forty": {
+  "meaning": "四十",
+  "phon": "/ˈfɔrti/",
+  "ex": [
+   {
+    "en": "There are about forty students in my class.",
+    "zh": "我們班大約有四十個學生。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The English quiz lasts forty minutes.",
+    "zh": "英文小考考四十分鐘。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "four": {
+  "meaning": "四；四個",
+  "phon": "/fɔr/",
+  "ex": [
+   {
+    "en": "School finishes at four in the afternoon.",
+    "zh": "學校下午四點放學。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I have four close friends in my class.",
+    "zh": "我在班上有四個好朋友。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fourteen": {
+  "meaning": "十四",
+  "phon": "/ˌfɔrˈtin/",
+  "ex": [
+   {
+    "en": "My cousin is fourteen and goes to junior high school.",
+    "zh": "我表弟十四歲，讀國中。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our science textbook has fourteen chapters.",
+    "zh": "我們的自然課本有十四章。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fourteenth": {
+  "meaning": "第十四",
+  "phon": "/ˌfɔrˈtinθ/",
+  "ex": [
+   {
+    "en": "Valentine's Day is on the fourteenth of February.",
+    "zh": "情人節在二月十四日。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He finished fourteenth out of fifty runners.",
+    "zh": "他在五十名跑者中跑第十四名。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "fourth": {
+  "meaning": "第四；四分之一",
+  "phon": "/fɔrθ/",
+  "ex": [
+   {
+    "en": "Our classroom is on the fourth floor.",
+    "zh": "我們教室在四樓。",
+    "src": "tomaru"
+   },
+   {
+    "en": "About a fourth of my classmates take the bus to school.",
+    "zh": "我班上大約四分之一的同學搭公車上學。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "pavement": {
+  "meaning": "人行道；鋪砌的地面",
+  "phon": "/ˈpeɪv.mənt/",
+  "ex": [
+   {
+    "en": "The children were playing on the pavement when the car suddenly appeared.",
+    "zh": "當汽車突然出現時，孩子們正在人行道上玩耍。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "pay": {
+  "meaning": "支付；薪水；給予（注意）；有好處",
+  "phon": "/peɪ/",
+  "ex": [
+   {
+    "en": "You have to pay for the goods before they are shipped.",
+    "zh": "在貨物發貨前，你必須付款。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v./n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "gloves": {
+  "meaning": "手套",
+  "phon": "/ɡlʌvz/",
+  "ex": [
+   {
+    "en": "She put on her gloves before going outside in the cold.",
+    "zh": "她在寒冷的天氣出門前戴上了手套。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I need to buy a new pair of gloves for winter.",
+    "zh": "我需要為冬天買一雙新手套。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "glove": {
+  "meaning": "手套",
+  "phon": "/ɡlʌv/",
+  "ex": [
+   {
+    "en": "Please wear gloves when handling the chemicals.",
+    "zh": "處理化學品時請戴手套。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He put on his gloves before going outside in the cold.",
+    "zh": "他在寒冷的天氣外出前戴上了手套。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "greetings": {
+  "meaning": "問候；祝賀；致意",
+  "phon": "/ˈɡriːtɪŋz/",
+  "ex": [
+   {
+    "en": "Please send my greetings to your family.",
+    "zh": "請代我向你的家人問候。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We exchanged greetings when we met at the party.",
+    "zh": "我們在派對上見面時互相打了招呼。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "greeting": {
+  "meaning": "問候；打招呼",
+  "phon": "/ˈɡriːtɪŋ/",
+  "ex": [
+   {
+    "en": "He gave me a friendly greeting when I arrived.",
+    "zh": "我到達時，他給了我一個友好的問候。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A simple greeting can make someone's day.",
+    "zh": "一個簡單的問候可以讓人心情愉快。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "harass": {
+  "meaning": "騷擾",
+  "phon": "/həˈræs/",
+  "ex": [
+   {
+    "en": "The manager was accused of harassing his employees.",
+    "zh": "該經理被指控騷擾他的員工。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She felt harassed by the constant phone calls.",
+    "zh": "她因不斷的電話來電而感到被騷擾。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "harassment": {
+  "meaning": "騷擾",
+  "phon": "/həˈræsmənt/",
+  "ex": [
+   {
+    "en": "Sexual harassment is illegal in the workplace.",
+    "zh": "性騷擾在工作場所是非法的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The company has a strict policy against harassment.",
+    "zh": "該公司有嚴格的禁止騷擾政策。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "he": {
+  "meaning": "他",
+  "phon": "/hiː/",
+  "ex": [
+   {
+    "en": "He is the new manager of the sales department.",
+    "zh": "他是銷售部門的新經理。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He walks to school with his best friend every morning.",
+    "zh": "他每天早上和他最好的朋友一起走路上學。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "him": {
+  "meaning": "他",
+  "phon": "/hɪm/",
+  "ex": [
+   {
+    "en": "I saw him at the library yesterday.",
+    "zh": "我昨天在圖書館看見了他。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "his": {
+  "meaning": "他的",
+  "phon": "/hɪz/",
+  "ex": [
+   {
+    "en": "This is his book.",
+    "zh": "這是他的書。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "himself": {
+  "meaning": "他自己",
+  "phon": "/hɪmˈsɛlf/",
+  "ex": [
+   {
+    "en": "He fixed the computer himself.",
+    "zh": "他自己修好了電腦。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The manager himself approved the budget.",
+    "zh": "經理親自批准了預算。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "headphones": {
+  "meaning": "耳機",
+  "phon": "/ˈhɛdˌfoʊnz/",
+  "ex": [
+   {
+    "en": "I put on my headphones to listen to music.",
+    "zh": "我戴上耳機聽音樂。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She bought a new pair of wireless headphones.",
+    "zh": "她買了一副新的無線耳機。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "hippopotamus": {
+  "meaning": "河馬",
+  "phon": "/ˌhɪpəˈpɑːtəməs/",
+  "ex": [
+   {
+    "en": "The hippopotamus is a large, semi-aquatic mammal native to sub-Saharan Africa.",
+    "zh": "河馬是一種原產於撒哈拉以南非洲的大型半水生哺乳動物。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "hundredth": {
+  "meaning": "第一百；百分之一",
+  "phon": "/ˈhʌndrədθ/",
+  "ex": [
+   {
+    "en": "Our school celebrated its hundredth anniversary last year.",
+    "zh": "我們學校去年慶祝創校一百週年。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She won the race by a hundredth of a second.",
+    "zh": "她以百分之一秒的差距贏得比賽。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "i": {
+  "meaning": "我",
+  "phon": "/aɪ/",
+  "ex": [
+   {
+    "en": "I will attend the meeting tomorrow.",
+    "zh": "我明天會參加會議。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I need to finish this report by Friday.",
+    "zh": "我需要在星期五之前完成這份報告。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "me": {
+  "meaning": "我",
+  "phon": "/miː/",
+  "ex": [
+   {
+    "en": "She gave the book to me.",
+    "zh": "她把書給了我。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "my": {
+  "meaning": "我的",
+  "phon": "/maɪ/",
+  "ex": [
+   {
+    "en": "This is my favorite book.",
+    "zh": "這是我的最愛的一本書。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "myself": {
+  "meaning": "我自己",
+  "phon": "/maɪˈsɛlf/",
+  "ex": [
+   {
+    "en": "I will handle the matter myself.",
+    "zh": "我會親自處理這件事。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I taught myself how to use the software.",
+    "zh": "我自學了如何使用這個軟體。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "postponement": {
+  "meaning": "延期；延後",
+  "phon": "/poʊˈspoʊnmənt/",
+  "ex": [
+   {
+    "en": "The postponement of the meeting surprised everyone.",
+    "zh": "會議延期讓大家都很意外。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Heavy rain led to the postponement of the game.",
+    "zh": "大雨導致比賽延期。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "punish": {
+  "meaning": "懲罰",
+  "phon": "/ˈpʌnɪʃ/",
+  "ex": [
+   {
+    "en": "The teacher decided to punish the students for their misbehavior.",
+    "zh": "老師決定懲罰那些行為不端的學生。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "punishment": {
+  "meaning": "懲罰；處罰",
+  "phon": "/ˈpʌnɪʃmənt/",
+  "ex": [
+   {
+    "en": "The severity of the punishment depends on the crime.",
+    "zh": "懲罰的嚴重程度取決於罪行。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "refine": {
+  "meaning": "精煉；提煉；改進；完善",
+  "phon": "/rɪˈfaɪn/",
+  "ex": [
+   {
+    "en": "The company is trying to refine its marketing strategy.",
+    "zh": "公司正試圖改進其行銷策略。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "it": {
+  "meaning": "它；這；那",
+  "phon": "/ɪt/",
+  "ex": [
+   {
+    "en": "It is important to finish the report on time.",
+    "zh": "準時完成報告很重要。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I found it difficult to understand the instructions.",
+    "zh": "我發現理解這些說明很困難。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "its": {
+  "meaning": "它的",
+  "phon": "/ɪts/",
+  "ex": [
+   {
+    "en": "The dog wagged its tail.",
+    "zh": "狗搖著牠的尾巴。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "itself": {
+  "meaning": "它自己",
+  "phon": "/ɪtˈsɛlf/",
+  "ex": [
+   {
+    "en": "The problem itself is not difficult.",
+    "zh": "問題本身並不困難。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The machine turns itself off automatically.",
+    "zh": "機器會自動關閉。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "january": {
+  "meaning": "一月",
+  "phon": "/ˈdʒænjuˌɛri/",
+  "ex": [
+   {
+    "en": "The college entrance exam is held in January.",
+    "zh": "學測在一月舉行。",
+    "src": "tomaru"
+   },
+   {
+    "en": "It sometimes snows on the high mountains in January.",
+    "zh": "一月高山上有時會下雪。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "judgment": {
+  "meaning": "判斷；判決；判斷力",
+  "phon": "/ˈdʒʌdʒmənt/",
+  "ex": [
+   {
+    "en": "The court will announce its judgment tomorrow.",
+    "zh": "法院將在明天宣布其判決。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Use your best judgment in this situation.",
+    "zh": "在這種情況下運用你最好的判斷力。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "july": {
+  "meaning": "七月",
+  "phon": "/dʒʊˈlaɪ/",
+  "ex": [
+   {
+    "en": "Summer vacation starts in early July.",
+    "zh": "暑假在七月初開始。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The weather in Taiwan is extremely hot in July.",
+    "zh": "台灣七月的天氣非常炎熱。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "june": {
+  "meaning": "六月",
+  "phon": "/dʒun/",
+  "ex": [
+   {
+    "en": "Our graduation ceremony will be held in June.",
+    "zh": "我們的畢業典禮將在六月舉行。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The Dragon Boat Festival often falls in June.",
+    "zh": "端午節常落在六月。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "madam": {
+  "meaning": "女士；夫人",
+  "phon": "/ˈmæd.əm/",
+  "ex": [
+   {
+    "en": "Good morning, madam. How can I help you?",
+    "zh": "早安，女士。我能為您效勞嗎？",
+    "src": "tomaru"
+   },
+   {
+    "en": "Madam, your table is ready now.",
+    "zh": "女士，您的座位現在準備好了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ma'am": {
+  "meaning": "女士；夫人",
+  "phon": "/mæm/",
+  "ex": [
+   {
+    "en": "Yes, ma'am, I'll do it right away.",
+    "zh": "是的，女士，我馬上做。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Excuse me, ma'am, you dropped your wallet.",
+    "zh": "不好意思，女士，您的錢包掉了。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "manage": {
+  "meaning": "管理；經營；設法做到",
+  "phon": "/ˈmænɪdʒ/",
+  "ex": [
+   {
+    "en": "She needs to manage her time more effectively.",
+    "zh": "她需要更有效地管理她的時間。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He managed to finish the project on time.",
+    "zh": "他設法按時完成了這個專案。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "resentment": {
+  "meaning": "憤怒；怨恨；不滿",
+  "phon": "/rɪˈzɛntmənt/",
+  "ex": [
+   {
+    "en": "He felt a deep resentment towards his former employer.",
+    "zh": "他對前僱主感到深深的怨恨。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "mankind": {
+  "meaning": "人類",
+  "phon": "/mænˈkaɪnd/",
+  "ex": [
+   {
+    "en": "Pollution is a serious threat to all mankind.",
+    "zh": "污染是全人類面臨的嚴重威脅。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The invention of the wheel changed the course of mankind.",
+    "zh": "輪子的發明改變了人類的進程。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "retirement": {
+  "meaning": "退休；退隱",
+  "phon": "/rɪˈtaɪərmənt/",
+  "ex": [
+   {
+    "en": "Many people look forward to a peaceful retirement.",
+    "zh": "許多人期待一個平靜的退休生活。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "millionth": {
+  "meaning": "第一百萬；百萬分之一",
+  "phon": "/ˈmɪljənθ/",
+  "ex": [
+   {
+    "en": "The museum welcomed its millionth visitor this summer.",
+    "zh": "博物館今年夏天迎來了第一百萬名參觀者。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A micrometer is one millionth of a meter.",
+    "zh": "一微米是一公尺的百萬分之一。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "monday": {
+  "meaning": "星期一；週一",
+  "phon": "/ˈmʌndeɪ/",
+  "ex": [
+   {
+    "en": "We have a school assembly every Monday morning.",
+    "zh": "我們每週一早上有朝會。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I always feel sleepy on Monday mornings.",
+    "zh": "我星期一早上總是覺得很睏。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "settle": {
+  "meaning": "解決；安頓；定居；平息",
+  "phon": "/ˈsɛtəl/",
+  "ex": [
+   {
+    "en": "The committee will meet to settle the dispute.",
+    "zh": "委員會將會面以解決爭議。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "sportswoman": {
+  "meaning": "女運動員",
+  "phon": "/ˈspɔːrtswʊmən/",
+  "ex": [
+   {
+    "en": "She became a famous sportswoman after winning the race.",
+    "zh": "她贏得比賽後成為知名女運動員。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The award went to the best sportswoman of the year.",
+    "zh": "這個獎頒給年度最佳女運動員。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "state": {
+  "meaning": "陳述；說明；狀態；國家",
+  "phon": "/steɪt/",
+  "ex": [
+   {
+    "en": "The report states that the project is behind schedule.",
+    "zh": "報告指出該項目進度落後。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The current state of the economy is uncertain.",
+    "zh": "目前經濟的狀況不明朗。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v./n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "statement": {
+  "meaning": "聲明；陳述；報表",
+  "phon": "/ˈsteɪtmənt/",
+  "ex": [
+   {
+    "en": "The politician issued a statement denying the allegations.",
+    "zh": "該政客發表聲明否認這些指控。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "treatment": {
+  "meaning": "治療；對待；處理",
+  "phon": "/ˈtriːt.mənt/",
+  "ex": [
+   {
+    "en": "The patient received prompt medical treatment.",
+    "zh": "病人接受了及時的醫療處理。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "neither": {
+  "meaning": "兩者都不",
+  "phon": "/ˈniːðər/",
+  "ex": [
+   {
+    "en": "Neither answer is correct.",
+    "zh": "兩個答案都不正確。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I like neither of the options.",
+    "zh": "這兩個選項我都不喜歡。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "nine": {
+  "meaning": "九；九個",
+  "phon": "/naɪn/",
+  "ex": [
+   {
+    "en": "My little sister is nine years old.",
+    "zh": "我妹妹九歲。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The movie starts at nine tonight.",
+    "zh": "電影今晚九點開始。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "nineteen": {
+  "meaning": "十九",
+  "phon": "/ˌnaɪnˈtin/",
+  "ex": [
+   {
+    "en": "My older brother is nineteen and studies in Taipei.",
+    "zh": "我哥哥十九歲，在台北念書。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Nineteen students in our class wear glasses.",
+    "zh": "我們班有十九個學生戴眼鏡。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "nineteenth": {
+  "meaning": "第十九",
+  "phon": "/ˌnaɪnˈtinθ/",
+  "ex": [
+   {
+    "en": "The old library was built in the nineteenth century.",
+    "zh": "那座舊圖書館建於十九世紀。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Today is my parents' nineteenth wedding anniversary.",
+    "zh": "今天是我爸媽結婚十九週年紀念日。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ninetieth": {
+  "meaning": "第九十",
+  "phon": "/ˈnaɪntiəθ/",
+  "ex": [
+   {
+    "en": "My great-grandmother just celebrated her ninetieth birthday.",
+    "zh": "我曾祖母剛過了九十歲生日。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The town held a parade for its ninetieth anniversary.",
+    "zh": "小鎮為九十週年舉辦了遊行。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ninety": {
+  "meaning": "九十",
+  "phon": "/ˈnaɪnti/",
+  "ex": [
+   {
+    "en": "I got ninety points on the English test.",
+    "zh": "我英文考試考了九十分。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My great-grandfather lived to be ninety.",
+    "zh": "我曾祖父活到九十歲。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ninth": {
+  "meaning": "第九；九分之一",
+  "phon": "/naɪnθ/",
+  "ex": [
+   {
+    "en": "My younger brother is in the ninth grade.",
+    "zh": "我弟弟讀國三（九年級）。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our class finished ninth in the singing contest.",
+    "zh": "我們班在合唱比賽得到第九名。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "nourishment": {
+  "meaning": "營養；滋養品",
+  "phon": "/ˈnʌrɪʃmənt/",
+  "ex": [
+   {
+    "en": "The patient needs regular nourishment to recover from the illness.",
+    "zh": "病人需要定期的營養補充才能從疾病中康復。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "november": {
+  "meaning": "十一月",
+  "phon": "/noʊˈvɛmbɚ/",
+  "ex": [
+   {
+    "en": "Our school's anniversary celebration takes place in November.",
+    "zh": "我們學校的校慶在十一月舉行。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The weather starts to cool down in November.",
+    "zh": "天氣在十一月開始轉涼。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "o.k": {
+  "meaning": "好的；可以；沒問題",
+  "phon": "/ˌoʊˈkeɪ/",
+  "ex": [
+   {
+    "en": "Is it O.K. if I open the window?",
+    "zh": "我可以打開窗戶嗎？",
+    "src": "tomaru"
+   },
+   {
+    "en": "Everything will be O.K. in the end.",
+    "zh": "到最後一切都會沒問題的。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ok": {
+  "meaning": "好的；可以；沒問題",
+  "phon": "/ˌoʊˈkeɪ/",
+  "ex": [
+   {
+    "en": "I'll call you when I get there, OK?",
+    "zh": "我到那裡的時候會打電話給你，好嗎？",
+    "src": "tomaru"
+   },
+   {
+    "en": "The teacher said it's OK to use a dictionary during the test.",
+    "zh": "老師說考試期間可以使用字典。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj./interj.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "okay": {
+  "meaning": "好的；可以；沒問題",
+  "phon": "/ˌoʊˈkeɪ/",
+  "ex": [
+   {
+    "en": "Is it okay if I leave early today?",
+    "zh": "我今天早點離開可以嗎？",
+    "src": "tomaru"
+   },
+   {
+    "en": "The project is okay so far.",
+    "zh": "到目前為止，這個專案還算順利。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "o'clock": {
+  "meaning": "……點鐘",
+  "phon": "/əˈklɑːk/",
+  "ex": [
+   {
+    "en": "It is three o'clock in the afternoon.",
+    "zh": "現在是下午三點鐘。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I have a meeting at two o'clock.",
+    "zh": "我兩點鐘有個會議。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adv.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "october": {
+  "meaning": "十月",
+  "phon": "/ɑkˈtoʊbɚ/",
+  "ex": [
+   {
+    "en": "Our class trip is planned for late October.",
+    "zh": "我們班的校外教學安排在十月下旬。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Halloween falls on the last day of October.",
+    "zh": "萬聖節在十月的最後一天。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "one": {
+  "meaning": "一；一個",
+  "phon": "/wʌn/",
+  "ex": [
+   {
+    "en": "I have only one brother and no sisters.",
+    "zh": "我只有一個哥哥，沒有姊妹。",
+    "src": "tomaru"
+   },
+   {
+    "en": "One of my classmates won first prize at the science fair.",
+    "zh": "我有一個同學在科展得了第一名。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "opposite": {
+  "meaning": "相反的；對面的；對立的",
+  "phon": "/ˈɑːpəzɪt/",
+  "ex": [
+   {
+    "en": "The two cars were moving in opposite directions.",
+    "zh": "這兩輛車正朝相反的方向行駛。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She has the opposite opinion on this issue.",
+    "zh": "她對這個議題持相反的意見。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "parents": {
+  "meaning": "父母；雙親",
+  "phon": "/ˈpɛrənts/",
+  "ex": [
+   {
+    "en": "My parents live in the countryside.",
+    "zh": "我的父母住在鄉下。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She often visits her parents on weekends.",
+    "zh": "她經常在週末拜訪她的父母。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "parent": {
+  "meaning": "父母；家長",
+  "phon": "/ˈperənt/",
+  "ex": [
+   {
+    "en": "Each parent received a letter from the school.",
+    "zh": "每位家長都收到了學校的一封信。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The company offers flexible hours for working parents.",
+    "zh": "公司為在職父母提供彈性工時。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "pave": {
+  "meaning": "鋪設；為…鋪路",
+  "phon": "/peɪv/",
+  "ex": [
+   {
+    "en": "They plan to pave the garden path with stones.",
+    "zh": "他們計畫用石頭鋪設花園小徑。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The city decided to pave the old dirt road.",
+    "zh": "市政府決定鋪設那條舊的泥土路。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "payment": {
+  "meaning": "支付；付款；支付的款項",
+  "phon": "/ˈpeɪmənt/",
+  "ex": [
+   {
+    "en": "The final payment is due on the first of next month.",
+    "zh": "最後一筆款項將於下個月一日到期。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "postpone": {
+  "meaning": "延期；推遲",
+  "phon": "/poʊstˈpoʊn/",
+  "ex": [
+   {
+    "en": "They had to postpone the meeting due to bad weather.",
+    "zh": "他們不得不因惡劣天氣而推遲會議。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "refinement": {
+  "meaning": "精煉；提純；改良；優雅",
+  "phon": "/rɪˈfaɪnmənt/",
+  "ex": [
+   {
+    "en": "The latest refinement to the software has improved its performance significantly.",
+    "zh": "該軟件的最新改良顯著提升了其性能。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "refresh": {
+  "meaning": "使恢復精神；使清新；重新整理",
+  "phon": "/rɪˈfreʃ/",
+  "ex": [
+   {
+    "en": "A short nap can refresh you.",
+    "zh": "小睡片刻可以讓你恢復精力。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The cool breeze refreshed the hikers.",
+    "zh": "涼爽的微風讓登山者恢復了精神。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "friday": {
+  "meaning": "星期五；週五",
+  "phon": "/ˈfraɪdeɪ/",
+  "ex": [
+   {
+    "en": "We have a math quiz every Friday.",
+    "zh": "我們每週五都有數學小考。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Let's go to the night market on Friday night.",
+    "zh": "我們星期五晚上去逛夜市吧。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "replacement": {
+  "meaning": "更換；替代品；代替者",
+  "phon": "/rɪˈpleɪsmənt/",
+  "ex": [
+   {
+    "en": "The replacement of the old system is scheduled for next month.",
+    "zh": "更換舊系統的計劃安排在下個月。",
+    "src": "tomaru"
+   },
+   {
+    "en": "This new part is a direct replacement for the original.",
+    "zh": "這個新零件是原廠零件的直接替代品。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "replace": {
+  "meaning": "取代；代替；放回原處；更換",
+  "phon": "/rɪˈpleɪs/",
+  "ex": [
+   {
+    "en": "We need to replace the old battery with a new one.",
+    "zh": "我們需要將舊電池更換為新電池。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "require": {
+  "meaning": "需要；要求",
+  "phon": "/rɪˈkwaɪər/",
+  "ex": [
+   {
+    "en": "This job requires a lot of patience.",
+    "zh": "這份工作需要很大的耐心。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The law requires all drivers to wear seat belts.",
+    "zh": "法律要求所有駕駛人繫安全帶。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "requirement": {
+  "meaning": "需求；要求；必要條件",
+  "phon": "/rɪˈkwaɪəmənt/",
+  "ex": [
+   {
+    "en": "Meeting the basic requirements is essential.",
+    "zh": "滿足基本要求是必要的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "What are the requirements for this course?",
+    "zh": "這門課程的要求是什麼？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "resent": {
+  "meaning": "怨恨；憤恨",
+  "phon": "/rɪˈzɛnt/",
+  "ex": [
+   {
+    "en": "He resented the criticism, feeling it was unfair.",
+    "zh": "他怨恨那些批評，覺得不公平。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "retire": {
+  "meaning": "退休；退役；就寢",
+  "phon": "/rɪˈtaɪər/",
+  "ex": [
+   {
+    "en": "She plans to retire from her job at the age of 65.",
+    "zh": "她計劃在 65 歲時從工作中退休。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "salesperson": {
+  "meaning": "銷售員；業務員",
+  "phon": "/ˈseɪlzˌpɜːrsən/",
+  "ex": [
+   {
+    "en": "The salesperson helped me find the right size.",
+    "zh": "那位銷售員幫我找到了合適的尺寸。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A good salesperson listens to the customer's needs.",
+    "zh": "一位好的銷售員會傾聽客戶的需求。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "salesman": {
+  "meaning": "男業務員；男銷售員",
+  "phon": "/ˈseɪlzmən/",
+  "ex": [
+   {
+    "en": "The salesman demonstrated the new product to the client.",
+    "zh": "那位男業務員向客戶展示了新產品。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A car salesman helped me choose the right model.",
+    "zh": "一位汽車銷售員幫我選了合適的車型。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "saturday": {
+  "meaning": "星期六；週六",
+  "phon": "/ˈsætɚdeɪ/",
+  "ex": [
+   {
+    "en": "I have a piano lesson every Saturday morning.",
+    "zh": "我每週六早上有鋼琴課。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We're going hiking with our classmates on Saturday.",
+    "zh": "我們星期六要和同學去爬山。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "savings": {
+  "meaning": "儲蓄；存款",
+  "phon": "/ˈseɪvɪŋz/",
+  "ex": [
+   {
+    "en": "We need to increase our savings for the new project.",
+    "zh": "我們需要為新項目增加儲蓄。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He used his savings to buy a new bicycle for his sister.",
+    "zh": "他用自己的存款幫妹妹買了一輛新腳踏車。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "scales": {
+  "meaning": "天平；秤；磅秤",
+  "phon": "/skeɪlz/",
+  "ex": [
+   {
+    "en": "The butcher put the meat on the scales.",
+    "zh": "肉販把肉放在磅秤上。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She stepped onto the bathroom scales to check her weight.",
+    "zh": "她站上浴室體重計檢查體重。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "september": {
+  "meaning": "九月",
+  "phon": "/sɛpˈtɛmbɚ/",
+  "ex": [
+   {
+    "en": "The new school year begins in September.",
+    "zh": "新學年在九月開始。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My brother started senior high school last September.",
+    "zh": "我哥哥去年九月上了高中。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "settlement": {
+  "meaning": "定居；解決；結算",
+  "phon": "/ˈsɛtlmənt/",
+  "ex": [
+   {
+    "en": "The two parties reached a settlement after months of negotiation.",
+    "zh": "雙方在數月的談判後達成了和解。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The settlement of the new colony took several years.",
+    "zh": "新殖民地的定居花費了幾年的時間。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "seven": {
+  "meaning": "七；七個",
+  "phon": "/ˈsɛvən/",
+  "ex": [
+   {
+    "en": "I wake up at seven every morning.",
+    "zh": "我每天早上七點起床。",
+    "src": "tomaru"
+   },
+   {
+    "en": "There are seven days in a week.",
+    "zh": "一週有七天。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "seventeen": {
+  "meaning": "十七",
+  "phon": "/ˌsɛvənˈtin/",
+  "ex": [
+   {
+    "en": "My sister is seventeen and loves K-pop.",
+    "zh": "我姊姊十七歲，很喜歡韓國流行音樂。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Seventeen students passed the listening test.",
+    "zh": "有十七個學生通過了聽力測驗。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "seventeenth": {
+  "meaning": "第十七",
+  "phon": "/ˌsɛvənˈtinθ/",
+  "ex": [
+   {
+    "en": "The old church in our town was built in the seventeenth century.",
+    "zh": "我們鎮上的老教堂建於十七世紀。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My friends threw a surprise party for my seventeenth birthday.",
+    "zh": "朋友們為我的十七歲生日辦了驚喜派對。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "seventh": {
+  "meaning": "第七；七分之一",
+  "phon": "/ˈsɛvənθ/",
+  "ex": [
+   {
+    "en": "My younger sister is in the seventh grade.",
+    "zh": "我妹妹讀國一（七年級）。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She came in seventh in the swimming race.",
+    "zh": "她在游泳比賽中得到第七名。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "seventieth": {
+  "meaning": "第七十",
+  "phon": "/ˈsɛvəntiəθ/",
+  "ex": [
+   {
+    "en": "We held my grandfather's seventieth birthday party at a restaurant.",
+    "zh": "我們在餐廳為爺爺辦了七十大壽。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The school will hold a big event for its seventieth anniversary.",
+    "zh": "學校將為七十週年校慶舉辦大型活動。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "seventy": {
+  "meaning": "七十",
+  "phon": "/ˈsɛvənti/",
+  "ex": [
+   {
+    "en": "My grandmother is seventy but still very active.",
+    "zh": "我奶奶七十歲了，但還是很有活力。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The museum ticket costs seventy dollars for students.",
+    "zh": "博物館學生票七十元。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "she": {
+  "meaning": "她",
+  "phon": "/ʃiː/",
+  "ex": [
+   {
+    "en": "She is the new manager of the department.",
+    "zh": "她是這個部門的新經理。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I think she will arrive on time.",
+    "zh": "我想她會準時到達。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "her": {
+  "meaning": "她；她的",
+  "phon": "/hɜr/",
+  "ex": [
+   {
+    "en": "This is her book.",
+    "zh": "這是她的書。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "hers": {
+  "meaning": "她的（東西）",
+  "phon": "/hɜːrz/",
+  "ex": [
+   {
+    "en": "This book is hers; I saw her name inside.",
+    "zh": "這本書是她的；我看到裡面有她的名字。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "herself": {
+  "meaning": "她自己",
+  "phon": "/hərˈsɛlf/",
+  "ex": [
+   {
+    "en": "She prepared the report herself.",
+    "zh": "她親自準備了那份報告。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She taught herself how to use the software.",
+    "zh": "她自學如何使用那個軟體。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "shoes": {
+  "meaning": "鞋子",
+  "phon": "/ʃuːz/",
+  "ex": [
+   {
+    "en": "I need to buy a new pair of shoes.",
+    "zh": "我需要買一雙新鞋子。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She took off her shoes before entering the house.",
+    "zh": "她在進屋前脫掉了鞋子。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "shoe": {
+  "meaning": "鞋子",
+  "phon": "/ʃu/",
+  "ex": [
+   {
+    "en": "I need to buy a new pair of shoes for the trip.",
+    "zh": "我需要為這次旅行買一雙新鞋。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please take off your shoes before entering the office.",
+    "zh": "進入辦公室前請脫鞋。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "six": {
+  "meaning": "六；六個",
+  "phon": "/sɪks/",
+  "ex": [
+   {
+    "en": "Our basketball team practices six days a week.",
+    "zh": "我們籃球隊一週練習六天。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I usually get home at six.",
+    "zh": "我通常六點到家。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sixteen": {
+  "meaning": "十六",
+  "phon": "/ˌsɪksˈtin/",
+  "ex": [
+   {
+    "en": "My cousin turned sixteen last week.",
+    "zh": "我表姊上週滿十六歲。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Sixteen teams took part in the school volleyball tournament.",
+    "zh": "有十六隊參加學校的排球錦標賽。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sixteenth": {
+  "meaning": "第十六",
+  "phon": "/ˌsɪksˈtinθ/",
+  "ex": [
+   {
+    "en": "The castle was built in the sixteenth century.",
+    "zh": "這座城堡建於十六世紀。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She celebrated her sixteenth birthday with her classmates.",
+    "zh": "她和同學一起慶祝十六歲生日。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sixth": {
+  "meaning": "第六；六分之一",
+  "phon": "/sɪksθ/",
+  "ex": [
+   {
+    "en": "Our class is the sixth to perform in the chorus contest.",
+    "zh": "我們班是合唱比賽第六個上台的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Only a sixth of the students passed the difficult test.",
+    "zh": "只有六分之一的學生通過這次很難的考試。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sixtieth": {
+  "meaning": "第六十",
+  "phon": "/ˈsɪkstiəθ/",
+  "ex": [
+   {
+    "en": "We threw a party for my grandmother's sixtieth birthday.",
+    "zh": "我們為奶奶的六十歲生日辦了派對。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our school's sixtieth anniversary celebration lasted three days.",
+    "zh": "我們學校的六十週年校慶持續了三天。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sixty": {
+  "meaning": "六十",
+  "phon": "/ˈsɪksti/",
+  "ex": [
+   {
+    "en": "There are sixty minutes in an hour.",
+    "zh": "一小時有六十分鐘。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My grandfather started learning English at sixty.",
+    "zh": "我爺爺六十歲才開始學英文。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "slippers": {
+  "meaning": "拖鞋",
+  "phon": "/ˈslɪpərz/",
+  "ex": [
+   {
+    "en": "She put on her slippers when she got home.",
+    "zh": "她到家時穿上了拖鞋。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I need a new pair of slippers for the winter.",
+    "zh": "我需要一雙冬天穿的新拖鞋。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "slipper": {
+  "meaning": "拖鞋；室內便鞋",
+  "phon": "/ˈslɪpər/",
+  "ex": [
+   {
+    "en": "She put on her slippers before walking across the cold floor.",
+    "zh": "她在走過冰冷地板前先穿上了拖鞋。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "sneakers": {
+  "meaning": "運動鞋",
+  "phon": "/ˈsniːkərz/",
+  "ex": [
+   {
+    "en": "I bought a new pair of sneakers for running.",
+    "zh": "我買了一雙新的跑步用運動鞋。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She wears sneakers to school every day.",
+    "zh": "她每天穿運動鞋上學。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "socks": {
+  "meaning": "襪子",
+  "phon": "/sɑks/",
+  "ex": [
+   {
+    "en": "I need to buy a new pair of socks.",
+    "zh": "我需要買一雙新襪子。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He wore white socks with his black shoes.",
+    "zh": "他穿著白襪子配黑鞋。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sock": {
+  "meaning": "襪子",
+  "phon": "/sɑːk/",
+  "ex": [
+   {
+    "en": "I need to buy a new pair of socks.",
+    "zh": "我需要買一雙新襪子。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He lost one sock in the laundry.",
+    "zh": "他在洗衣時弄丟了一隻襪子。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "someone": {
+  "meaning": "某人",
+  "phon": "/ˈsʌmwʌn/",
+  "ex": [
+   {
+    "en": "Someone from the HR department will call you.",
+    "zh": "人力資源部門的某個人會打電話給你。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I saw someone waiting in the lobby.",
+    "zh": "我看到有人在接待大廳等候。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "somebody": {
+  "meaning": "某人；有人",
+  "phon": "/ˈsʌmbɑːdi/",
+  "ex": [
+   {
+    "en": "Somebody left their bag in the meeting room.",
+    "zh": "有人把他們的包包遺留在會議室裡。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Can somebody help me carry these boxes?",
+    "zh": "有人可以幫我搬這些箱子嗎？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "spacecraft": {
+  "meaning": "太空船",
+  "phon": "/ˈspeɪskræft/",
+  "ex": [
+   {
+    "en": "The spacecraft is designed to explore distant planets.",
+    "zh": "這艘太空船旨在探索遙遠的行星。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "spaceship": {
+  "meaning": "太空船",
+  "phon": "/ˈspeɪsʃɪp/",
+  "ex": [
+   {
+    "en": "The astronauts traveled to the moon in a state-of-the-art spaceship.",
+    "zh": "太空人搭乘一艘最先進的太空船前往月球。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "spokesperson": {
+  "meaning": "發言人",
+  "phon": "/ˈspoʊkspɜːrsən/",
+  "ex": [
+   {
+    "en": "The company spokesperson will release a statement tomorrow.",
+    "zh": "公司發言人將於明天發布聲明。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A spokesperson for the airline apologized for the delay.",
+    "zh": "該航空公司的發言人為延誤道歉。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "spokesman": {
+  "meaning": "發言人",
+  "phon": "/ˈspoʊksmən/",
+  "ex": [
+   {
+    "en": "The company spokesman declined to comment.",
+    "zh": "公司發言人拒絕發表評論。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The student council's spokesman announced the date of the school festival.",
+    "zh": "學生會的發言人宣布了校慶的日期。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "sportsman": {
+  "meaning": "運動員；運動愛好者",
+  "phon": "/ˈspɔːrtsmən/",
+  "ex": [
+   {
+    "en": "He is a dedicated sportsman who trains every day.",
+    "zh": "他是一位敬業的運動員，每天訓練。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The sportsman won a gold medal in the competition.",
+    "zh": "這位運動員在比賽中贏得了一面金牌。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "statistics": {
+  "meaning": "統計數據；統計學",
+  "phon": "/stəˈtɪstɪks/",
+  "ex": [
+   {
+    "en": "The statistics show a clear increase in sales.",
+    "zh": "統計數據顯示銷售額明顯增長。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We need to review the latest employment statistics.",
+    "zh": "我們需要檢視最新的就業統計數據。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "statistic": {
+  "meaning": "統計數據；統計數字",
+  "phon": "/stəˈtɪstɪk/",
+  "ex": [
+   {
+    "en": "This statistic shows a significant increase in online sales.",
+    "zh": "這項統計數據顯示線上銷售顯著增長。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The statistics on unemployment are alarming.",
+    "zh": "失業率的統計數據令人擔憂。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "stockings": {
+  "meaning": "長襪；絲襪",
+  "phon": "/ˈstɑːkɪŋz/",
+  "ex": [
+   {
+    "en": "She wore a pair of black stockings.",
+    "zh": "她穿了一雙黑色長襪。",
+    "src": "tomaru"
+   },
+   {
+    "en": "These stockings are made of silk.",
+    "zh": "這些長襪是絲質的。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "stocking": {
+  "meaning": "長襪；聖誕襪",
+  "phon": "/ˈstɑːkɪŋ/",
+  "ex": [
+   {
+    "en": "She hung a stocking by the fireplace, hoping Santa would fill it with gifts.",
+    "zh": "她把長襪掛在壁爐旁，希望聖誕老人能裝滿禮物。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "subway": {
+  "meaning": "地鐵；地下道",
+  "phon": "/ˈsʌbweɪ/",
+  "ex": [
+   {
+    "en": "I take the subway to work every day.",
+    "zh": "我每天搭地鐵上班。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The subway station is two blocks from here.",
+    "zh": "地鐵站離這裡兩個街區。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "underground": {
+  "meaning": "地下的；祕密的；地鐵；在地下",
+  "phon": "/ˈʌndərɡraʊnd/",
+  "ex": [
+   {
+    "en": "The city has an extensive underground railway system.",
+    "zh": "這個城市擁有廣泛的地下鐵路系統。",
+    "src": "tomaru"
+   },
+   {
+    "en": "They store the documents in an underground vault.",
+    "zh": "他們將文件存放在地下保險庫中。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "adj./n./adv.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "summer": {
+  "meaning": "夏天；夏季",
+  "phon": "/ˈsʌmɚ/",
+  "ex": [
+   {
+    "en": "We go to the beach almost every weekend in summer.",
+    "zh": "夏天我們幾乎每個週末都去海邊。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I'm going to take a swimming class this summer.",
+    "zh": "今年夏天我要去上游泳課。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "sunday": {
+  "meaning": "星期日；週日",
+  "phon": "/ˈsʌndeɪ/",
+  "ex": [
+   {
+    "en": "My family usually has dinner together on Sundays.",
+    "zh": "我們家星期日通常一起吃晚餐。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I like to sleep late on Sunday mornings.",
+    "zh": "我星期日早上喜歡睡晚一點。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "tactics": {
+  "meaning": "戰術；策略；手段",
+  "phon": "/ˈtæktɪks/",
+  "ex": [
+   {
+    "en": "The company employed clever marketing tactics to increase sales.",
+    "zh": "該公司採用了巧妙的行銷策略來增加銷售額。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "tactic": {
+  "meaning": "策略；戰術",
+  "phon": "/ˈtæktɪk/",
+  "ex": [
+   {
+    "en": "We need a new tactic to increase sales.",
+    "zh": "我們需要一個新策略來增加銷售額。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The coach changed his tactic in the second half of the game.",
+    "zh": "教練在下半場改變了戰術。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "ten": {
+  "meaning": "十；十個",
+  "phon": "/tɛn/",
+  "ex": [
+   {
+    "en": "I usually finish my homework by ten at night.",
+    "zh": "我通常晚上十點前寫完功課。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We need ten volunteers for the school cleanup.",
+    "zh": "學校大掃除需要十位志工。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "tenth": {
+  "meaning": "第十；十分之一",
+  "phon": "/tɛnθ/",
+  "ex": [
+   {
+    "en": "My brother is in the tenth grade this year.",
+    "zh": "我哥哥今年讀高一（十年級）。",
+    "src": "tomaru"
+   },
+   {
+    "en": "She lost the race by a tenth of a second.",
+    "zh": "她以十分之一秒之差輸了比賽。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "they": {
+  "meaning": "他們；她們；它們",
+  "phon": "/ðeɪ/",
+  "ex": [
+   {
+    "en": "They are working on the new project.",
+    "zh": "他們正在進行新專案。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I think they will arrive soon.",
+    "zh": "我認為他們很快就會到。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "them": {
+  "meaning": "他們；她們；它們",
+  "phon": "/ðəm/",
+  "ex": [
+   {
+    "en": "I saw them at the park yesterday.",
+    "zh": "我昨天在公園看到他們。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Please give them the books.",
+    "zh": "請把書給他們。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "their": {
+  "meaning": "他們的；她們的；它們的",
+  "phon": "/ðɛr/",
+  "ex": [
+   {
+    "en": "Their house is very big.",
+    "zh": "他們的房子非常大。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I like their new car.",
+    "zh": "我喜歡他們的新車。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "theirs": {
+  "meaning": "他們的（東西）；屬於他們的",
+  "phon": "/ðɛərz/",
+  "ex": [
+   {
+    "en": "That car is not mine; it's theirs.",
+    "zh": "那輛車不是我的；是他們的。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "themselves": {
+  "meaning": "他們自己；它們自己",
+  "phon": "/ðəmˈsɛlvz/",
+  "ex": [
+   {
+    "en": "The employees introduced themselves.",
+    "zh": "員工們自我介紹。",
+    "src": "tomaru"
+   },
+   {
+    "en": "They can solve the problem themselves.",
+    "zh": "他們自己能解決這個問題。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thirteen": {
+  "meaning": "十三",
+  "phon": "/ˌθɝˈtin/",
+  "ex": [
+   {
+    "en": "My little brother is thirteen and loves video games.",
+    "zh": "我弟弟十三歲，很愛打電動。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Thirteen students joined the English drama club this year.",
+    "zh": "今年有十三個學生加入英語話劇社。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thirteenth": {
+  "meaning": "第十三",
+  "phon": "/ˌθɝˈtinθ/",
+  "ex": [
+   {
+    "en": "Some people think Friday the thirteenth is an unlucky day.",
+    "zh": "有些人認為十三號星期五是不吉利的日子。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My cousin will celebrate her thirteenth birthday next month.",
+    "zh": "我表妹下個月要過十三歲生日。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thirtieth": {
+  "meaning": "第三十",
+  "phon": "/ˈθɝtiəθ/",
+  "ex": [
+   {
+    "en": "My aunt had a big party for her thirtieth birthday.",
+    "zh": "我阿姨三十歲生日辦了一場盛大的派對。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The school band will play at the festival's thirtieth anniversary.",
+    "zh": "學校樂隊將在這個節慶的三十週年演出。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thirty": {
+  "meaning": "三十",
+  "phon": "/ˈθɝti/",
+  "ex": [
+   {
+    "en": "Our class has thirty students this semester.",
+    "zh": "我們班這學期有三十個學生。",
+    "src": "tomaru"
+   },
+   {
+    "en": "It takes thirty minutes to ride my bike to school.",
+    "zh": "我騎腳踏車到學校要三十分鐘。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thousandth": {
+  "meaning": "第一千；千分之一",
+  "phon": "/ˈθaʊzəndθ/",
+  "ex": [
+   {
+    "en": "The bookstore gave a prize to its thousandth customer.",
+    "zh": "書店送了一份獎品給第一千位顧客。",
+    "src": "tomaru"
+   },
+   {
+    "en": "A millimeter is one thousandth of a meter.",
+    "zh": "一公釐是一公尺的千分之一。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "three": {
+  "meaning": "三；三個",
+  "phon": "/θri/",
+  "ex": [
+   {
+    "en": "I have three English classes every week.",
+    "zh": "我每週有三堂英文課。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My family has lived in Kaohsiung for three years.",
+    "zh": "我們家已經在高雄住了三年。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "thursday": {
+  "meaning": "星期四；週四",
+  "phon": "/ˈθɝzdeɪ/",
+  "ex": [
+   {
+    "en": "We have PE class on Thursday afternoons.",
+    "zh": "我們每週四下午有體育課。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The science project is due next Thursday.",
+    "zh": "自然科報告下週四要交。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "treat": {
+  "meaning": "對待；治療；處理；請客",
+  "phon": "/triːt/",
+  "ex": [
+   {
+    "en": "The doctor will treat the patient with antibiotics.",
+    "zh": "醫生會用抗生素治療病人。",
+    "src": "tomaru"
+   },
+   {
+    "en": "You should treat your employees with respect.",
+    "zh": "你應該尊重地對待你的員工。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "v.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "tuesday": {
+  "meaning": "星期二；週二",
+  "phon": "/ˈtuzdeɪ/",
+  "ex": [
+   {
+    "en": "Our club meets after school on Tuesdays.",
+    "zh": "我們社團每週二放學後聚會。",
+    "src": "tomaru"
+   },
+   {
+    "en": "I have an English test on Tuesday.",
+    "zh": "我星期二有英文考試。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "twelfth": {
+  "meaning": "第十二",
+  "phon": "/twɛlfθ/",
+  "ex": [
+   {
+    "en": "Students in the twelfth grade are busy preparing for exams.",
+    "zh": "高三（十二年級）的學生忙著準備考試。",
+    "src": "tomaru"
+   },
+   {
+    "en": "December is the twelfth month of the year.",
+    "zh": "十二月是一年中的第十二個月。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "twelve": {
+  "meaning": "十二；十二個",
+  "phon": "/twɛlv/",
+  "ex": [
+   {
+    "en": "Lunch break starts at twelve every day.",
+    "zh": "午休每天十二點開始。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Taiwan has twelve years of basic education.",
+    "zh": "台灣實施十二年國民基本教育。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "twentieth": {
+  "meaning": "第二十",
+  "phon": "/ˈtwɛntiəθ/",
+  "ex": [
+   {
+    "en": "Many great inventions appeared in the twentieth century.",
+    "zh": "二十世紀出現了許多偉大的發明。",
+    "src": "tomaru"
+   },
+   {
+    "en": "My parents celebrated their twentieth wedding anniversary in Japan.",
+    "zh": "我爸媽在日本慶祝結婚二十週年。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "twenty": {
+  "meaning": "二十",
+  "phon": "/ˈtwɛnti/",
+  "ex": [
+   {
+    "en": "Our homeroom teacher has taught for twenty years.",
+    "zh": "我們導師已經教了二十年書。",
+    "src": "tomaru"
+   },
+   {
+    "en": "About twenty students joined the after-school reading club.",
+    "zh": "大約二十名學生參加課後讀書會。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "two": {
+  "meaning": "二；兩個",
+  "phon": "/tu/",
+  "ex": [
+   {
+    "en": "I have two older sisters and a younger brother.",
+    "zh": "我有兩個姊姊和一個弟弟。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The school trip will last two days.",
+    "zh": "校外教學為期兩天。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "num.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "underneath": {
+  "meaning": "在…下面；底部；內心",
+  "phon": "/ˌʌndərˈniːθ/",
+  "ex": [
+   {
+    "en": "The treasure was buried underneath the old oak tree.",
+    "zh": "寶藏埋在那棵老橡樹下面。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "prep.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "wages": {
+  "meaning": "工資；薪資",
+  "phon": "/ˈweɪdʒɪz/",
+  "ex": [
+   {
+    "en": "The company pays good wages.",
+    "zh": "這家公司支付不錯的工資。",
+    "src": "tomaru"
+   },
+   {
+    "en": "He works hard for his wages.",
+    "zh": "他為了他的工資努力工作。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "we": {
+  "meaning": "我們",
+  "phon": "/wiː/",
+  "ex": [
+   {
+    "en": "We are going to the library.",
+    "zh": "我們要去圖書館。",
+    "src": "tomaru"
+   },
+   {
+    "en": "This is our project, and we are proud of it.",
+    "zh": "這是我們的專案，我們為它感到自豪。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "us": {
+  "meaning": "我們",
+  "phon": "/ʌs/",
+  "ex": [
+   {
+    "en": "She told us to wait here.",
+    "zh": "她告訴我們在這裡等。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The teacher gave us a lot of homework.",
+    "zh": "老師給了我們很多作業。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "our": {
+  "meaning": "我們的",
+  "phon": "/aʊər/",
+  "ex": [
+   {
+    "en": "This is our classroom.",
+    "zh": "這是我們的教室。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ours": {
+  "meaning": "我們的",
+  "phon": "/aʊərz/",
+  "ex": [
+   {
+    "en": "This house is ours; we bought it last year.",
+    "zh": "這棟房子是我們的；我們去年買的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Their car is red, but ours is blue.",
+    "zh": "他們的車是紅色的，但我們的車是藍色的。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "ourselves": {
+  "meaning": "我們自己",
+  "phon": "/aʊərˈsɛlvz/",
+  "ex": [
+   {
+    "en": "We should be proud of ourselves.",
+    "zh": "我們應該為自己感到驕傲。",
+    "src": "tomaru"
+   },
+   {
+    "en": "We taught ourselves how to play the guitar.",
+    "zh": "我們教會了自己彈吉他。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "wednesday": {
+  "meaning": "星期三；週三",
+  "phon": "/ˈwɛnzdeɪ/",
+  "ex": [
+   {
+    "en": "I usually go swimming on Wednesday evenings.",
+    "zh": "我通常星期三晚上去游泳。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our class has a field trip this Wednesday.",
+    "zh": "我們班這個星期三要校外教學。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "winter": {
+  "meaning": "冬天；冬季",
+  "phon": "/ˈwɪntɚ/",
+  "ex": [
+   {
+    "en": "Many people eat hot pot in winter.",
+    "zh": "很多人冬天會吃火鍋。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Our family is going to Japan this winter vacation.",
+    "zh": "我們家這個寒假要去日本。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "woods": {
+  "meaning": "樹林；森林",
+  "phon": "/wʊdz/",
+  "ex": [
+   {
+    "en": "We took a walk in the woods.",
+    "zh": "我們在樹林裡散步。",
+    "src": "tomaru"
+   },
+   {
+    "en": "The woods are home to many animals.",
+    "zh": "這片樹林是許多動物的家。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "wood": {
+  "meaning": "木材；木頭；樹林",
+  "phon": "/wʊd/",
+  "ex": [
+   {
+    "en": "The table is made of solid wood.",
+    "zh": "這張桌子是實木製成的。",
+    "src": "tomaru"
+   },
+   {
+    "en": "They walked through the dense wood.",
+    "zh": "他們穿過茂密的樹林。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "n.",
+  "level": 3,
+  "src": "tomaru"
+ },
+ "you": {
+  "meaning": "你；你們",
+  "phon": "/juː/",
+  "ex": [
+   {
+    "en": "You should check the email for updates.",
+    "zh": "你應該查看電子郵件以獲取最新消息。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Thank you for your cooperation.",
+    "zh": "感謝你的合作。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "your": {
+  "meaning": "你的；你們的",
+  "phon": "/jɔːr/",
+  "ex": [
+   {
+    "en": "Please submit your assignment by Friday.",
+    "zh": "請在週五前提交你的作業。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "yours": {
+  "meaning": "你的；你們的",
+  "phon": "/jɔːrz/",
+  "ex": [
+   {
+    "en": "This book is yours.",
+    "zh": "這本書是你的。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "yourself": {
+  "meaning": "你自己",
+  "phon": "/jɔːrˈself/",
+  "ex": [
+   {
+    "en": "Please help yourself to some coffee.",
+    "zh": "請自己拿些咖啡。",
+    "src": "tomaru"
+   },
+   {
+    "en": "You should introduce yourself at the meeting.",
+    "zh": "你應該在會議中介紹你自己。",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
+ },
+ "yourselves": {
+  "meaning": "你們自己",
+  "phon": "/jɔːrˈsɛlvz/",
+  "ex": [
+   {
+    "en": "You should take care of yourselves.",
+    "zh": "你們應該照顧好你們自己。",
+    "src": "tomaru"
+   },
+   {
+    "en": "Did you enjoy yourselves at the party?",
+    "zh": "你們在派對上玩得開心嗎？",
+    "src": "tomaru"
+   }
+  ],
+  "pos": "pron.",
+  "level": 1,
+  "src": "tomaru"
  }
 }

@@ -4,64 +4,88 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>英文單字正式版 · 7000字</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <style>
+  /* 美編 2026-12-05：參考 Duolingo（進度可見、圓角大按鈕）、Quizlet（乾淨字卡）、
+     Memrise（情境照片）與卡片設計最佳實務（16–24px 留白、12–16px 圓角、柔和陰影）。
+     只借設計手法，未用任何商標或圖片。配色收斂為深綠主色＋金色點綴＋暖橘 CTA。 */
+  :root {
+    --green: #0f5b45; --green-dark: #0d3b2e; --green-soft: #e6f2ec; --gold: #e8c87a;
+    --orange: #c2410c; --ink: #22302b; --muted: #66756e; --bg: #f7f6f1; --card: #fff;
+    --line: #e6e2d8; --radius: 16px; --shadow: 0 1px 3px rgba(13,59,46,.08), 0 6px 18px rgba(13,59,46,.06);
+  }
   * { box-sizing: border-box; }
-  body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #f6f7f9; color: #222; }
-  .wrap { max-width: 600px; margin: 0 auto; padding: 16px; }
-  h1 { font-size: 20px; margin: 8px 0 4px; }
-  h2 { font-size: 17px; margin: 0 0 10px; }
-  h3 { font-size: 16px; margin: 12px 0 6px; }
-  .sub { color: #666; font-size: 14px; margin-bottom: 16px; }
-  .card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
-  input, select { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px; }
-  button { padding: 12px 16px; font-size: 16px; border: none; border-radius: 8px; background: #1a73e8; color: #fff; cursor: pointer; width: 100%; }
-  button.secondary { background: #eee; color: #222; }
-  button.small { width: auto; padding: 6px 12px; font-size: 14px; }
+  html { -webkit-font-smoothing: antialiased; }
+  body { font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .wrap { max-width: 600px; margin: 0 auto; padding: 20px 16px 32px; }
+  h1 { font-size: 21px; margin: 8px 0 4px; letter-spacing: .02em; }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  h3 { font-size: 16px; margin: 12px 0 8px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; box-shadow: var(--shadow); }
+  input, select { width: 100%; padding: 12px 14px; font-size: 16px; border: 1px solid #cfd4d0; border-radius: 12px; margin-bottom: 10px; background: #fff; color: var(--ink); }
+  input:focus, select:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(15,91,69,.15); }
+  button { padding: 13px 18px; font-size: 16px; font-weight: 700; border: none; border-radius: 12px; background: var(--green); color: #fff; cursor: pointer; width: 100%; transition: transform .12s ease, box-shadow .12s ease, background .12s ease; }
+  button:hover { box-shadow: 0 4px 12px rgba(13,59,46,.18); }
+  button:active { transform: scale(.97); }
+  button.secondary { background: #eef0ec; color: var(--ink); }
+  button.small { width: auto; padding: 7px 14px; font-size: 14px; }
   button:disabled { opacity: .5; }
   .row { display: flex; gap: 8px; }
   .row button { flex: 1; }
-  .flash { text-align: center; min-height: 220px; }
-  .flash .word { font-size: 36px; font-weight: 700; margin: 16px 0 4px; }
-  .flash .pos { color: #666; }
-  .flash .phon { color: #666; margin-bottom: 12px; }
-  .flash .meaning { font-size: 22px; margin: 12px 0; }
-  .flash .ex { color: #444; font-size: 15px; line-height: 1.6; }
-  .hint { color: #888; font-size: 13px; }
-  .opts button { display: block; width: 100%; margin-bottom: 8px; background: #fff; color: #222; border: 1px solid #ccc; text-align: left; }
+  .flash { text-align: center; min-height: 240px; }
+  .flash .word { font-family: "Nunito", "Noto Sans TC", sans-serif; font-size: 40px; font-weight: 800; margin: 18px 0 4px; letter-spacing: .01em; }
+  .flash .pos { color: var(--muted); }
+  .flash .phon { color: var(--muted); margin-bottom: 12px; }
+  .flash .meaning { font-size: 23px; font-weight: 700; margin: 14px 0; }
+  .flash .ex { color: #44524c; font-size: 15px; line-height: 1.7; }
+  .hint { color: var(--muted); font-size: 13px; line-height: 1.6; }
+  .opts button { display: block; width: 100%; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--ink); border: 1.5px solid #d6dcd7; text-align: left; font-weight: 500; border-radius: 12px; }
+  .opts button:hover { border-color: var(--green); }
   .opts button.correct { background: #d9f2dd; border-color: #34a853; }
   .opts button.wrong { background: #fbe3e1; border-color: #d93025; }
-  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 13px; background: #eee; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; background: #eef0ec; }
   .badge.learning { background: #fef3c7; }
   .badge.reviewing { background: #dbeafe; }
   .badge.learned { background: #d9f2dd; }
   .badge.unfamiliar { background: #fbe3e1; }
   .badge.tag { background: #f3e8ff; }
   .badge.practice { background: #fff3cd; color: #7a5b00; border: 1px solid #e6c200; }
-  .sync { font-size: 13px; color: #666; text-align: right; }
+  .sync { font-size: 13px; color: var(--muted); text-align: right; }
   .sync.ok { color: #188038; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  td { padding: 8px 4px; border-bottom: 1px solid #eee; vertical-align: top; }
+  td { padding: 10px 4px; border-bottom: 1px solid #f0eee6; vertical-align: top; }
+  tr:hover td { background: #faf9f4; }
   .err { color: #d93025; font-size: 14px; min-height: 20px; }
-  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
-  .tabs button { flex: 1; min-width: 60px; padding: 10px 4px; font-size: 15px; }
-  .tabs button.active { background: #174ea6; }
+  /* App 式導覽（美編 2026-12-05）：5 欄等寬、圖示在上＋文字在下、目前頁面深綠填滿高亮，
+     觸控高度 56px，手機好點；id 與 .active 切換邏輯不變 */
+  .tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 16px; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+  .tabs button { min-width: 0; padding: 8px 2px 7px; font-size: 12.5px; font-weight: 700; background: transparent; color: var(--muted); border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 3px; box-shadow: none; }
+  .tabs button:hover { background: var(--green-soft); box-shadow: none; }
+  .tabs button.active { background: var(--green); color: #fff; }
+  .tabs button.active:hover { background: var(--green-dark); }
+  .tab-ico { display: block; width: 22px; height: 22px; }
+  .tab-ico svg { width: 22px; height: 22px; display: block; }
   .hidden { display: none; }
   .field { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 15px; }
   .field select { width: auto; padding: 8px; font-size: 16px; margin-bottom: 0; }
-  .chip { display: inline-block; padding: 4px 10px; border: 1px solid #ccc; border-radius: 999px; font-size: 14px; margin: 0 4px 6px 0; background: #fff; cursor: pointer; }
-  .chip.on { background: #1a73e8; color: #fff; border-color: #1a73e8; }
-  .suggest { border: 1px solid #ddd; border-radius: 8px; background: #fff; margin: -6px 0 10px; max-height: 180px; overflow: auto; }
+  .chip { display: inline-block; padding: 5px 12px; border: 1.5px solid #d6dcd7; border-radius: 999px; font-size: 14px; margin: 0 4px 6px 0; background: #fff; cursor: pointer; transition: background .12s ease, color .12s ease; }
+  .chip.on { background: var(--green); color: #fff; border-color: var(--green); }
+  .suggest { border: 1px solid var(--line); border-radius: 12px; background: #fff; margin: -6px 0 10px; max-height: 180px; overflow: auto; box-shadow: var(--shadow); }
   .suggest div { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; cursor: pointer; font-size: 15px; }
-  .suggest div:hover { background: #f0f6ff; }
-  .attempt { border: 1px solid #e0e0e0; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; }
-  .attempt .meta { font-size: 14px; color: #555; }
+  .suggest div:hover { background: var(--green-soft); }
+  .attempt { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; cursor: pointer; background: #fff; transition: box-shadow .12s ease; }
+  .attempt:hover { box-shadow: var(--shadow); }
+  .attempt .meta { font-size: 14px; color: var(--muted); }
   .wrong-word { color: #d93025; }
   .ok-word { color: #188038; }
   .pron { font-size: 14px; }
-  .pron a { color: #1a73e8; }
+  .pron a { color: var(--green); }
   .levelbtn { flex: 1; min-width: 40px; padding: 8px 4px; font-size: 15px; }
-  .list-word { cursor: pointer; color: #1a73e8; }
+  .list-word { cursor: pointer; color: var(--green); font-weight: 700; }
   .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
   /* BUGFIX 2026-12-02：.hidden 在 .modal-overlay 之前定義，同權重下後面的 display:flex 蓋掉 display:none，
      導致加上 hidden 也關不掉（而且一進頁面就是空白彈窗）。此規則權重更高，確保 hidden 一定隱藏。 */
@@ -71,42 +95,48 @@
   /* A-Z 快速跳轉條（2026-12-02）：7000單字表右側，點／拖著拉可跳到該字母開頭的字 */
   .list-body { display: flex; gap: 6px; align-items: stretch; }
   .list-table-wrap { flex: 1; min-width: 0; }
-  .az-bar { flex: 0 0 28px; position: sticky; top: 12px; height: min(520px, 78vh); display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 6px 0; background: #eef2f7; border-radius: 10px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
-  .az-bar span { display: block; width: 100%; text-align: center; font-size: 12px; line-height: 1.2; font-weight: 600; color: #1a73e8; padding: 1px 0; }
+  .az-bar { flex: 0 0 28px; position: sticky; top: 12px; height: min(520px, 78vh); display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 6px 0; background: var(--green-soft); border-radius: 12px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
+  .az-bar span { display: block; width: 100%; text-align: center; font-size: 12px; line-height: 1.2; font-weight: 600; color: var(--green); padding: 1px 0; }
   .az-bar span.disabled { color: #c0c6cf; font-weight: 400; }
-  .az-bar span.active { background: #1a73e8; color: #fff; border-radius: 6px; }
+  .az-bar span.active { background: var(--green); color: #fff; border-radius: 6px; }
   .pager { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
   .pager button { width: auto; }
 
-  /* 首頁 Landing（2026-12-02）：導覽列＋深綠 Hero＋照片熱點；功能頁本身不變 */
-  .topnav { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid #e5e7eb; }
+  /* 首頁 Landing（2026-12-02 建，2026-12-05 美編）：導覽列＋深綠 Hero＋照片熱點；功能頁本身不變 */
+  .topnav { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
   .nav-inner { max-width: 960px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 16px; }
-  .brand { font-size: 18px; font-weight: 800; color: #0d3b2e; white-space: nowrap; }
-  .brand span { font-size: 14px; font-weight: 600; color: #555; margin-left: 6px; }
-  .nav-links { display: flex; gap: 16px; margin-left: auto; flex-wrap: wrap; }
-  .nav-links a { color: #222; text-decoration: none; font-size: 15px; cursor: pointer; white-space: nowrap; }
-  .nav-links a:hover { color: #1a73e8; }
-  .nav-start { width: auto; padding: 8px 16px; font-size: 15px; background: #fff; color: #222; border: 1px solid #ccc; }
-  .hero { background: linear-gradient(180deg, #0d3b2e, #0a2e23); color: #fff; }
-  .hero-inner { max-width: 960px; margin: 0 auto; padding: 48px 16px 56px; }
-  .hero-badge { display: inline-block; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 6px 14px; font-size: 13px; color: #d9e8dd; }
-  .hero h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.25; margin: 20px 0 16px; }
-  .hero h1 .gold { color: #e8c87a; }
-  .hero-sub { font-size: 16px; line-height: 1.8; color: #e6efe9; max-width: 640px; margin: 0 0 24px; }
+  .brand { font-size: 19px; font-weight: 900; color: var(--green-dark); white-space: nowrap; letter-spacing: .02em; }
+  .brand::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); margin-right: 8px; vertical-align: 1px; }
+  .brand span { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 6px; }
+  .nav-links { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+  .nav-links a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; cursor: pointer; white-space: nowrap; padding: 8px 12px; border-radius: 999px; }
+  .nav-links a:hover { color: var(--green); background: var(--green-soft); }
+  .nav-start { width: auto; padding: 9px 18px; font-size: 15px; background: var(--green); color: #fff; border: none; }
+  .hero { background: linear-gradient(160deg, #0d3b2e 0%, #0a2e23 55%, #0f5b45 130%); color: #fff; }
+  .hero-inner { max-width: 960px; margin: 0 auto; padding: 56px 16px 64px; animation: heroIn .5s ease both; }
+  @keyframes heroIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-badge { display: inline-block; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 700; color: #d9e8dd; background: rgba(255,255,255,.08); }
+  .hero h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.22; margin: 22px 0 16px; text-wrap: balance; letter-spacing: .01em; }
+  .hero h1 .gold { color: var(--gold); }
+  .hero-sub { font-size: 16.5px; line-height: 1.85; color: #e6efe9; max-width: 640px; margin: 0 0 28px; }
   .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-  .hero-btns button { width: auto; padding: 14px 22px; font-size: 16px; }
-  .btn-orange { background: #c2410c; }
-  .btn-ghost { background: transparent; border: 1px solid rgba(255,255,255,.6); }
-  .landing { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
-  .landing h2 { font-size: 20px; margin: 8px 0 8px; }
-  .photo-wrap { position: relative; border-radius: 12px; overflow: hidden; }
+  .hero-btns button { width: auto; padding: 15px 24px; font-size: 16px; border-radius: 999px; }
+  .btn-orange { background: var(--orange); }
+  .btn-ghost { background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,255,255,.6); }
+  .landing { max-width: 960px; margin: 0 auto; padding: 28px 16px; }
+  .landing h2 { font-size: 22px; margin: 8px 0 8px; letter-spacing: .01em; }
+  .landing h2::after { content: ""; display: block; width: 40px; height: 4px; border-radius: 2px; background: var(--gold); margin-top: 8px; }
+  .photo-wrap { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 32px rgba(13,59,46,.18); outline: 1px solid rgba(0,0,0,.06); }
   .photo-wrap img { width: 100%; display: block; }
-  .hotspot { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: #c2410c; color: #fff; border: 2px solid #fff; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transform: translate(-50%, -50%); box-shadow: 0 2px 8px rgba(0,0,0,.4); }
-  .hotspot-words { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-  .hotspot-words button { width: auto; padding: 8px 12px; font-size: 14px; }
-  .how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-  .how-grid .card { margin-bottom: 0; }
-  @media (max-width: 640px) { .nav-links { display: none; } .hero-inner { padding: 32px 16px 40px; } }
+  .photo-caption { position: absolute; left: 14px; bottom: 14px; background: rgba(13,59,46,.82); color: #fff; font-size: 13px; font-weight: 700; padding: 7px 13px; border-radius: 999px; pointer-events: none; }
+  .hotspot { position: absolute; width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; border: 2.5px solid #fff; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transform: translate(-50%, -50%); box-shadow: 0 2px 10px rgba(0,0,0,.45); animation: hotspotPulse 2.4s ease-out infinite; }
+  @keyframes hotspotPulse { 0% { box-shadow: 0 0 0 0 rgba(194,65,12,.45), 0 2px 10px rgba(0,0,0,.45); } 70% { box-shadow: 0 0 0 12px rgba(194,65,12,0), 0 2px 10px rgba(0,0,0,.45); } 100% { box-shadow: 0 0 0 0 rgba(194,65,12,0), 0 2px 10px rgba(0,0,0,.45); } }
+  .hotspot-words { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .hotspot-words button { width: auto; padding: 9px 14px; font-size: 14px; border-radius: 999px; }
+  .how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .how-grid .card { margin-bottom: 0; border-top: 4px solid var(--green); }
+  .how-grid .card b { font-size: 16px; }
+  @media (max-width: 640px) { .nav-links { display: none; } .hero-inner { padding: 36px 16px 44px; } .hero-btns button { flex: 1; } .tabs button { font-size: 11.5px; } }
 </style>
 </head>
 <body>
@@ -140,6 +170,7 @@
   <p class="sub">往下看張照片，點上面的 ? 圓點 — 照片裡的景物就是單字：運河、茅草屋、花叢、木橋、小船。</p>
   <div class="photo-wrap">
     <img src="hero.jpg" alt="運河小鎮全家福：運河、茅草屋、花叢、木橋、小船">
+    <span class="photo-caption">運河小鎮 · 全家福 — 點 ? 學單字</span>
     <button class="hotspot" data-word="cottage" data-pos="n." style="left:32%;top:26%" aria-label="茅草屋 cottage">?</button>
     <button class="hotspot" data-word="flower" data-pos="n./v." style="left:22%;top:52%" aria-label="花叢 flower">?</button>
     <button class="hotspot" data-word="canal" data-pos="n." style="left:55%;top:62%" aria-label="運河 canal">?</button>
@@ -195,12 +226,12 @@
       <p class="hint" style="margin:0">正式版：單字卡只顯示可小考的字（已有中文意思和例句的字）；7000單字表可以看到全部 7000 字，字庫會一批一批補齊。</p>
     </div>
 
-    <div class="tabs">
-      <button id="tabCard" class="active">單字卡</button>
-      <button id="tabQuiz">小考</button>
-      <button id="tabList">7000單字表</button>
-      <button id="tabGroup">字庫</button>
-      <button id="tabRecord">紀錄</button>
+    <div class="tabs" role="tablist" aria-label="學習功能選單">
+      <button id="tabCard" class="active"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span>單字卡</span></button>
+      <button id="tabQuiz"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></span><span>小考</span></button>
+      <button id="tabList"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span>單字表</span></button>
+      <button id="tabGroup"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></span><span>字庫</span></button>
+      <button id="tabRecord"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span>紀錄</span></button>
     </div>
 
     <!-- 單字卡 -->

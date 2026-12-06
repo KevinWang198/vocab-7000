@@ -344,6 +344,8 @@
     <div id="recordView" class="card hidden">
       <h3 style="margin-top:0">小考紀錄（家長查閱）</h3>
       <p class="hint">每次小考都有一筆紀錄，可以重複考，每次都留得下來。點一筆看錯了哪些字。</p>
+      <button id="exportBackupBtn" class="small" style="width:auto;margin-bottom:12px">⬇ 備份學習紀錄（下載 JSON）</button>
+      <p class="hint" id="exportBackupMsg" style="margin:0 0 12px"></p>
       <div id="weekSummary" style="margin-bottom:12px"></div>
       <div id="attemptList"></div>
     </div>
@@ -1350,6 +1352,25 @@ function renderRecords() {
     "<br>不熟字前 10 名：" + (topWrong.length ? topWrong.map(w => w + "（錯 " + progress[w].wrong + " 次）").join("、") : "目前沒有") +
     "<br>照本週速度（每天約 " + Math.round(perDay * 10) / 10 + " 個新字），7000 字預計 " + finishDate + " 前後完成。</div>";
 }
+
+// ---------- 備份學習紀錄 ----------
+async function exportBackup() {
+  const msg = $("exportBackupMsg");
+  if (msg) msg.textContent = "正在備份…";
+  try {
+    await loadAllProgress(); await loadGroups(); await loadAttempts();
+    const data = { account: (auth.currentUser && auth.currentUser.email) || "", uid, exportedAt: new Date().toISOString(), progress, quizHistory: attempts, groups };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    const safe = (data.account || "user").replace(/[^A-Za-z0-9]+/g, "-");
+    a.href = URL.createObjectURL(blob);
+    a.download = safe + "-learning-backup-" + todayStr() + ".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    if (msg) msg.textContent = "已下載備份：進度 " + Object.keys(progress).length + " 字、小考 " + attempts.length + " 筆、字庫 " + Object.keys(groups).length + " 個。";
+  } catch (e) { if (msg) msg.textContent = "備份失敗，請再試一次。"; }
+}
+$("exportBackupBtn").onclick = exportBackup;
 
 // ---------- 首頁 Landing（2026-12-02）：導覽、Hero、照片熱點 ----------
 // 導覽列的連結要跳到對應的功能區；還沒登入時，先捲到登入區。

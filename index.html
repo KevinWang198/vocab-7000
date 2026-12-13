@@ -780,10 +780,18 @@ function showCard(i) {
 $("cardView").onclick = (e) => { if (e.target.tagName === "BUTTON" || e.target.tagName === "SELECT" || e.target.tagName === "A") return; $("fAnswer").classList.toggle("hidden"); };
 $("prevBtn").onclick = () => showCard(cardIdx - 1);
 $("nextBtn").onclick = () => showCard(cardIdx + 1);
+function speakWord(w) {
+  // 語速比照劍橋字典真人發音：單字念得慢而清楚（瀏覽器預設 1.0 太快）
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang = "en-US"; u.rate = 0.75; u.pitch = 1;
+  const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith("en-US")) || speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith("en"));
+  if (v) u.voice = v;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
 $("speakBtn").onclick = (e) => {
   e.stopPropagation();
   const w = sessionWords[cardIdx];
-  try { const u = new SpeechSynthesisUtterance(w); u.lang = "en-US"; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  try { speakWord(w); }
   catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w), "_blank"); }
 };
 
@@ -861,7 +869,7 @@ $("modalCard").onclick = (e) => { if (e.target.tagName === "BUTTON" || e.target.
 $("mSpeakBtn").onclick = (e) => {
   e.stopPropagation();
   if (!modalWord) return;
-  try { const u = new SpeechSynthesisUtterance(modalWord); u.lang = "en-US"; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  try { speakWord(modalWord); }
   catch (err) { window.open("https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(modalWord), "_blank"); }
 };
 $("modalAddToGroupBtn").onclick = async () => {

@@ -191,7 +191,7 @@
   <h2>學習方式</h2>
   <div class="how-grid">
     <div class="card"><b>1 · 每天 20 分鐘，用字卡學新字</b><p class="hint">點一下卡片看中文意思和例句，第一次看到就記下學習日。</p></div>
-    <div class="card"><b>2 · 隔天再用填空小考驗證</b><p class="hint">正式小考：今天剛學的字今天不考，隔天才考；同一字同一天不重複考。今天剛學的字可以當日練習考，但答對不計入、不算熟悉。</p></div>
+    <div class="card"><b>2 · 隔天再用填空小考驗證</b><p class="hint">考試範圍不限制：今天剛學的字可以考、同一天也可以重複考；但今天才學或今天已考過的字，成績不列入狀態轉換，隔天再考對才算學會。</p></div>
     <div class="card"><b>3 · 跨日答對，才算學會</b><p class="hint">不同天答對多次才算真的記住；答錯進錯題，考對兩次才移出。</p></div>
   </div>
 </section>
@@ -287,10 +287,10 @@
           </div>
         </div>
         <button id="startQuizBtn">開始小考</button>
-        <p class="hint" style="margin-top:10px">防短期記憶（正式小考）：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。今天剛學的字可以先用下面的練習考當日練習，但答對不計入、不算熟悉。</p>
+        <p class="hint" style="margin-top:10px">防短期記憶：考試範圍不限制，今天剛學的字可以考、同一天可以重複考；唯一限制是狀態／標籤轉換——今天才學或今天已考過的字，成績不列入轉換，不能標記為學會，隔天再考才算。</p>
         <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
           <h3 style="margin-top:0">今天學的字 · 練習考 <span class="badge practice">短期記憶</span></h3>
-          <p class="hint">今天剛學的字可以先練習考：克漏字、4 選 1，出題方式跟正式小考一樣。但成績會標註「短期記憶」，不會算進未背／學習中／複習中／已背狀態、不會改複習排程、不會進錯題或困難字。正式小考還是要隔天才考今天的字。</p>
+          <p class="hint">今天剛學的字可以先練習考：克漏字、4 選 1，出題方式跟正式小考一樣。但成績會標註「短期記憶」，不會算進未背／學習中／複習中／已背狀態、不會改複習排程、不會進錯題或困難字。今天才學的字在正式小考中考，成績同樣不列入狀態轉換。</p>
           <p class="hint" id="practicePoolHint"></p>
           <button id="startPracticeBtn" class="secondary">開始練習考（短期記憶）</button>
         </div>
@@ -874,7 +874,7 @@ $("modalAddToGroupBtn").onclick = async () => {
 
 // ---------- 小考 ----------
 // 混題：新字（學過但還沒在不同天答對、且不是今天才學）約 3 成、複習（學習中/複習中、到期）約 4 成、已背抽考約 3 成
-// 今天已考過的字今天不再考；今天剛學的字今天不考。
+// 考試範圍不限制；限制只在狀態／標籤轉換。
 function scopeWordsRaw() {
   let pool = Object.keys(enriched);
   if (selectedGroups.size || selectedTags.size) {
@@ -890,14 +890,10 @@ function scopeWordsRaw() {
   return pool;
 }
 function eligibleWords() {
-  const pool = scopeWordsRaw();
-  const today = todayStr();
-  return pool.filter(w => {
-    const p = progress[w];
-    if (p && p.lastQuiz === today) return false;          // 今天考過，不重複考
-    if (p && p.firstSeen === today) return false;          // 今天剛學，今天不考
-    return true;
-  });
+  // 2026-12-13 老王定案：考什麼範圍都不限制——今天剛學的字可以考、同一天考過的字可以重複考。
+  // 唯一限制在考完之後的狀態／標籤轉換（見 answerQuiz）：今天才學的字、以及今天已考過的字，
+  // 成績不列入轉換，不能因此標記為學會。
+  return scopeWordsRaw();
 }
 // 克漏字出題（正式小考和練習考共用：每題隨機抽例句，干擾選項優先同詞性）
 // 防投機猜題（2026-12-13）：範圍 ≤20 字時每題 4 選項至少 3 個是範圍內的字
@@ -1069,11 +1065,20 @@ async function answerQuiz(btn, correct, typed) {
     $("quizBox").appendChild(fb);
   }
   if (correct) quizScore++;
-  quizItems.push({ word: q.word, correct, sentence: q.sentence, type: q.type || "mcq" });
-  // 關鍵：練習考刻意不呼叫 applyAnswer()，所以不會改 correctDays、consec、
-  // stability、difficulty、nextReview、lastQuiz、wrong、wrongList、difficult，
-  // 也就不會影響狀態轉換。正式小考才呼叫。
-  if (quizKind === "formal" || quizKind === "core") await applyAnswer(q.word, correct);
+  // 狀態／標籤轉換的唯一限制（2026-12-13）：今天才學的字、或今天已經考過的字，
+  // 這次成績不列入轉換（不改 correctDays/wrong/wrongList/difficult/排程），不能標記為學會；
+  // 隔天再考才算。練習考一律不轉換。
+  const today = todayStr();
+  const prog = progress[q.word];
+  const noConvert = quizKind === "practice" || (prog && (prog.firstSeen === today || prog.lastQuiz === today));
+  quizItems.push({ word: q.word, correct, sentence: q.sentence, type: q.type || "mcq", shortTerm: !!noConvert });
+  if ((quizKind === "formal" || quizKind === "core") && !noConvert) {
+    await applyAnswer(q.word, correct);
+  } else if (quizKind === "formal" || quizKind === "core") {
+    const pp = progress[q.word] || (progress[q.word] = defaultProgress());
+    pp.lastQuiz = today; // 只記今天考過（供轉換判斷），不動狀態與標籤
+    await saveProgress(q.word);
+  }
   const next = document.createElement("button");
   next.textContent = quizIdx + 1 < quizQuestions.length ? "下一題" : "看結果";
   next.onclick = async () => {
@@ -1100,7 +1105,8 @@ async function finishQuiz() {
     $("quizResultHint").textContent = "這是練習考，成績只標註短期記憶，不會算進未背／學習中／複習中／已背狀態，也不會改複習排程或進錯題清單。這次練習已存進紀錄，家長可以在「紀錄」查看。";
   } else {
     $("quizScore").textContent = (quizKind === "core" ? "核心單小考 — " : "") + "答對 " + quizScore + " / " + quizQuestions.length + " 題";
-    $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。";
+    const stCount = quizItems.filter(i => i.shortTerm).length;
+    $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。" + (stCount ? "其中 " + stCount + " 題是今天才學或今天已考過的字，成績不列入狀態／標籤轉換，隔天再考才算。" : "") + "這次小考已存進紀錄，家長可以在「紀錄」查看。";
   }
   const wrongs = quizItems.filter(i => !i.correct);
   $("quizWrongList").innerHTML = wrongs.length
@@ -1121,7 +1127,7 @@ function setQuizType(kind) {
 $("quizTypeFormal").onclick = () => setQuizType("formal");
 $("quizTypeCore").onclick = () => setQuizType("core");
 $("startQuizBtn").onclick = () => {
-  if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
+  if (!eligibleWords().length) { $("quizPoolHint").textContent = "目前範圍裡沒有可考的字。"; return; }
   buildQuiz(selectedQuizKind);
 };
 $("startPracticeBtn").onclick = () => {
@@ -1161,8 +1167,7 @@ function buildQuizSources() {
   const rawPool = scopeWordsRaw();
   const today = todayStr();
   const learnedToday = rawPool.filter(w => progress[w] && progress[w].firstSeen === today).length;
-  const quizzedToday = rawPool.filter(w => progress[w] && progress[w].lastQuiz === today && progress[w].firstSeen !== today).length;
-  $("quizPoolHint").textContent = "選定範圍共 " + rawPool.length + " 個字" + lvlText + "，目前可考 " + pool.length + " 個（排除今天剛學的 " + learnedToday + " 個、今天已考過的 " + quizzedToday + " 個；全選 = 考全部可考的字）。";
+  $("quizPoolHint").textContent = "選定範圍共 " + rawPool.length + " 個字" + lvlText + "，全部都可以考（全選 = 考滿 " + rawPool.length + " 題）。" + (learnedToday ? "其中今天才學的 " + learnedToday + " 個字，今天考的成績不列入狀態／標籤轉換，隔天再考才算學會。" : "");
   const pp = practicePool();
   $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
   $("startPracticeBtn").disabled = !pp.length;
@@ -1526,7 +1531,7 @@ $("navStartBtn").onclick = goToday;
 $("heroStartBtn").onclick = goToday;
 $("heroTryQuizBtn").onclick = () => {
   if (!uid) { scrollToApp(); $("loginErr").textContent = "請先登入，再試一題小考。"; return; }
-  if (!eligibleWords().length) { showTab("quiz"); scrollToApp(); $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
+  if (!eligibleWords().length) { showTab("quiz"); scrollToApp(); $("quizPoolHint").textContent = "目前範圍裡沒有可考的字。"; return; }
   quizOneShot = true; // 只考 1 題，正式小考規則不變（今天學的、今天考過的照樣排除）
   showTab("quiz");
   buildQuiz();

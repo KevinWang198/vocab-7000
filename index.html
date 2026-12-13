@@ -852,22 +852,23 @@ function eligibleWords() {
   });
 }
 // 克漏字出題（正式小考和練習考共用：每題隨機抽例句，干擾選項優先同詞性）
-// 防投機猜題（2026-12-13）：這次小考範圍 ≤20 字時，每題 4 個選項至少 3 個要是範圍內的字
-// （答案本身 1 個 + 干擾選項 2 個來自範圍內、1 個來自範圍外），避免「選這次新背的字就會對」。
+// 防投機猜題（2026-12-13）：範圍 ≤20 字時每題 4 選項至少 3 個是範圍內的字
+// （答案 1 個 + 干擾 2 個來自範圍內、1 個範圍外）；範圍 21–50 字時 1/2 選項是範圍內的字
+// （答案 1 個 + 干擾 1 個來自範圍內、2 個範圍外），避免「選這次新背的字就會對」。
 function makeQuestions(picked, scopePool) {
   const scope = scopePool && scopePool.length ? scopePool : picked;
   const scopeSet = new Set(scope);
-  const smallScope = scope.length <= 20;
+  const inScopeDistractors = scope.length <= 20 ? 2 : (scope.length <= 50 ? 1 : 0);
   return picked.map(w => {
     const e = enriched[w];
     const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
     const pos = primaryPos(e.pos);
     const isSamePos = x => primaryPos(enriched[x].pos) === pos && enriched[x].pos;
     let distract = [];
-    if (smallScope) {
+    if (inScopeDistractors > 0) {
       const inScope = shuffle(scope.filter(x => x !== w && enriched[x]));
       const inSame = inScope.filter(isSamePos), inOther = inScope.filter(x => !isSamePos(x));
-      distract = inSame.concat(inOther).slice(0, 2); // 範圍內干擾選項 2 個（優先同詞性）
+      distract = inSame.concat(inOther).slice(0, inScopeDistractors); // 範圍內干擾選項（優先同詞性）
       const outside = shuffle(Object.keys(enriched).filter(x => x !== w && !scopeSet.has(x)));
       const outSame = outside.filter(isSamePos), outOther = outside.filter(x => !isSamePos(x));
       distract = distract.concat(outSame.concat(outOther).slice(0, 3 - distract.length));

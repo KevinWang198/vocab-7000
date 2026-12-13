@@ -277,7 +277,14 @@
         <button id="startQuizBtn">開始小考</button>
         <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
           <h3 style="margin-top:0">核心單小考</h3>
-          <p class="hint">模仿學校考卷：Part 1 Filling-in-the-Blank 給首尾字母、自己拼出單字；Part 2 Vocabulary Questions 4 選 1。前半 Part 1、後半 Part 2（題數照上面設定，20 題就是各 10 題）。範圍和防短期記憶規則跟正式小考一樣，成績計入狀態與紀錄。</p>
+          <p class="hint">模仿學校考卷：Part 1 Filling-in-the-Blank 給首尾字母、自己拼出單字；Part 2 Vocabulary Questions 4 選 1。前半 Part 1、後半 Part 2（20 題就是各 10 題）。成績計入狀態與紀錄。</p>
+          <p class="hint" id="coreScopeHint">考試範圍：用上面勾選的字庫／標籤／級別（不勾 = 全部可考的字）。</p>
+          <div class="field"><label for="coreQuizCount">核心單小考題數（可自行輸入）</label>
+            <div class="row">
+              <input id="coreQuizCount" type="number" min="1" step="1" inputmode="numeric" style="flex:1">
+              <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="coreQuizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
+            </div>
+          </div>
           <button id="startCoreBtn" class="secondary">開始核心單小考</button>
         </div>
         <p class="hint" style="margin-top:10px">防短期記憶（正式小考）：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。今天剛學的字可以先用下面的練習考當日練習，但答對不計入、不算熟悉。</p>
@@ -629,6 +636,9 @@ function buildSettingOptions() {
   $("quizCount").value = String(quizCount);
   $("quizCount").disabled = quizCountAll;
   $("quizCountAll").checked = quizCountAll;
+  $("coreQuizCount").value = String(quizCount);
+  $("coreQuizCount").disabled = quizCountAll;
+  $("coreQuizCountAll").checked = quizCountAll;
 }
 async function loadSettings() {
   try {
@@ -648,6 +658,9 @@ async function saveSettings() {
   quizCountAll = $("quizCountAll").checked;
   $("quizCount").value = String(quizCount);
   $("quizCount").disabled = quizCountAll;
+  $("coreQuizCount").value = String(quizCount);
+  $("coreQuizCount").disabled = quizCountAll;
+  $("coreQuizCountAll").checked = quizCountAll;
   try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount, quizCountAll }); } catch (e) {}
   buildSession();
   showCard(0);
@@ -655,6 +668,8 @@ async function saveSettings() {
 $("wordsPerSession").onchange = saveSettings;
 $("quizCount").onchange = saveSettings;
 $("quizCountAll").onchange = saveSettings;
+$("coreQuizCount").onchange = () => { $("quizCount").value = $("coreQuizCount").value; saveSettings(); };
+$("coreQuizCountAll").onchange = () => { $("quizCountAll").checked = $("coreQuizCountAll").checked; saveSettings(); };
 
 // ---------- 登入 ----------
 $("loginBtn").onclick = async () => {
@@ -689,8 +704,12 @@ onAuthStateChanged(auth, async (user) => {
   }
 });
 
-// ---------- 分頁 ----------
-function showTab(name) {
+// ---------- 分頁與上一頁（瀏覽器返回鍵回到上一頁，不直接離開網站） ----------
+let currentTab = "card";
+function pushNav(state) { try { history.pushState(state, ""); } catch (e) {} }
+function showTab(name, push) {
+  if (push !== false && name !== currentTab) pushNav({ tab: name, stage: "setup" });
+  currentTab = name;
   ["tabCard", "tabQuiz", "tabList", "tabGroup", "tabRecord"].forEach(id => $(id).classList.remove("active"));
   ["cardView", "quizView", "listView", "groupView", "recordView"].forEach(id => $(id).classList.add("hidden"));
   const map = { card: ["tabCard", "cardView"], quiz: ["tabQuiz", "quizView"], list: ["tabList", "listView"], group: ["tabGroup", "groupView"], record: ["tabRecord", "recordView"] };
@@ -700,6 +719,24 @@ function showTab(name) {
   if (name === "record") renderRecords();
   if (name === "group") renderGroups();
 }
+function showQuizStage(stage) {
+  $("quizSetup").classList.toggle("hidden", stage !== "setup");
+  $("quizBox").classList.toggle("hidden", stage !== "quiz");
+  $("endQuizBtn").classList.toggle("hidden", stage !== "quiz");
+  $("quizResult").classList.toggle("hidden", stage !== "result");
+  if (stage === "setup") { quizQuestions = []; quizIdx = 0; quizScore = 0; quizItems = []; buildQuizSources(); }
+}
+window.addEventListener("popstate", (e) => {
+  const st = e.state || { tab: "card", stage: "setup" };
+  if (!$("wordModal").classList.contains("hidden")) { closeWordModal(); }
+  showTab(st.tab || "card", false);
+  if ((st.tab || "card") === "quiz") {
+    if (st.stage === "quiz" && quizQuestions.length) showQuizStage("quiz");
+    else if (st.stage === "result" && quizItems.length) showQuizStage("result");
+    else showQuizStage("setup");
+  }
+});
+try { history.replaceState({ tab: "card", stage: "setup" }, ""); } catch (e) {}
 $("tabCard").onclick = () => showTab("card");
 $("tabQuiz").onclick = () => showTab("quiz");
 $("tabList").onclick = () => showTab("list");
@@ -781,6 +818,7 @@ let modalWord = null;
 function openWordModal(w, pos) {
   if (!w) return; // 沒有字就不開，避免彈出空白卡片
   modalWord = w;
+  pushNav({ tab: currentTab, stage: "setup", modal: true });
   const e = enriched[w];
   $("mWord").textContent = w;
   $("mPos").textContent = (e && e.pos) || pos || "";
@@ -918,7 +956,7 @@ function buildPracticeQuiz() {
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
   $("endQuizBtn").classList.remove("hidden");
-  $("endQuizBtn").classList.remove("hidden");
+  pushNav({ tab: "quiz", stage: "quiz" });
   renderQuiz();
 }
 function pickFormalWords(pool, n) {
@@ -965,6 +1003,7 @@ function buildQuiz(kind) {
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
   $("endQuizBtn").classList.remove("hidden");
+  pushNav({ tab: "quiz", stage: "quiz" });
   renderQuiz();
 }
 function renderQuiz() {
@@ -1050,6 +1089,7 @@ async function finishQuiz() {
   $("quizBox").classList.add("hidden");
   $("endQuizBtn").classList.add("hidden");
   $("quizResult").classList.remove("hidden");
+  try { history.replaceState({ tab: "quiz", stage: "result" }, ""); } catch (e) {}
   if (quizKind === "practice") {
     $("quizScore").textContent = "練習 · 短期記憶 — 答對 " + quizScore + " / " + quizQuestions.length + " 題（不計入狀態）";
     $("quizResultHint").textContent = "這是練習考，成績只標註短期記憶，不會算進未背／學習中／複習中／已背狀態，也不會改複習排程或進錯題清單。這次練習已存進紀錄，家長可以在「紀錄」查看。";
@@ -1076,18 +1116,14 @@ $("startPracticeBtn").onclick = () => {
   if (!practicePool().length) { $("practicePoolHint").textContent = "今天還沒有剛學的字，先去單字卡看新字。"; return; }
   buildPracticeQuiz();
 };
-$("retryBtn").onclick = () => { $("quizResult").classList.add("hidden"); $("quizSetup").classList.remove("hidden"); };
+$("retryBtn").onclick = () => { if (history.state && history.state.stage === "result") history.back(); else showQuizStage("setup"); };
 // ---------- 小考中結束考試（2026-12-02） ----------
 // 中途離開：不算完成一次小考，不寫 quizHistory、不編分數、未答的題不算。
 // 已經答過的題目在答題當下已個別處理（正式小考才呼叫 applyAnswer），維持原樣，不另外補算。
 $("endQuizBtn").onclick = () => {
   quizOneShot = false;
-  quizQuestions = []; quizIdx = 0; quizScore = 0; quizItems = [];
-  $("quizBox").classList.add("hidden");
-  $("quizResult").classList.add("hidden");
-  $("endQuizBtn").classList.add("hidden");
-  $("quizSetup").classList.remove("hidden");
-  buildQuizSources(); // 刷新可考字數／練習提示
+  if (history.state && history.state.stage === "quiz") history.back(); // 回到小考設定頁
+  else showQuizStage("setup");
 };
 function buildQuizSources() {
   const box = $("quizSourceChips");
@@ -1111,6 +1147,10 @@ function buildQuizSources() {
   const pool = eligibleWords();
   const lvlText = selectedLevels.size ? "（已選 Level " + [...selectedLevels].sort((a, b) => a - b).join("、") + "）" : "";
   $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個" + lvlText + "（已排除今天學過、今天考過的字）。";
+  const scopeParts = [...selectedGroups].map(gid => "字庫「" + (groups[gid]?.name || "") + "」")
+    .concat([...selectedTags].map(t => t === "difficult" ? "困難字" : "錯題"))
+    .concat(selectedLevels.size ? ["Level " + [...selectedLevels].sort((a, b) => a - b).join("、")] : []);
+  $("coreScopeHint").textContent = "考試範圍：" + (scopeParts.length ? scopeParts.join("＋") : "全部可考的字") + "，共 " + pool.length + " 個字（在上面勾選字庫／標籤／級別可改範圍）。";
   const pp = practicePool();
   $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
   $("startPracticeBtn").disabled = !pp.length;

@@ -275,6 +275,11 @@
         <div id="quizSourceChips"></div>
         <p class="hint" id="quizPoolHint"></p>
         <button id="startQuizBtn">開始小考</button>
+        <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
+          <h3 style="margin-top:0">核心單小考</h3>
+          <p class="hint">模仿學校考卷：Part 1 Filling-in-the-Blank 給首尾字母、自己拼出單字；Part 2 Vocabulary Questions 4 選 1。前半 Part 1、後半 Part 2（題數照上面設定，20 題就是各 10 題）。範圍和防短期記憶規則跟正式小考一樣，成績計入狀態與紀錄。</p>
+          <button id="startCoreBtn" class="secondary">開始核心單小考</button>
+        </div>
         <p class="hint" style="margin-top:10px">防短期記憶（正式小考）：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。今天剛學的字可以先用下面的練習考當日練習，但答對不計入、不算熟悉。</p>
         <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
           <h3 style="margin-top:0">今天學的字 · 練習考 <span class="badge practice">短期記憶</span></h3>
@@ -472,7 +477,7 @@ let wordsPerSession = 10, quizCount = 10, quizCountAll = false;
 let sessionWords = [];
 let cardIdx = 0;
 let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
-let quizKind = "formal"; // "formal" 正式小考（計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
+let quizKind = "formal"; // "formal" 正式小考 / "core" 核心單小考（皆計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
 let quizOneShot = false; // 先試一題小考（Hero 按鈕）：只考 1 題，用過一次就恢復正常題數
 let selectedGroups = new Set(), selectedTags = new Set(), selectedLevels = new Set(); // 選級別：空 = 全部級別
 let listLevel = 1, listFilter = "all", listSearch = "", listPage = 0;
@@ -885,8 +890,15 @@ function makeQuestions(picked, scopePool) {
     // 答案選單顯示句子裡實際的詞形：該加 s 就加 s（例如 savings、headphones）
     const ans = surfaceForm(ex.en, w);
     if (ans !== w && ans.endsWith("s")) distract = distract.map(d => pluralize(d));
-    return { word: w, answer: ans, cloze: clozeSentence(ex.en, w), sentence: ex.en, options: shuffle([ans, ...distract]) };
+    const cloze = clozeSentence(ex.en, w);
+    return { word: w, answer: ans, cloze, hintCloze: cloze.replace("______", hintWord(ans)), sentence: ex.en, options: shuffle([ans, ...distract]), type: "mcq" };
   });
+}
+// Part 1 首尾字母提示（模仿考卷 d____n）：首字母 + 底線 + 尾字母
+function hintWord(ans) {
+  const a = String(ans || "");
+  if (a.length <= 2) return a.charAt(0) + "____";
+  return a.charAt(0) + "_".repeat(Math.max(3, a.length - 2)) + a.charAt(a.length - 1);
 }
 // 今天學的字（firstSeen = 今天）：只能練習考，不能進正式小考
 function practicePool() {
@@ -909,9 +921,7 @@ function buildPracticeQuiz() {
   $("endQuizBtn").classList.remove("hidden");
   renderQuiz();
 }
-function buildQuiz() {
-  quizKind = "formal";
-  const pool = eligibleWords();
+function pickFormalWords(pool, n) {
   const today = todayStr();
   const news = [], reviews = [], spots = [];
   pool.forEach(w => {
@@ -920,25 +930,41 @@ function buildQuiz() {
     if (st === "learned") spots.push(w);
     else if (st === "learning" || st === "reviewing") {
       if (!p.nextReview || p.nextReview <= today) reviews.push(w); else news.push(w);
-    } else news.push(w); // 未背但學過（firstSeen 非今天）→ 當新字
+    } else news.push(w);
   });
-  const n = quizOneShot ? Math.min(1, pool.length) : (quizCountAll ? pool.length : Math.min(quizCount, pool.length));
-  quizOneShot = false; // 用過一次就恢復正常題數
   const nNew = Math.round(n * 0.3), nSpot = Math.round(n * 0.3), nRev = n - nNew - nSpot;
   let picked = [];
-  const take = (arr, k) => { const s = shuffle(arr).slice(0, Math.max(0, k)); picked = picked.concat(s); return s.length; };
-  let gotNew = take(news, nNew), gotRev = take(reviews, nRev), gotSpot = take(spots, nSpot);
-  // 池不夠就用其他池補滿
+  const take = (arr, k) => { const t = shuffle(arr).slice(0, Math.max(0, k)); picked = picked.concat(t); return t.length; };
+  take(news, nNew); take(reviews, nRev); take(spots, nSpot);
   const rest = shuffle(pool.filter(w => !picked.includes(w)));
   while (picked.length < n && rest.length) picked.push(rest.shift());
-  picked = shuffle(picked);
+  return shuffle(picked);
+}
+function buildQuiz(kind) {
+  quizKind = kind || "formal";
+  const pool = eligibleWords();
+  const n = quizOneShot ? Math.min(1, pool.length) : (quizCountAll ? pool.length : Math.min(quizCount, pool.length));
+  quizOneShot = false;
+  const picked = pickFormalWords(pool, n);
   quizQuestions = makeQuestions(picked, pool);
+  if (quizKind === "core") {
+    // 核心單小考：前半 Part 1 拼字填空、後半 Part 2 選擇題；片語不拼字，優先排到 Part 2
+    const half = Math.ceil(quizQuestions.length / 2);
+    const single = quizQuestions.filter(q => !q.answer.includes(" "));
+    const phrase = quizQuestions.filter(q => q.answer.includes(" "));
+    const part1 = single.slice(0, half);
+    const part2 = single.slice(half).concat(phrase);
+    part1.forEach(q => q.type = "spelling");
+    part2.forEach(q => q.type = "mcq");
+    quizQuestions = part1.concat(part2);
+  }
   quizIdx = 0; quizScore = 0; quizItems = [];
-  quizSources = [...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || "")) .concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
+  quizSources = (quizKind === "core" ? ["核心單小考"] : []).concat([...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || ""))).concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
     .concat(selectedLevels.size ? ["級別：Level " + [...selectedLevels].sort((a, b) => a - b).join("、Level ")] : []);
   $("quizSetup").classList.add("hidden");
   $("quizResult").classList.add("hidden");
   $("quizBox").classList.remove("hidden");
+  $("endQuizBtn").classList.remove("hidden");
   renderQuiz();
 }
 function renderQuiz() {
@@ -948,7 +974,30 @@ function renderQuiz() {
   box.innerHTML = "";
   const title = document.createElement("p");
   const practiceTag = quizKind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> <span class='hint'>成績不計入狀態與複習排程</span><br>" : "";
-  title.innerHTML = practiceTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
+  const coreTag = quizKind === "core" ? "<span class='badge'>核心單小考 · " + (q.type === "spelling" ? "Part 1: Filling-in-the-Blank" : "Part 2: Vocabulary Questions") + "</span><br>" : "";
+  if (q.type === "spelling") {
+    title.innerHTML = coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：看首尾字母提示，拼出正確單字填入空格<br><br>" + q.hintCloze;
+    box.appendChild(title);
+    const row = document.createElement("div"); row.className = "row";
+    const input = document.createElement("input");
+    input.type = "text"; input.autocomplete = "off"; input.autocapitalize = "none"; input.spellcheck = false;
+    input.placeholder = "輸入完整單字"; input.style.flex = "1";
+    const submit = document.createElement("button");
+    submit.textContent = "送出答案"; submit.style.width = "auto";
+    const doSubmit = () => {
+      const typed = input.value.trim().toLowerCase();
+      if (!typed) { input.focus(); return; }
+      input.disabled = true; submit.disabled = true;
+      answerQuiz(submit, typed === String(q.answer).toLowerCase(), typed);
+    };
+    submit.onclick = doSubmit;
+    input.onkeydown = e => { if (e.key === "Enter") doSubmit(); };
+    row.appendChild(input); row.appendChild(submit);
+    box.appendChild(row);
+    setTimeout(() => input.focus(), 50);
+    return;
+  }
+  title.innerHTML = practiceTag + coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
   box.appendChild(title);
   const opts = document.createElement("div");
   opts.className = "opts";
@@ -960,7 +1009,7 @@ function renderQuiz() {
   });
   box.appendChild(opts);
 }
-async function answerQuiz(btn, correct) {
+async function answerQuiz(btn, correct, typed) {
   if (quizAnswered) return;
   quizAnswered = true;
   const q = quizQuestions[quizIdx];
@@ -968,13 +1017,19 @@ async function answerQuiz(btn, correct) {
     b.disabled = true;
     if (b.textContent === (q.answer || q.word)) b.classList.add("correct");
   });
-  if (!correct) btn.classList.add("wrong");
+  if (!correct && btn) btn.classList.add("wrong");
+  if (q.type === "spelling") {
+    const fb = document.createElement("p");
+    fb.innerHTML = correct ? "<span class='ok-word'>✓ 答對：" + q.answer + "</span>"
+      : "<span class='wrong-word'>✗ 你寫：" + typed + "　正確答案：" + q.answer + "</span>";
+    $("quizBox").appendChild(fb);
+  }
   if (correct) quizScore++;
-  quizItems.push({ word: q.word, correct, sentence: q.sentence });
+  quizItems.push({ word: q.word, correct, sentence: q.sentence, type: q.type || "mcq" });
   // 關鍵：練習考刻意不呼叫 applyAnswer()，所以不會改 correctDays、consec、
   // stability、difficulty、nextReview、lastQuiz、wrong、wrongList、difficult，
   // 也就不會影響狀態轉換。正式小考才呼叫。
-  if (quizKind === "formal") await applyAnswer(q.word, correct);
+  if (quizKind === "formal" || quizKind === "core") await applyAnswer(q.word, correct);
   const next = document.createElement("button");
   next.textContent = quizIdx + 1 < quizQuestions.length ? "下一題" : "看結果";
   next.onclick = async () => {
@@ -999,19 +1054,23 @@ async function finishQuiz() {
     $("quizScore").textContent = "練習 · 短期記憶 — 答對 " + quizScore + " / " + quizQuestions.length + " 題（不計入狀態）";
     $("quizResultHint").textContent = "這是練習考，成績只標註短期記憶，不會算進未背／學習中／複習中／已背狀態，也不會改複習排程或進錯題清單。這次練習已存進紀錄，家長可以在「紀錄」查看。";
   } else {
-    $("quizScore").textContent = "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+    $("quizScore").textContent = (quizKind === "core" ? "核心單小考 — " : "") + "答對 " + quizScore + " / " + quizQuestions.length + " 題";
     $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。這次小考已存進紀錄，家長可以在「紀錄」查看。";
   }
   const wrongs = quizItems.filter(i => !i.correct);
   $("quizWrongList").innerHTML = wrongs.length
     ? "<p>錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span></p>"
     : "<p>全部答對！</p>";
-  if (quizKind === "formal") buildSession(); // 練習考不重排學習單字
+  if (quizKind !== "practice") buildSession(); // 練習考不重排學習單字
   renderRecords();
 }
 $("startQuizBtn").onclick = () => {
   if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
-  buildQuiz();
+  buildQuiz("formal");
+};
+$("startCoreBtn").onclick = () => {
+  if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
+  buildQuiz("core");
 };
 $("startPracticeBtn").onclick = () => {
   if (!practicePool().length) { $("practicePoolHint").textContent = "今天還沒有剛學的字，先去單字卡看新字。"; return; }
@@ -1340,7 +1399,7 @@ function renderRecords() {
     const div = document.createElement("div");
     div.className = "attempt";
     const wrongs = (a.items || []).filter(i => !i.correct);
-    const kindBadge = a.kind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> " : "<span class='badge'>正式小考</span> ";
+    const kindBadge = a.kind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> " : (a.kind === "core" ? "<span class='badge'>核心單小考</span> " : "<span class='badge'>正式小考</span> ");
     div.innerHTML = kindBadge + "<b>" + a.date + "</b> · " + a.score + " / " + a.total + " 題" +
       (a.sources && a.sources.length ? " · " + a.sources.join("、") : "") +
       "<br><span class='meta'>" + (wrongs.length ? "錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span>" : "全部答對") + "</span>";

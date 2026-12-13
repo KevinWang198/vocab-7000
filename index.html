@@ -875,7 +875,7 @@ $("modalAddToGroupBtn").onclick = async () => {
 // ---------- 小考 ----------
 // 混題：新字（學過但還沒在不同天答對、且不是今天才學）約 3 成、複習（學習中/複習中、到期）約 4 成、已背抽考約 3 成
 // 今天已考過的字今天不再考；今天剛學的字今天不考。
-function eligibleWords() {
+function scopeWordsRaw() {
   let pool = Object.keys(enriched);
   if (selectedGroups.size || selectedTags.size) {
     const set = new Set();
@@ -887,6 +887,10 @@ function eligibleWords() {
   // 級別篩選（7000 字表難度 Level 1–6，多選）：有勾才篩，沒勾就是全部級別；
   // 與群組／標籤是「交集」，且同樣受防短期記憶規則約束（見下方今天學的、今天考過的排除）。
   if (selectedLevels.size) pool = pool.filter(w => selectedLevels.has(enriched[w].level));
+  return pool;
+}
+function eligibleWords() {
+  const pool = scopeWordsRaw();
   const today = todayStr();
   return pool.filter(w => {
     const p = progress[w];
@@ -1154,7 +1158,11 @@ function buildQuizSources() {
   for (let lv = 1; lv <= 6; lv++) mk("Level " + lv, lv, selectedLevels);
   const pool = eligibleWords();
   const lvlText = selectedLevels.size ? "（已選 Level " + [...selectedLevels].sort((a, b) => a - b).join("、") + "）" : "";
-  $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個" + lvlText + "（已排除今天學過、今天考過的字）。";
+  const rawPool = scopeWordsRaw();
+  const today = todayStr();
+  const learnedToday = rawPool.filter(w => progress[w] && progress[w].firstSeen === today).length;
+  const quizzedToday = rawPool.filter(w => progress[w] && progress[w].lastQuiz === today && progress[w].firstSeen !== today).length;
+  $("quizPoolHint").textContent = "選定範圍共 " + rawPool.length + " 個字" + lvlText + "，目前可考 " + pool.length + " 個（排除今天剛學的 " + learnedToday + " 個、今天已考過的 " + quizzedToday + " 個；全選 = 考全部可考的字）。";
   const pp = practicePool();
   $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
   $("startPracticeBtn").disabled = !pp.length;

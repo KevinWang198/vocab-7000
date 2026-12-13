@@ -274,6 +274,7 @@
         <div>
           <span class="chip on" id="quizTypeFormal">一般單字</span>
           <span class="chip" id="quizTypeCore">核心單題型</span>
+          <span class="chip" id="quizTypeCoreZh">核心單中文</span>
         </div>
         <p class="hint" id="quizTypeHint">一般單字：克漏字 4 選 1。</p>
         <h3>2. 選題庫範圍與題數</h3>
@@ -938,7 +939,7 @@ function makeQuestions(picked, scopePool) {
     const ans = surfaceForm(ex.en, w);
     if (ans !== w && ans.endsWith("s")) distract = distract.map(d => pluralize(d));
     const cloze = clozeSentence(ex.en, w);
-    return { word: w, answer: ans, cloze, hintCloze: cloze.replace("______", hintWord(ans)), sentence: ex.en, options: shuffle([ans, ...distract]), type: "mcq" };
+    return { word: w, answer: ans, cloze, hintCloze: cloze.replace("______", hintWord(ans)), sentence: ex.en, sentenceZh: ex.zh || "", options: shuffle([ans, ...distract]), type: "mcq" };
   });
 }
 // Part 1 首尾字母提示（模仿考卷 d____n）：首字母 + 底線 + 尾字母
@@ -994,7 +995,7 @@ function buildQuiz(kind) {
   quizOneShot = false;
   const picked = pickFormalWords(pool, n);
   quizQuestions = makeQuestions(picked, pool);
-  if (quizKind === "core") {
+  if (quizKind === "core" || quizKind === "coreZh") {
     // 核心單小考：前半 Part 1 拼字填空、後半 Part 2 選擇題；片語不拼字，優先排到 Part 2
     const half = Math.ceil(quizQuestions.length / 2);
     const single = quizQuestions.filter(q => !q.answer.includes(" "));
@@ -1006,7 +1007,7 @@ function buildQuiz(kind) {
     quizQuestions = part1.concat(part2);
   }
   quizIdx = 0; quizScore = 0; quizItems = [];
-  quizSources = (quizKind === "core" ? ["核心單小考"] : []).concat([...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || ""))).concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
+  quizSources = (quizKind === "core" ? ["核心單小考"] : (quizKind === "coreZh" ? ["核心單中文"] : [])).concat([...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || ""))).concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
     .concat(selectedLevels.size ? ["級別：Level " + [...selectedLevels].sort((a, b) => a - b).join("、Level ")] : []);
   $("quizSetup").classList.add("hidden");
   $("quizResult").classList.add("hidden");
@@ -1022,9 +1023,9 @@ function renderQuiz() {
   box.innerHTML = "";
   const title = document.createElement("p");
   const practiceTag = quizKind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> <span class='hint'>成績不計入狀態與複習排程</span><br>" : "";
-  const coreTag = quizKind === "core" ? "<span class='badge'>核心單小考 · " + (q.type === "spelling" ? "Part 1: Filling-in-the-Blank" : "Part 2: Vocabulary Questions") + "</span><br>" : "";
+  const coreTag = (quizKind === "core" || quizKind === "coreZh") ? "<span class='badge'>" + (quizKind === "coreZh" ? "核心單中文" : "核心單小考") + " · " + (q.type === "spelling" ? "Part 1: Filling-in-the-Blank" : "Part 2: Vocabulary Questions") + "</span><br>" : "";
   if (q.type === "spelling") {
-    title.innerHTML = coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：看首尾字母提示，拼出正確單字填入空格<br><br>" + q.hintCloze;
+    title.innerHTML = coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：看首尾字母提示，拼出正確單字填入空格<br><br>" + q.hintCloze + (quizKind === "coreZh" && q.sentenceZh ? "<br><span class='hint'>中文：" + q.sentenceZh + "</span>" : "");
     box.appendChild(title);
     const row = document.createElement("div"); row.className = "row";
     const input = document.createElement("input");
@@ -1045,7 +1046,7 @@ function renderQuiz() {
     setTimeout(() => input.focus(), 50);
     return;
   }
-  title.innerHTML = practiceTag + coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze;
+  title.innerHTML = practiceTag + coreTag + "<b>第 " + (quizIdx + 1) + " / " + quizQuestions.length + " 題</b>：請選一個字填入空格<br><br>" + q.cloze + (quizKind === "coreZh" && q.sentenceZh ? "<br><span class='hint'>中文：" + q.sentenceZh + "</span>" : "");
   box.appendChild(title);
   const opts = document.createElement("div");
   opts.className = "opts";
@@ -1080,14 +1081,14 @@ async function answerQuiz(btn, correct, typed) {
   const prog = progress[q.word];
   const noConvert = quizKind === "practice" || (prog && (prog.firstSeen === today || prog.lastQuiz === today));
   quizItems.push({ word: q.word, correct, sentence: q.sentence, type: q.type || "mcq", shortTerm: !!noConvert });
-  if ((quizKind === "formal" || quizKind === "core") && !noConvert) {
+  if ((quizKind === "formal" || quizKind === "core" || quizKind === "coreZh") && !noConvert) {
     await applyAnswer(q.word, correct);
   } else {
     // 2026-12-13 老王定案：只要答錯就進錯題，不管今天才學、今天已考過、或練習考。
     // 但答對仍不列入狀態／標籤轉換（不能標記學會、不能移出錯題）。
     const pp = progress[q.word] || (progress[q.word] = defaultProgress());
     if (!correct) { pp.wrong = (pp.wrong || 0) + 1; pp.wrongList = true; pp.wrongListCorrect = 0; if (pp.wrong >= 3) pp.difficult = true; }
-    if (quizKind === "formal" || quizKind === "core") pp.lastQuiz = today;
+    if (quizKind === "formal" || quizKind === "core" || quizKind === "coreZh") pp.lastQuiz = today;
     await saveProgress(q.word);
   }
   const next = document.createElement("button");
@@ -1115,7 +1116,7 @@ async function finishQuiz() {
     $("quizScore").textContent = "練習 · 短期記憶 — 答對 " + quizScore + " / " + quizQuestions.length + " 題（不計入狀態）";
     $("quizResultHint").textContent = "這是練習考，成績只標註短期記憶，不會算進未背／學習中／複習中／已背狀態，也不會改複習排程或進錯題清單。這次練習已存進紀錄，家長可以在「紀錄」查看。";
   } else {
-    $("quizScore").textContent = (quizKind === "core" ? "核心單小考 — " : "") + "答對 " + quizScore + " / " + quizQuestions.length + " 題";
+    $("quizScore").textContent = (quizKind === "core" ? "核心單小考 — " : (quizKind === "coreZh" ? "核心單中文 — " : "")) + "答對 " + quizScore + " / " + quizQuestions.length + " 題";
     const stCount = quizItems.filter(i => i.shortTerm).length;
     $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。" + (stCount ? "其中 " + stCount + " 題是今天才學或今天已考過的字，成績不列入狀態轉換（答錯仍進錯題），隔天再考才算學會。" : "") + "這次小考已存進紀錄，家長可以在「紀錄」查看。";
   }
@@ -1130,13 +1131,17 @@ function setQuizType(kind) {
   selectedQuizKind = kind;
   $("quizTypeFormal").classList.toggle("on", kind === "formal");
   $("quizTypeCore").classList.toggle("on", kind === "core");
+  $("quizTypeCoreZh").classList.toggle("on", kind === "coreZh");
   $("quizTypeHint").textContent = kind === "core"
     ? "核心單題型：模仿學校考卷，前半 Part 1 給首尾字母拼字填空、後半 Part 2 選擇題（20 題就是各 10 題）。"
-    : "一般單字：克漏字 4 選 1。";
-  $("startQuizBtn").textContent = kind === "core" ? "開始核心單小考" : "開始小考";
+    : (kind === "coreZh"
+      ? "核心單中文：跟核心單題型一樣，前半 Part 1 拼字填空、後半 Part 2 選擇題，差別是每題多附例句的中文翻譯。"
+      : "一般單字：克漏字 4 選 1。");
+  $("startQuizBtn").textContent = kind === "core" ? "開始核心單小考" : (kind === "coreZh" ? "開始核心單中文小考" : "開始小考");
 }
 $("quizTypeFormal").onclick = () => setQuizType("formal");
 $("quizTypeCore").onclick = () => setQuizType("core");
+$("quizTypeCoreZh").onclick = () => setQuizType("coreZh");
 $("startQuizBtn").onclick = () => {
   if (!eligibleWords().length) { $("quizPoolHint").textContent = "目前範圍裡沒有可考的字。"; return; }
   buildQuiz(selectedQuizKind);
@@ -1467,7 +1472,7 @@ function renderRecords() {
     const div = document.createElement("div");
     div.className = "attempt";
     const wrongs = (a.items || []).filter(i => !i.correct);
-    const kindBadge = a.kind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> " : (a.kind === "core" ? "<span class='badge'>核心單小考</span> " : "<span class='badge'>正式小考</span> ");
+    const kindBadge = a.kind === "practice" ? "<span class='badge practice'>練習 · 短期記憶</span> " : (a.kind === "core" ? "<span class='badge'>核心單小考</span> " : (a.kind === "coreZh" ? "<span class='badge'>核心單中文</span> " : "<span class='badge'>正式小考</span> "));
     div.innerHTML = kindBadge + "<b>" + a.date + "</b> · " + a.score + " / " + a.total + " 題" +
       (a.sources && a.sources.length ? " · " + a.sources.join("、") : "") +
       "<br><span class='meta'>" + (wrongs.length ? "錯的字：<span class='wrong-word'>" + wrongs.map(i => i.word).join("、") + "</span>" : "全部答對") + "</span>";

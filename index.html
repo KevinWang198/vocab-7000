@@ -287,6 +287,11 @@
             <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="setupQuizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
           </div>
         </div>
+        <div class="field hidden" id="coreCountRow" style="justify-content:flex-start;flex-wrap:wrap">
+          <label>填空題 <input id="coreSpellingCount" type="number" min="0" step="1" inputmode="numeric" style="width:72px;display:inline-block;margin:0 4px"> 題</label>
+          <label>選擇題 <input id="coreMcqCount" type="number" min="0" step="1" inputmode="numeric" style="width:72px;display:inline-block;margin:0 4px"> 題</label>
+          <span class="hint">（核心單／核心單中文專用，總題數＝兩者相加；勾全選時自動一半一半）</span>
+        </div>
         <button id="startQuizBtn">開始小考</button>
         <p class="hint" style="margin-top:10px">防短期記憶：考試範圍不限制，今天剛學的字可以考、同一天可以重複考；唯一限制是狀態／標籤轉換——今天才學或今天已考過的字，成績不列入轉換，不能標記為學會，隔天再考才算。</p>
         <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
@@ -991,17 +996,21 @@ function pickFormalWords(pool, n) {
 function buildQuiz(kind) {
   quizKind = kind || "formal";
   const pool = eligibleWords();
-  const n = quizOneShot ? Math.min(1, pool.length) : (quizCountAll ? pool.length : Math.min(quizCount, pool.length));
+  const isCore = quizKind === "core" || quizKind === "coreZh";
+  const coreSpellingN = isCore ? Math.max(0, parseInt(($("coreSpellingCount") || {}).value, 10) || 0) : 0;
+  const coreMcqN = isCore ? Math.max(0, parseInt(($("coreMcqCount") || {}).value, 10) || 0) : 0;
+  const coreCustom = isCore && !quizCountAll && (coreSpellingN + coreMcqN) > 0;
+  const n = quizOneShot ? Math.min(1, pool.length) : (quizCountAll ? pool.length : Math.min(coreCustom ? coreSpellingN + coreMcqN : quizCount, pool.length));
   quizOneShot = false;
   const picked = pickFormalWords(pool, n);
   quizQuestions = makeQuestions(picked, pool);
   if (quizKind === "core" || quizKind === "coreZh") {
     // 核心單小考：前半 Part 1 拼字填空、後半 Part 2 選擇題；片語不拼字，優先排到 Part 2
-    const half = Math.ceil(quizQuestions.length / 2);
+    const half = coreCustom ? Math.min(coreSpellingN, quizQuestions.length) : Math.ceil(quizQuestions.length / 2);
     const single = quizQuestions.filter(q => !q.answer.includes(" "));
     const phrase = quizQuestions.filter(q => q.answer.includes(" "));
     const part1 = single.slice(0, half);
-    const part2 = single.slice(half).concat(phrase);
+    const part2 = single.slice(part1.length).concat(phrase);
     part1.forEach(q => q.type = "spelling");
     part2.forEach(q => q.type = "mcq");
     quizQuestions = part1.concat(part2);
@@ -1137,6 +1146,12 @@ function setQuizType(kind) {
     : (kind === "coreZh"
       ? "核心單中文：跟核心單題型一樣，前半 Part 1 拼字填空、後半 Part 2 選擇題，差別是每題多附例句的中文翻譯。"
       : "一般單字：克漏字 4 選 1。");
+  const isCoreType = kind === "core" || kind === "coreZh";
+  $("coreCountRow").classList.toggle("hidden", !isCoreType);
+  if (isCoreType && !$("coreSpellingCount").value && !$("coreMcqCount").value) {
+    $("coreSpellingCount").value = String(Math.ceil(quizCount / 2));
+    $("coreMcqCount").value = String(Math.floor(quizCount / 2));
+  }
   $("startQuizBtn").textContent = kind === "core" ? "開始核心單小考" : (kind === "coreZh" ? "開始核心單中文小考" : "開始小考");
 }
 $("quizTypeFormal").onclick = () => setQuizType("formal");

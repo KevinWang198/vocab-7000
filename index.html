@@ -1074,9 +1074,12 @@ async function answerQuiz(btn, correct, typed) {
   quizItems.push({ word: q.word, correct, sentence: q.sentence, type: q.type || "mcq", shortTerm: !!noConvert });
   if ((quizKind === "formal" || quizKind === "core") && !noConvert) {
     await applyAnswer(q.word, correct);
-  } else if (quizKind === "formal" || quizKind === "core") {
+  } else {
+    // 2026-12-13 老王定案：只要答錯就進錯題，不管今天才學、今天已考過、或練習考。
+    // 但答對仍不列入狀態／標籤轉換（不能標記學會、不能移出錯題）。
     const pp = progress[q.word] || (progress[q.word] = defaultProgress());
-    pp.lastQuiz = today; // 只記今天考過（供轉換判斷），不動狀態與標籤
+    if (!correct) { pp.wrong = (pp.wrong || 0) + 1; pp.wrongList = true; pp.wrongListCorrect = 0; if (pp.wrong >= 3) pp.difficult = true; }
+    if (quizKind === "formal" || quizKind === "core") pp.lastQuiz = today;
     await saveProgress(q.word);
   }
   const next = document.createElement("button");
@@ -1106,7 +1109,7 @@ async function finishQuiz() {
   } else {
     $("quizScore").textContent = (quizKind === "core" ? "核心單小考 — " : "") + "答對 " + quizScore + " / " + quizQuestions.length + " 題";
     const stCount = quizItems.filter(i => i.shortTerm).length;
-    $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。" + (stCount ? "其中 " + stCount + " 題是今天才學或今天已考過的字，成績不列入狀態／標籤轉換，隔天再考才算。" : "") + "這次小考已存進紀錄，家長可以在「紀錄」查看。";
+    $("quizResultHint").textContent = "答對才算進度；答錯的進錯題清單，考對兩次才移出。" + (stCount ? "其中 " + stCount + " 題是今天才學或今天已考過的字，成績不列入狀態轉換（答錯仍進錯題），隔天再考才算學會。" : "") + "這次小考已存進紀錄，家長可以在「紀錄」查看。";
   }
   const wrongs = quizItems.filter(i => !i.correct);
   $("quizWrongList").innerHTML = wrongs.length
@@ -1167,7 +1170,7 @@ function buildQuizSources() {
   const rawPool = scopeWordsRaw();
   const today = todayStr();
   const learnedToday = rawPool.filter(w => progress[w] && progress[w].firstSeen === today).length;
-  $("quizPoolHint").textContent = "選定範圍共 " + rawPool.length + " 個字" + lvlText + "，全部都可以考（全選 = 考滿 " + rawPool.length + " 題）。" + (learnedToday ? "其中今天才學的 " + learnedToday + " 個字，今天考的成績不列入狀態／標籤轉換，隔天再考才算學會。" : "");
+  $("quizPoolHint").textContent = "選定範圍共 " + rawPool.length + " 個字" + lvlText + "，全部都可以考（全選 = 考滿 " + rawPool.length + " 題）。" + (learnedToday ? "其中今天才學的 " + learnedToday + " 個字，今天考的成績不列入狀態轉換（答錯仍進錯題），隔天再考才算學會。" : "");
   const pp = practicePool();
   $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
   $("startPracticeBtn").disabled = !pp.length;

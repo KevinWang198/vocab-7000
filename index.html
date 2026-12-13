@@ -270,23 +270,23 @@
     <!-- 小考 -->
     <div id="quizView" class="card hidden">
       <div id="quizSetup">
-        <h3 style="margin-top:0">考哪些字？</h3>
+        <h3 style="margin-top:0">1. 選擇小考類型</h3>
+        <div>
+          <span class="chip on" id="quizTypeFormal">一般單字</span>
+          <span class="chip" id="quizTypeCore">核心單題型</span>
+        </div>
+        <p class="hint" id="quizTypeHint">一般單字：克漏字 4 選 1。</p>
+        <h3>2. 選題庫範圍與題數</h3>
         <p class="hint">不勾就是考全部可考的字。勾字庫、標籤或級別可以多選，會混著考；級別是 7000 字表的難度（Level 1–6）。</p>
         <div id="quizSourceChips"></div>
         <p class="hint" id="quizPoolHint"></p>
-        <button id="startQuizBtn">開始小考</button>
-        <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
-          <h3 style="margin-top:0">核心單小考</h3>
-          <p class="hint">模仿學校考卷：Part 1 Filling-in-the-Blank 給首尾字母、自己拼出單字；Part 2 Vocabulary Questions 4 選 1。前半 Part 1、後半 Part 2（20 題就是各 10 題）。成績計入狀態與紀錄。</p>
-          <p class="hint" id="coreScopeHint">考試範圍：用上面勾選的字庫／標籤／級別（不勾 = 全部可考的字）。</p>
-          <div class="field"><label for="coreQuizCount">核心單小考題數（可自行輸入）</label>
-            <div class="row">
-              <input id="coreQuizCount" type="number" min="1" step="1" inputmode="numeric" style="flex:1">
-              <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="coreQuizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
-            </div>
+        <div class="field"><label for="setupQuizCount">考幾題（可自行輸入）</label>
+          <div class="row">
+            <input id="setupQuizCount" type="number" min="1" step="1" inputmode="numeric" style="flex:1">
+            <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="setupQuizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
           </div>
-          <button id="startCoreBtn" class="secondary">開始核心單小考</button>
         </div>
+        <button id="startQuizBtn">開始小考</button>
         <p class="hint" style="margin-top:10px">防短期記憶（正式小考）：今天剛學的字今天不考，隔天才考；同一個字同一天不重複考；10 題約 3 題新字、4 題複習、3 題抽考已背的字。今天剛學的字可以先用下面的練習考當日練習，但答對不計入、不算熟悉。</p>
         <div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
           <h3 style="margin-top:0">今天學的字 · 練習考 <span class="badge practice">短期記憶</span></h3>
@@ -484,6 +484,7 @@ let wordsPerSession = 10, quizCount = 10, quizCountAll = false;
 let sessionWords = [];
 let cardIdx = 0;
 let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
+let selectedQuizKind = "formal"; // 小考類型選擇：formal 一般單字 / core 核心單題型
 let quizKind = "formal"; // "formal" 正式小考 / "core" 核心單小考（皆計入狀態）/ "practice" 練習考（短期記憶，不計入狀態）
 let quizOneShot = false; // 先試一題小考（Hero 按鈕）：只考 1 題，用過一次就恢復正常題數
 let selectedGroups = new Set(), selectedTags = new Set(), selectedLevels = new Set(); // 選級別：空 = 全部級別
@@ -636,9 +637,9 @@ function buildSettingOptions() {
   $("quizCount").value = String(quizCount);
   $("quizCount").disabled = quizCountAll;
   $("quizCountAll").checked = quizCountAll;
-  $("coreQuizCount").value = String(quizCount);
-  $("coreQuizCount").disabled = quizCountAll;
-  $("coreQuizCountAll").checked = quizCountAll;
+  $("setupQuizCount").value = String(quizCount);
+  $("setupQuizCount").disabled = quizCountAll;
+  $("setupQuizCountAll").checked = quizCountAll;
 }
 async function loadSettings() {
   try {
@@ -658,9 +659,9 @@ async function saveSettings() {
   quizCountAll = $("quizCountAll").checked;
   $("quizCount").value = String(quizCount);
   $("quizCount").disabled = quizCountAll;
-  $("coreQuizCount").value = String(quizCount);
-  $("coreQuizCount").disabled = quizCountAll;
-  $("coreQuizCountAll").checked = quizCountAll;
+  $("setupQuizCount").value = String(quizCount);
+  $("setupQuizCount").disabled = quizCountAll;
+  $("setupQuizCountAll").checked = quizCountAll;
   try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount, quizCountAll }); } catch (e) {}
   buildSession();
   showCard(0);
@@ -668,8 +669,8 @@ async function saveSettings() {
 $("wordsPerSession").onchange = saveSettings;
 $("quizCount").onchange = saveSettings;
 $("quizCountAll").onchange = saveSettings;
-$("coreQuizCount").onchange = () => { $("quizCount").value = $("coreQuizCount").value; saveSettings(); };
-$("coreQuizCountAll").onchange = () => { $("quizCountAll").checked = $("coreQuizCountAll").checked; saveSettings(); };
+$("setupQuizCount").onchange = () => { $("quizCount").value = $("setupQuizCount").value; saveSettings(); };
+$("setupQuizCountAll").onchange = () => { $("quizCountAll").checked = $("setupQuizCountAll").checked; saveSettings(); };
 
 // ---------- 登入 ----------
 $("loginBtn").onclick = async () => {
@@ -1104,13 +1105,20 @@ async function finishQuiz() {
   if (quizKind !== "practice") buildSession(); // 練習考不重排學習單字
   renderRecords();
 }
+function setQuizType(kind) {
+  selectedQuizKind = kind;
+  $("quizTypeFormal").classList.toggle("on", kind === "formal");
+  $("quizTypeCore").classList.toggle("on", kind === "core");
+  $("quizTypeHint").textContent = kind === "core"
+    ? "核心單題型：模仿學校考卷，前半 Part 1 給首尾字母拼字填空、後半 Part 2 選擇題（20 題就是各 10 題）。"
+    : "一般單字：克漏字 4 選 1。";
+  $("startQuizBtn").textContent = kind === "core" ? "開始核心單小考" : "開始小考";
+}
+$("quizTypeFormal").onclick = () => setQuizType("formal");
+$("quizTypeCore").onclick = () => setQuizType("core");
 $("startQuizBtn").onclick = () => {
   if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
-  buildQuiz("formal");
-};
-$("startCoreBtn").onclick = () => {
-  if (!eligibleWords().length) { $("quizPoolHint").textContent = "今天沒有可考的字（今天學的明天再考，今天考過的不重考）。"; return; }
-  buildQuiz("core");
+  buildQuiz(selectedQuizKind);
 };
 $("startPracticeBtn").onclick = () => {
   if (!practicePool().length) { $("practicePoolHint").textContent = "今天還沒有剛學的字，先去單字卡看新字。"; return; }
@@ -1147,10 +1155,6 @@ function buildQuizSources() {
   const pool = eligibleWords();
   const lvlText = selectedLevels.size ? "（已選 Level " + [...selectedLevels].sort((a, b) => a - b).join("、") + "）" : "";
   $("quizPoolHint").textContent = "目前可考的字有 " + pool.length + " 個" + lvlText + "（已排除今天學過、今天考過的字）。";
-  const scopeParts = [...selectedGroups].map(gid => "字庫「" + (groups[gid]?.name || "") + "」")
-    .concat([...selectedTags].map(t => t === "difficult" ? "困難字" : "錯題"))
-    .concat(selectedLevels.size ? ["Level " + [...selectedLevels].sort((a, b) => a - b).join("、")] : []);
-  $("coreScopeHint").textContent = "考試範圍：" + (scopeParts.length ? scopeParts.join("＋") : "全部可考的字") + "，共 " + pool.length + " 個字（在上面勾選字庫／標籤／級別可改範圍）。";
   const pp = practicePool();
   $("practicePoolHint").textContent = pp.length ? "今天剛學的字有 " + pp.length + " 個可以練習。" : "今天還沒有剛學的字（先去單字卡看新字）。";
   $("startPracticeBtn").disabled = !pp.length;

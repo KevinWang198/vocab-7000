@@ -281,7 +281,7 @@
         <p class="hint">不勾就是考全部可考的字。勾字庫、標籤或級別可以多選，會混著考；級別是 7000 字表的難度（Level 1–6）。</p>
         <div id="quizSourceChips"></div>
         <p class="hint" id="quizPoolHint"></p>
-        <div class="field"><label for="setupQuizCount">考幾題（可自行輸入）</label>
+        <div class="field"><label for="setupQuizCount" id="setupQuizCountLabel">考幾題（可自行輸入）</label>
           <div class="row">
             <input id="setupQuizCount" type="number" min="1" step="1" inputmode="numeric" style="flex:1">
             <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="setupQuizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
@@ -1148,6 +1148,8 @@ function setQuizType(kind) {
       : "一般單字：克漏字 4 選 1。");
   const isCoreType = kind === "core" || kind === "coreZh";
   $("coreCountRow").classList.toggle("hidden", !isCoreType);
+  $("setupQuizCountLabel").classList.toggle("hidden", isCoreType);
+  $("setupQuizCount").classList.toggle("hidden", isCoreType);
   if (isCoreType && !$("coreSpellingCount").value && !$("coreMcqCount").value) {
     $("coreSpellingCount").value = String(Math.ceil(quizCount / 2));
     $("coreMcqCount").value = String(Math.floor(quizCount / 2));

@@ -220,8 +220,11 @@
       <div class="field"><label for="wordsPerSession">每次要背幾個字</label>
         <select id="wordsPerSession"></select>
       </div>
-      <div class="field"><label for="quizCount">每次考幾題</label>
-        <select id="quizCount"></select>
+      <div class="field"><label for="quizCount">每次考幾題（可自行輸入）</label>
+        <div class="row">
+          <input id="quizCount" type="number" min="1" step="1" inputmode="numeric" style="flex:1">
+          <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#555;white-space:nowrap"><input id="quizCountAll" type="checkbox"> 全選（考全部可考的字）</label>
+        </div>
       </div>
       <p class="hint" style="margin:0">正式版：單字卡只顯示可小考的字（已有中文意思和例句的字）；7000單字表可以看到全部 7000 字，字庫會一批一批補齊。</p>
     </div>
@@ -465,7 +468,7 @@ let wordsIndex = null;  // [[word, level], ...] for autocomplete
 let progress = {};      // word -> progress doc
 let groups = {};        // groupId -> {name, words:[...]}
 let attempts = [];      // quiz history, newest first
-let wordsPerSession = 10, quizCount = 10;
+let wordsPerSession = 10, quizCount = 10, quizCountAll = false;
 let sessionWords = [];
 let cardIdx = 0;
 let quizQuestions = [], quizIdx = 0, quizScore = 0, quizAnswered = false, quizItems = [], quizSources = [];
@@ -612,13 +615,15 @@ async function loadAttempts() {
 
 // ---------- 設定 ----------
 function buildSettingOptions() {
-  const w = $("wordsPerSession"), q = $("quizCount");
-  w.innerHTML = ""; q.innerHTML = "";
+  const w = $("wordsPerSession");
+  w.innerHTML = "";
   for (let i = 1; i <= 20; i++) {
     const o1 = document.createElement("option"); o1.value = i; o1.textContent = i + " 個"; w.appendChild(o1);
-    const o2 = document.createElement("option"); o2.value = i; o2.textContent = i + " 題"; q.appendChild(o2);
   }
-  w.value = String(wordsPerSession); q.value = String(quizCount);
+  w.value = String(wordsPerSession);
+  $("quizCount").value = String(quizCount);
+  $("quizCount").disabled = quizCountAll;
+  $("quizCountAll").checked = quizCountAll;
 }
 async function loadSettings() {
   try {
@@ -626,20 +631,25 @@ async function loadSettings() {
     if (snap.exists()) {
       const s = snap.data();
       if (s.wordsPerSession) wordsPerSession = Math.min(20, Math.max(1, s.wordsPerSession));
-      if (s.quizCount) quizCount = Math.min(20, Math.max(1, s.quizCount));
+      if (s.quizCount) quizCount = Math.max(1, s.quizCount);
+      quizCountAll = !!s.quizCountAll;
     }
   } catch (e) {}
   buildSettingOptions();
 }
 async function saveSettings() {
   wordsPerSession = parseInt($("wordsPerSession").value, 10) || 10;
-  quizCount = parseInt($("quizCount").value, 10) || 10;
-  try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount }); } catch (e) {}
+  quizCount = Math.max(1, parseInt($("quizCount").value, 10) || 10);
+  quizCountAll = $("quizCountAll").checked;
+  $("quizCount").value = String(quizCount);
+  $("quizCount").disabled = quizCountAll;
+  try { await setDoc(doc(db, "users", uid, "settings", "main"), { wordsPerSession, quizCount, quizCountAll }); } catch (e) {}
   buildSession();
   showCard(0);
 }
 $("wordsPerSession").onchange = saveSettings;
 $("quizCount").onchange = saveSettings;
+$("quizCountAll").onchange = saveSettings;
 
 // ---------- 登入 ----------
 $("loginBtn").onclick = async () => {
@@ -841,17 +851,35 @@ function eligibleWords() {
     return true;
   });
 }
-// 克漏字出題（正式小考和練習考共用：每題隨機抽 3 句例句之一，干擾選項優先同詞性）
-function makeQuestions(picked) {
+// 克漏字出題（正式小考和練習考共用：每題隨機抽例句，干擾選項優先同詞性）
+// 防投機猜題（2026-12-13）：這次小考範圍 ≤20 字時，每題 4 個選項至少 3 個要是範圍內的字
+// （答案本身 1 個 + 干擾選項 2 個來自範圍內、1 個來自範圍外），避免「選這次新背的字就會對」。
+function makeQuestions(picked, scopePool) {
+  const scope = scopePool && scopePool.length ? scopePool : picked;
+  const scopeSet = new Set(scope);
+  const smallScope = scope.length <= 20;
   return picked.map(w => {
     const e = enriched[w];
     const ex = e.ex[Math.floor(Math.random() * e.ex.length)];
     const pos = primaryPos(e.pos);
-    const samePos = shuffle(Object.keys(enriched).filter(x => x !== w && primaryPos(enriched[x].pos) === pos && enriched[x].pos));
-    let distract = samePos.slice(0, 3);
-    if (distract.length < 3) {
-      const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
-      distract = distract.concat(others.slice(0, 3 - distract.length));
+    const isSamePos = x => primaryPos(enriched[x].pos) === pos && enriched[x].pos;
+    let distract = [];
+    if (smallScope) {
+      const inScope = shuffle(scope.filter(x => x !== w && enriched[x]));
+      const inSame = inScope.filter(isSamePos), inOther = inScope.filter(x => !isSamePos(x));
+      distract = inSame.concat(inOther).slice(0, 2); // 範圍內干擾選項 2 個（優先同詞性）
+      const outside = shuffle(Object.keys(enriched).filter(x => x !== w && !scopeSet.has(x)));
+      const outSame = outside.filter(isSamePos), outOther = outside.filter(x => !isSamePos(x));
+      distract = distract.concat(outSame.concat(outOther).slice(0, 3 - distract.length));
+      // 範圍字數太少（<3）湊不滿時，用範圍內剩下的字補
+      if (distract.length < 3) distract = distract.concat(inScope.filter(x => !distract.includes(x)).slice(0, 3 - distract.length));
+    } else {
+      const samePos = shuffle(Object.keys(enriched).filter(x => x !== w && isSamePos(x)));
+      distract = samePos.slice(0, 3);
+      if (distract.length < 3) {
+        const others = shuffle(Object.keys(enriched).filter(x => x !== w && !distract.includes(x)));
+        distract = distract.concat(others.slice(0, 3 - distract.length));
+      }
     }
     // 答案選單顯示句子裡實際的詞形：該加 s 就加 s（例如 savings、headphones）
     const ans = surfaceForm(ex.en, w);
@@ -868,9 +896,9 @@ function buildPracticeQuiz() {
   const pool = practicePool();
   if (!pool.length) return;
   quizKind = "practice";
-  const n = Math.min(quizCount, pool.length);
+  const n = quizCountAll ? pool.length : Math.min(quizCount, pool.length);
   const picked = shuffle(pool).slice(0, n); // 練習只考今天學的字，每字一題
-  quizQuestions = makeQuestions(picked);
+  quizQuestions = makeQuestions(picked, pool);
   quizIdx = 0; quizScore = 0; quizItems = [];
   quizSources = ["練習 · 短期記憶（今天學的字）"];
   $("quizSetup").classList.add("hidden");
@@ -893,7 +921,7 @@ function buildQuiz() {
       if (!p.nextReview || p.nextReview <= today) reviews.push(w); else news.push(w);
     } else news.push(w); // 未背但學過（firstSeen 非今天）→ 當新字
   });
-  const n = quizOneShot ? Math.min(1, pool.length) : Math.min(quizCount, pool.length);
+  const n = quizOneShot ? Math.min(1, pool.length) : (quizCountAll ? pool.length : Math.min(quizCount, pool.length));
   quizOneShot = false; // 用過一次就恢復正常題數
   const nNew = Math.round(n * 0.3), nSpot = Math.round(n * 0.3), nRev = n - nNew - nSpot;
   let picked = [];
@@ -903,7 +931,7 @@ function buildQuiz() {
   const rest = shuffle(pool.filter(w => !picked.includes(w)));
   while (picked.length < n && rest.length) picked.push(rest.shift());
   picked = shuffle(picked);
-  quizQuestions = makeQuestions(picked);
+  quizQuestions = makeQuestions(picked, pool);
   quizIdx = 0; quizScore = 0; quizItems = [];
   quizSources = [...selectedGroups].map(gid => "群組：" + (groups[gid]?.name || "")) .concat([...selectedTags].map(t => "標籤：" + (t === "difficult" ? "困難字" : "錯題")))
     .concat(selectedLevels.size ? ["級別：Level " + [...selectedLevels].sort((a, b) => a - b).join("、Level ")] : []);
